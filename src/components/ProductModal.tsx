@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import type { Product } from '../types';
+import { hasPrice } from '../lib/price';
 
 interface ProductModalProps {
   product: Product | null;
@@ -137,7 +138,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                 <span className="text-xs text-neutral-500 uppercase tracking-wider block">
                   Commercial Pricing
                 </span>
-                {product.is_price_on_request ? (
+                {!hasPrice(product) ? (
                   <span className="text-sm tracking-wider uppercase text-neutral-800 font-semibold mt-0.5 block">
                     Trade Price on Request
                   </span>
@@ -240,7 +241,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
               onClick={() => onEnquire(product)}
               className="flex-1 py-3 px-5 bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-semibold tracking-wider uppercase rounded transition-colors"
             >
-              Enquire Specification
+              {hasPrice(product) ? 'Enquire Specification' : 'Request price'}
             </button>
             {onAddToSchedule && (
               <button

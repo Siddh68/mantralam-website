@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import type { Product } from '../types';
+import { hasPrice } from '../lib/price';
 
 interface ProductCardProps {
   product: Product;
@@ -95,7 +96,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onSelect, onE
         {/* Price and Action */}
         <div className="pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
           <div>
-            {product.is_price_on_request ? (
+            {!hasPrice(product) ? (
               <span className="text-xs font-medium text-neutral-600">
                 Price on Request
               </span>
@@ -121,7 +122,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onSelect, onE
             }}
             className="text-xs font-medium px-3 py-1.5 border border-neutral-300 text-neutral-800 hover:bg-neutral-900 hover:text-white rounded transition-colors"
           >
-            Enquire
+            {hasPrice(product) ? 'Enquire' : 'Request price'}
           </button>
         </div>
       </div>

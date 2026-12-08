@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import type { Product } from '../types';
 import { EnquiryFallback } from './EnquiryFallback';
 import { submitAeonzapEnquiry, type EnquirySubmissionResult } from '../lib/aeonzap';
+import { hasPrice } from '../lib/price';
 
 interface EnquiryModalProps {
   product: Product | null;
@@ -34,7 +35,8 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({ product, onClose }) 
         product_code: product.design_code,
         product_name: product.name,
         project_location: city || undefined,
-        message: `${quantity ? `Estimated Quantity: ${quantity}\n` : ''}${notes ? `Notes: ${notes}` : ''}`,
+        message: `${hasPrice(product) ? '' : 'Request: price (no price listed on website)
+'}${quantity ? `Estimated Quantity: ${quantity}\n` : ''}${notes ? `Notes: ${notes}` : ''}`,
         lead_type: 'single_product',
       });
 
