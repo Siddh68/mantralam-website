@@ -109,6 +109,10 @@ function ScrollHero({ tier, touch, onShowProduct, onShowCollection, onOpenStudio
 
   const skip = () => document.getElementById('collections')?.scrollIntoView({ behavior: 'smooth' });
   const dark = chapter === 3;
+  useEffect(() => {
+    document.documentElement.toggleAttribute('data-hero-dusk', dark);
+    return () => document.documentElement.removeAttribute('data-hero-dusk');
+  }, [dark]);
 
   return (
     <section ref={trackRef} className={`hero-track ${dark ? 'is-dusk' : ''}`} aria-label="Surface study: one wall finished with Mantra Lam materials">

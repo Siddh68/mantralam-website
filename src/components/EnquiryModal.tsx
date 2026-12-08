@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import type { Product } from '../types';
+import { EnquiryFallback } from './EnquiryFallback';
 import { submitAeonzapEnquiry, type EnquirySubmissionResult } from '../lib/aeonzap';
 
 interface EnquiryModalProps {
@@ -29,6 +30,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({ product, onClose }) 
         customer_phone: phone,
         customer_email: email || undefined,
         product_id: product.id,
+        product_slug: product.slug,
         product_code: product.design_code,
         product_name: product.name,
         project_location: city || undefined,
@@ -37,7 +39,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({ product, onClose }) 
       });
 
       setSubmissionResult(result);
-      setStatus('success');
+      setStatus(result.ok ? 'success' : 'error');
     } catch (err) {
       console.error('Enquiry dispatch error:', err);
       setStatus('error');
@@ -62,18 +64,20 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({ product, onClose }) 
           <span className="text-base font-semibold">✕</span>
         </button>
 
-        {status === 'success' && submissionResult ? (
+        {status === 'error' && submissionResult ? (
+          <EnquiryFallback text={submissionResult.fallbackText} onRetry={() => setStatus('idle')} />
+        ) : status === 'success' && submissionResult ? (
           /* Aeonzap Specification Lead Confirmation */
           <div className="flex flex-col gap-6 py-4">
             <div className="border-b border-neutral-200 pb-4">
               <span className="text-xs uppercase tracking-wider text-emerald-700 font-semibold block mb-1">
-                Aeonzap Engine - Specification Registered
+                Enquiry received
               </span>
               <h2 className="text-2xl font-bold text-neutral-900">
-                Specification Enquiry Dispatched
+                Thank you — we have your enquiry.
               </h2>
               <p className="text-sm text-neutral-600 mt-1 leading-relaxed">
-                Your architectural requirement has been submitted to Mahaveer Decor World’s trade desk via the Aeonzap Engine.
+                Our team at Mahaveer Decor World will get back to you during business hours (Mon–Sat, 9:30 am – 7:30 pm).
               </p>
             </div>
 
@@ -219,7 +223,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({ product, onClose }) 
 
             <div className="pt-2 border-t border-neutral-200 flex items-center justify-between">
               <span className="text-xs text-neutral-500">
-                Processed via Aeonzap Engine API
+                Sent securely to Mahaveer Decor World
               </span>
               <button
                 type="submit"

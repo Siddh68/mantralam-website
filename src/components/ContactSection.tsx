@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { EnquiryFallback } from './EnquiryFallback';
 import { submitAeonzapEnquiry, type EnquirySubmissionResult } from '../lib/aeonzap';
 
 export const ContactSection: React.FC = () => {
@@ -124,17 +125,19 @@ export const ContactSection: React.FC = () => {
           {/* Right Column: Official Aeonzap Lead & Specification Dispatch Form */}
           <div className="lg:col-span-7">
             <div className="bg-white p-6 sm:p-8 border border-neutral-200 rounded-md shadow-sm">
-              {submissionResult ? (
+              {submissionResult && !submissionResult.ok ? (
+                <EnquiryFallback text={submissionResult.fallbackText} onRetry={() => setSubmissionResult(null)} />
+              ) : submissionResult ? (
                 <div className="flex flex-col gap-5 py-4">
                   <div className="border-b border-neutral-200 pb-4">
                     <span className="text-xs uppercase tracking-wider text-emerald-700 font-semibold block mb-1">
-                      Aeonzap Engine - Lead Logged
+                      Enquiry received
                     </span>
                     <h3 className="text-2xl font-bold text-neutral-900">
                       Enquiry Successfully Received
                     </h3>
                     <p className="text-sm text-neutral-600 mt-1 leading-relaxed">
-                      Your commercial material request has been recorded into Mahaveer Decor World’s dispatch queue.
+                      Mahaveer Decor World has your request and will get back to you during business hours (Mon–Sat, 9:30 am – 7:30 pm).
                     </p>
                   </div>
 

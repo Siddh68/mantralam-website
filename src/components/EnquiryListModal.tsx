@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import type { Product } from '../types';
+import { EnquiryFallback } from './EnquiryFallback';
 import { submitAeonzapEnquiry, type EnquirySubmissionResult } from '../lib/aeonzap';
 
 interface EnquiryListModalProps {
@@ -48,7 +49,7 @@ export const EnquiryListModal: React.FC<EnquiryListModalProps> = ({
       });
 
       setSubmissionResult(result);
-      setStatus('success');
+      setStatus(result.ok ? 'success' : 'error');
     } catch (err) {
       console.error('Batch enquiry dispatch error:', err);
       setStatus('error');
@@ -73,7 +74,9 @@ export const EnquiryListModal: React.FC<EnquiryListModalProps> = ({
           <span className="text-base font-semibold">✕</span>
         </button>
 
-        {status === 'success' && submissionResult ? (
+        {status === 'error' && submissionResult ? (
+          <EnquiryFallback text={submissionResult.fallbackText} onRetry={() => setStatus('idle')} />
+        ) : status === 'success' && submissionResult ? (
           /* Consolidated Aeonzap Schedule Confirmation */
           <div className="flex flex-col gap-6 py-4">
             <div className="border-b border-neutral-200 pb-4">
@@ -81,10 +84,10 @@ export const EnquiryListModal: React.FC<EnquiryListModalProps> = ({
                 Aeonzap Specification Schedule - Transmitted
               </span>
               <h2 className="text-2xl font-bold text-neutral-900">
-                Material Schedule Dispatched
+                Thank you — we have your list.
               </h2>
               <p className="text-sm text-neutral-600 mt-1 leading-relaxed">
-                Your architectural specification list ({items.length} materials) has been logged in Mahaveer Decor World’s trade desk through the Aeonzap Engine.
+                Your list of {items.length} materials is with Mahaveer Decor World. We’ll get back to you during business hours.
               </p>
             </div>
 
@@ -281,7 +284,7 @@ export const EnquiryListModal: React.FC<EnquiryListModalProps> = ({
 
                   <div className="pt-2 flex items-center justify-between">
                     <span className="text-xs text-neutral-500">
-                      Direct Aeonzap Engine Lead Pipeline
+                      Sent securely to Mahaveer Decor World
                     </span>
                     <button
                       type="submit"

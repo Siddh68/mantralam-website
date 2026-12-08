@@ -1,7 +1,6 @@
 import { useState, useMemo, useEffect } from 'react';
 import rawCatalogue from './data/catalogue.json';
 import type { Product, SpatialStageConfig } from './types';
-import { IntroLoader } from './components/IntroLoader';
 import { Navbar } from './components/Navbar';
 import { CinematicHero } from './components/hero/CinematicHero';
 import { FeaturedCollections } from './components/FeaturedCollections';
@@ -159,7 +158,7 @@ export function App() {
   const [enquiryProduct, setEnquiryProduct] = useState<Product | null>(null);
   const [enquiryItems, setEnquiryItems] = useState<Product[]>([]);
   const [isEnquiryListOpen, setIsEnquiryListOpen] = useState(false);
-  const [isNavbarVisible, setIsNavbarVisible] = useState(false);
+  const [isOverHero, setIsOverHero] = useState(true);
 
   // 3D Spatial Hotspot Configuration
   const [spatialStages, setSpatialStages] = useState<SpatialStageConfig[]>(() => {
@@ -309,9 +308,9 @@ export function App() {
       const collectionsEl = document.getElementById('collections');
       if (collectionsEl) {
         const rect = collectionsEl.getBoundingClientRect();
-        setIsNavbarVisible(rect.top <= 120);
+        setIsOverHero(rect.top > 72);
       } else {
-        setIsNavbarVisible(window.scrollY > window.innerHeight * 2.5);
+        setIsOverHero(window.scrollY < window.innerHeight * 2.5);
       }
     };
 
@@ -399,12 +398,9 @@ export function App() {
   // ----------------------------------------------------
   return (
     <div className="min-h-screen bg-white text-neutral-900 flex flex-col font-sans selection:bg-neutral-900 selection:text-white">
-      {/* 0. Intro Loader Banner with Mantra Lam Logo */}
-      <IntroLoader />
-
       {/* 1. Header */}
       <Navbar
-        visible={isNavbarVisible}
+        overlay={isOverHero}
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
         enquiryCount={enquiryItems.length}

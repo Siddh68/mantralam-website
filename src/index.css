@@ -156,3 +156,38 @@
 .hero-static-list img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: 16px; background: #2a2826; }
 .hero-static-list h2 { font-family: var(--font-display); font-size: 34px; font-weight: 500; line-height: 1.05; margin-bottom: 8px; }
 .hero-static-list p { color: rgba(246, 245, 242, .75); line-height: 1.55; }
+
+/* ------------------------------------------------------------------ site nav */
+.site-nav { position: fixed; inset: 0 0 auto 0; z-index: 40; transition: background-color .5s var(--ease-out), color .5s var(--ease-out), border-color .5s var(--ease-out), backdrop-filter .5s; border-bottom: 1px solid transparent; color: var(--ink); }
+.site-nav.is-solid { background: rgba(246, 245, 242, .92); backdrop-filter: saturate(1.2) blur(14px); -webkit-backdrop-filter: saturate(1.2) blur(14px); border-color: var(--line); }
+html[data-hero-dusk] .site-nav.is-overlay { color: #f3efe8; }
+html[data-hero-dusk] .site-nav.is-overlay .site-nav-logo { filter: brightness(0) invert(1); opacity: .92; }
+.site-nav-inner { height: 64px; padding: 0 var(--gutter); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+@media (min-width: 1024px) { .site-nav-inner { height: 72px; } }
+.site-nav-brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.site-nav-logo { height: 34px; width: auto; transition: filter .5s; }
+@media (min-width: 1024px) { .site-nav-logo { height: 40px; } }
+.site-nav-dealer { display: none; flex-direction: column; border-left: 1px solid currentColor; padding-left: 12px; line-height: 1.25; border-color: color-mix(in srgb, currentColor 25%, transparent); }
+.site-nav-dealer span:first-child { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.site-nav-dealer span:last-child { font-size: 11px; opacity: .65; }
+@media (min-width: 640px) { .site-nav-dealer { display: flex; } }
+.site-nav-links { display: none; gap: 28px; font-size: 13px; }
+.site-nav-links a { position: relative; padding: 6px 0; opacity: .82; transition: opacity .3s; }
+.site-nav-links a:hover { opacity: 1; }
+.site-nav-links a::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .45s var(--ease-out); }
+.site-nav-links a:hover::after { transform: scaleX(1); }
+@media (min-width: 900px) { .site-nav-links { display: flex; } }
+.site-nav-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.site-nav-icon { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 999px; transition: background-color .3s; }
+.site-nav-icon:hover { background: color-mix(in srgb, currentColor 10%, transparent); }
+.site-nav-search { display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 12px; border-radius: 999px; border: 1px solid color-mix(in srgb, currentColor 25%, transparent); width: min(260px, 46vw); }
+.site-nav-search input { flex: 1; min-width: 0; background: transparent; font-size: 13px; outline: none; color: inherit; }
+.site-nav-search input::placeholder { color: inherit; opacity: .55; }
+.site-nav-enquiry { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px; border-radius: 999px; background: var(--ink); color: var(--paper); font-size: 13px; font-weight: 600; transition: background-color .3s; }
+.site-nav-enquiry:hover { background: #000; }
+html[data-hero-dusk] .site-nav.is-overlay .site-nav-enquiry { background: #f3efe8; color: var(--ink); }
+.site-nav-count { min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px; background: var(--brand); color: #fff; font-size: 11px; display: grid; place-items: center; }
+.site-nav-drawer { background: var(--paper); border-top: 1px solid var(--line); padding: 8px var(--gutter) 20px; display: flex; flex-direction: column; color: var(--ink); max-height: calc(100svh - 64px); overflow: auto; }
+.site-nav-drawer > a, .site-nav-drawer > button { padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 15px; display: flex; align-items: center; gap: 8px; text-align: left; }
+.site-nav-drawer p { padding-top: 14px; font-size: 13px; color: var(--mute); display: flex; flex-direction: column; gap: 4px; }
+.site-nav-drawer p a { color: var(--ink); font-weight: 600; }

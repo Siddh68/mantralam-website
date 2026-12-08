@@ -18,7 +18,9 @@ export interface AeonzapEnquiryPayload {
   customer_phone: string;
   customer_email?: string;
   message?: string;
+  /** internal catalogue id (MDW-…), which is also the product's SKU in Aeonzap */
   product_id?: string;
+  product_slug?: string;
   product_name?: string;
   product_code?: string;
   project_location?: string;
@@ -34,6 +36,8 @@ export interface EnquirySubmissionResult {
   timestamp: string;
   cloudSynced: boolean;
   orderNumber?: string;
+  /** plain-text version of the enquiry, for the call/email fallback when cloud delivery failed */
+  fallbackText: string;
 }
 
 let sdkPromise: Promise<any> | null = null;
@@ -103,6 +107,39 @@ export function getSdkStatus(): SdkStatus {
   return cachedStatus;
 }
 
+const uuidCache = new Map<string, string | null>();
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
+/**
+ * enquiries.create only links an enquiry to a product when product_id is the
+ * Aeonzap product UUID. The site's catalogue uses MDW-… ids, which are the
+ * products' SKUs in Aeonzap, so look the UUID up (slug first, then SKU search).
+ * Returns null when no confident match exists; the enquiry is then sent unlinked
+ * (the code and name are always in the message text).
+ */
+async function resolveProductUuid(az: any, sku?: string, slug?: string): Promise<string | null> {
+  if (!sku && !slug) return null;
+  if (sku && UUID_RE.test(sku)) return sku;
+  const key = `${sku}|${slug}`;
+  if (uuidCache.has(key)) return uuidCache.get(key)!;
+  let found: string | null = null;
+  try {
+    if (slug && az.products?.get) {
+      const { product } = await az.products.get(slug);
+      if (product?.id && (!sku || !product.sku || product.sku === sku)) found = product.id;
+    }
+  } catch { /* not found by slug */ }
+  if (!found && sku && az.products?.list) {
+    try {
+      const { products } = await az.products.list({ q: sku, limit: 10 });
+      const hit = (products || []).find((p: any) => p.sku === sku);
+      if (hit?.id) found = hit.id;
+    } catch { /* search unavailable */ }
+  }
+  uuidCache.set(key, found);
+  return found;
+}
+
 /**
  * Submit an official lead / specification enquiry to Aeonzap Engine API
  * Following Aeonzap SDK v1.81.0 specifications for Enquiry Mode & Leads
@@ -139,12 +176,13 @@ export async function submitAeonzapEnquiry(
     if (az) {
       // 1. Try official SDK v1.81.0 enquiries.create (or enquiries.submit)
       if (az.enquiries && typeof az.enquiries.create === 'function') {
+        const productUuid = await resolveProductUuid(az, payload.product_id, payload.product_slug);
         const sdkRes = await az.enquiries.create({
           customer_name: payload.customer_name,
           customer_phone: payload.customer_phone,
           customer_email: payload.customer_email || undefined,
           message: compositeMessage,
-          product_id: payload.product_id || undefined,
+          ...(productUuid ? { product_id: productUuid } : {}),
         });
 
         cloudSynced = true;
@@ -162,7 +200,6 @@ export async function submitAeonzapEnquiry(
           phone: payload.customer_phone,
           email: payload.customer_email,
           message: compositeMessage,
-          product_id: payload.product_id,
         });
         cloudSynced = true;
       }
@@ -212,8 +249,19 @@ export async function submitAeonzapEnquiry(
     console.warn('Local lead storage notice:', storageErr);
   }
 
+  const fallbackText = [
+    `Enquiry ${referenceId}`,
+    `Name: ${payload.customer_name}`,
+    `Phone: ${payload.customer_phone}`,
+    payload.customer_email ? `Email: ${payload.customer_email}` : '',
+    compositeMessage.trim(),
+  ].filter(Boolean).join('
+');
+
   return {
-    ok: true,
+    // ok only when the store actually received it; the visitor's own browser buffer is not delivery
+    ok: cloudSynced,
+    fallbackText,
     referenceId,
     recordedAs: cloudSynced ? 'aeonzap_engine_lead' : 'buffered_architectural_lead',
     message: responseMessage,
