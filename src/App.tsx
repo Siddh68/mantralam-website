@@ -3,7 +3,7 @@ import rawCatalogue from './data/catalogue.json';
 import type { Product, SpatialStageConfig } from './types';
 import { IntroLoader } from './components/IntroLoader';
 import { Navbar } from './components/Navbar';
-import { HeroScrollytelling } from './components/HeroScrollytelling';
+import { CinematicHero } from './components/hero/CinematicHero';
 import { FeaturedCollections } from './components/FeaturedCollections';
 import { Applications } from './components/Applications';
 import { ProductCard } from './components/ProductCard';
@@ -415,11 +415,13 @@ export function App() {
 
       <main className="flex-1 w-full flex flex-col">
         {/* 2. Pinned Scrollytelling Hero */}
-        <HeroScrollytelling
-          products={allProducts}
-          stages={spatialStages}
-          onSelectProduct={(p) => setActiveProduct(p)}
-          onJumpToCatalogue={handleJumpToCatalogue}
+        <CinematicHero
+          onShowProduct={(id) => {
+            const p = allProducts.find((x) => x.id === id);
+            if (p) setActiveProduct(p);
+          }}
+          onShowCollection={() => handleJumpToCatalogue()}
+          onOpenStudio={() => document.getElementById('studio')?.scrollIntoView({ behavior: 'smooth' })}
         />
 
         {/* 3. Featured Collections */}

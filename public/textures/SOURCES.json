@@ -1,0 +1,44 @@
+{
+  "louver-prive-9118.webp": {
+    "product": "Prive XL premium louvers",
+    "code": "MN-9118",
+    "brand": "Mystic",
+    "drive_id": "12-dJg-r_8jmR6MOssOURpSRSL66q7rpX"
+  },
+  "louver-walluxe-9530.webp": {
+    "product": "Walluxe 9.5 ft louvers",
+    "code": "MN-9530",
+    "brand": "Mystic",
+    "drive_id": "10HCqKYC8lu1twVs7Z4Owkq9WyCnTvj7B"
+  },
+  "alabaster-413-*.webp": {
+    "product": "2 mm Alabaster (Luxxuronyx)",
+    "code": "MN-413",
+    "brand": "Mystic",
+    "drive_id": "1JJkrfQMnW3PAeruzycQBhhB0qgHBPq8Z"
+  },
+  "laminate-ml-8357.webp": {
+    "product": "Mantra Lam Roman Fabric Grey",
+    "code": "ML-8357",
+    "brand": "Mantra Lam",
+    "catalogue_id": "MDW-LAM-285213-02"
+  },
+  "laminate-ml-8356.webp": {
+    "product": "Mantra Lam Roman Fabric Ivory",
+    "code": "ML-8356",
+    "brand": "Mantra Lam",
+    "catalogue_id": "MDW-LAM-285213-01"
+  },
+  "cane-rtx-star-dark.webp": {
+    "product": "Rattanex Star Natural Dark cane webbing",
+    "code": "RTX-Star-Natural-Dark",
+    "brand": "Rattanex",
+    "catalogue_id": "MDW-WEB-169573-05"
+  },
+  "laminate-axilam-1360.webp": {
+    "product": "Axilam Cerejeira Walnut 1.25 mm",
+    "code": "1360 ISH",
+    "brand": "Axilam",
+    "catalogue_id": "MDW-AXI-285940-01"
+  }
+}
