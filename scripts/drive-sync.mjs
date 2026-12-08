@@ -33,7 +33,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CACHE_DIR = path.join(ROOT, 'scripts', '.cache');
 const REPORT_DIR = path.join(ROOT, 'scripts', 'reports');
 const STATE_FILE = path.join(CACHE_DIR, 'drive-inventory.json');
-const MANIFEST_FILE = path.join(ROOT, 'src', 'data', 'media-manifest.json');
+const MANIFEST_FILE = path.join(ROOT, 'public', 'data', 'media-manifest.json');
 const RULES_FILE = path.join(ROOT, 'scripts', 'drive-mapping.json');
 
 const ROOTS = [
@@ -257,8 +257,9 @@ function guessCode(name) {
   return m[2] ? `${m[1]}-${m[2]}` : m[1];
 }
 
-function buildManifest(state) {
+async function buildManifest(state) {
   const rules = loadRules();
+  const globalExclude = rules.excludeNames ? new RegExp(rules.excludeNames, 'i') : null;
   const files = Object.values(state.files);
 
   // duplicates: same md5 (API mode) or same name+size fallback
@@ -274,6 +275,7 @@ function buildManifest(state) {
   const dupIds = new Set(duplicates.flatMap((g) => g.slice(1).map((f) => f.id)));
 
   const collections = new Map();
+  const excluded = [];
   const unmapped = new Map();
   const skippedKinds = {};
   for (const f of files) {
@@ -288,6 +290,11 @@ function buildManifest(state) {
       continue;
     }
     if (dupIds.has(f.id)) continue;
+    // never publish dealer/price media; rules can narrow further with include/exclude patterns
+    if (globalExclude && globalExclude.test(f.name) && !(r.include && new RegExp(r.include, 'i').test(f.name))) { excluded.push(f); continue; }
+    if (r.include && !new RegExp(r.include, 'i').test(f.name)) { excluded.push(f); continue; }
+    if (r.exclude && new RegExp(r.exclude, 'i').test(f.name)) { excluded.push(f); continue; }
+    if (r.kinds && !r.kinds.includes(f.kind)) { excluded.push(f); continue; }
     if (!collections.has(r.slug)) {
       collections.set(r.slug, {
         slug: r.slug,
@@ -295,6 +302,9 @@ function buildManifest(state) {
         category: r.category,
         brand: r.brand || 'Mantra Lam',
         note: r.note || null,
+        review: !!r.review,
+        cover: r.cover || null,
+        pdfKeyword: r.pdfKeyword || null,
         source: r.path.join(' / '),
         media: [],
       });
@@ -309,7 +319,36 @@ function buildManifest(state) {
       modified: f.modified,
     });
   }
-  for (const c of collections.values()) c.media.sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true }));
+  // availability: some Drive files are not link-shared or still processing; Google answers 404
+  state.available = state.available || {};
+  const toCheck = [...collections.values()].flatMap((c) => c.media).filter((m) => state.available[m.id] === undefined);
+  let ci = 0;
+  await Promise.all(Array.from({ length: 16 }, async () => {
+    while (ci < toCheck.length) {
+      const m = toCheck[ci++];
+      // images must have a web rendition (lh3); PDFs/videos only need the public viewer page
+      // (large PDFs never get a thumbnail, but /preview plays them fine)
+      try {
+        if (m.kind === 'image') state.available[m.id] = (await fetch(`https://lh3.googleusercontent.com/d/${m.id}=w64`)).ok;
+        else state.available[m.id] = (await fetch(`https://drive.google.com/file/d/${m.id}/view`, { redirect: 'manual' })).status === 200;
+      } catch { /* network: retry next run */ }
+    }
+  }));
+  saveState(state);
+  const unavailable = [];
+  for (const c of collections.values()) {
+    c.media = c.media.filter((m) => (state.available[m.id] === false ? (unavailable.push(`${c.name}: ${m.name}`), false) : true));
+    c.media.sort((a, b) => (a.kind === b.kind ? 0 : a.kind === 'image' ? -1 : b.kind === 'image' ? 1 : a.kind === 'video' ? -1 : 1) || a.name.localeCompare(b.name, 'en', { numeric: true }));
+  }
+  // attach customer E-catalogues (published under a rule with role "catalogues") to their collection
+  const cat = [...collections.values()].find((c) => c.slug === 'e-catalogues');
+  for (const c of collections.values()) {
+    c.catalogues = [];
+    if (!cat || !c.pdfKeyword || c === cat) continue;
+    const kw = new RegExp(c.pdfKeyword, 'i');
+    c.catalogues = cat.media.filter((m) => m.kind === 'pdf' && kw.test(m.name)).map((m) => ({ id: m.id, name: m.name }));
+  }
+  for (const c of collections.values()) delete c.pdfKeyword;
 
   const manifest = {
     generatedAt: new Date().toISOString(),
@@ -317,6 +356,7 @@ function buildManifest(state) {
     note: 'Approved catalogue media only. Files are served by Google Drive (link-shared); this list is the allowlist.',
     collections: [...collections.values()].sort((a, b) => a.category.localeCompare(b.category) || a.name.localeCompare(b.name)),
   };
+  fs.mkdirSync(path.dirname(MANIFEST_FILE), { recursive: true });
   fs.writeFileSync(MANIFEST_FILE, JSON.stringify(manifest));
 
   // ---- change detection vs previous complete crawl
@@ -348,6 +388,14 @@ function buildManifest(state) {
     `- **Missing since last sync (review — nothing was removed from the website): ${missing.length}**`,
     ...missing.slice(0, 200).map((f) => `  - ${f.path.join(' / ')} / ${f.name} (\`${f.id}\`)`),
     ``,
+    `## Excluded by rule (dealer/price media, stands, boxes, internal graphics): ${excluded.length} files`,
+    '',
+    ...excluded.slice(0, 400).map((f) => `- ${f.path.join(' / ')} / ${f.name}`),
+    '',
+    `## Mapped but not publicly viewable on Drive (skipped): ${unavailable.length}`,
+    '',
+    ...unavailable.map((u) => `- ${u}`),
+    '',
     `## Folders not yet mapped to a website collection (not published)`,
     ...[...unmapped.entries()].sort().map(([k, n]) => `- ${k} — ${n} files`),
     ``,
@@ -385,4 +433,4 @@ if (!state) {
   console.error('No cached inventory. Run without --manifest first.');
   process.exit(1);
 }
-buildManifest(state);
+await buildManifest(state);

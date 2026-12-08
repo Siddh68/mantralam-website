@@ -1,1 +1,564 @@
-{"collections":[]}
+{
+ "_doc": "Human-approved Drive -> website mapping. Longest matching folder path wins. Folders without a rule are never published. excludeNames applies to every rule (dealer/price media).",
+ "excludeNames": "catal|\\bbox\\b|stand|handy|offer|price|scheme|\\bcart\\b|stepx|redeem|dealer|statics|whatsapp",
+ "collections": [
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Prive Premium louvers 9.5FT"
+   ],
+   "slug": "prive-xl",
+   "name": "Privé XL premium louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "prive"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Walluxe 9.5ft louvers"
+   ],
+   "slug": "walluxe",
+   "name": "Walluxe 9.5 ft louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "wall+luxe"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Luvana-9.5x1"
+   ],
+   "slug": "luvana",
+   "name": "Luvana 9.5 × 1 ft louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "luvana"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Luvitore"
+   ],
+   "slug": "luvitore",
+   "name": "Luvitore louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "luvitore"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Woodique"
+   ],
+   "slug": "woodique",
+   "name": "Woodique louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "woodique"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Valcon"
+   ],
+   "slug": "valcon",
+   "name": "Valcon 10 ft louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "valcon"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Oxido"
+   ],
+   "slug": "oxido",
+   "name": "Oxido louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "oxido"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Nox"
+   ],
+   "slug": "nox",
+   "name": "Nox FCPC louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "nox"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Tuscany 5"
+   ],
+   "slug": "tuscany-5",
+   "name": "Tuscany 5 exotic louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "tuscany 5"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Tuscany 6"
+   ],
+   "slug": "tuscany-6",
+   "name": "Tuscany 6 exotic louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "tuscany 6"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Tuscany 8"
+   ],
+   "slug": "tuscany-8",
+   "name": "Tuscany 8 exotic louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "tuscany ?8"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Pallette   Pasteluxe"
+   ],
+   "slug": "pallete-pasteluxe",
+   "name": "Pallete & Pasteluxe pastel louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "pallete|pasteluxe"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "LUXXOUVERS VOLUME 2 8ft"
+   ],
+   "slug": "luxxouvers",
+   "name": "Luxxouvers Volume 2 (8 ft)",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "luxxouver"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "FLEX-Flexible Louvers"
+   ],
+   "slug": "flex",
+   "name": "Flex flexible louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "flex"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Strix"
+   ],
+   "slug": "strix",
+   "name": "Strix (Louvart) louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "strix",
+   "review": true
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "रेtee"
+   ],
+   "slug": "retee",
+   "name": "Retee louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "tee",
+   "review": true
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Raven"
+   ],
+   "slug": "raven",
+   "name": "Raven louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "pdfKeyword": "raven",
+   "review": true
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "ARC"
+   ],
+   "slug": "arc",
+   "name": "ARC bendable louvers",
+   "category": "Louvers",
+   "brand": "Mystic",
+   "review": true
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "carbon 8x2 Charcoal"
+   ],
+   "slug": "carbon-charcoal",
+   "name": "Carbon charcoal panels (8 × 2 ft)",
+   "category": "Charcoal panels",
+   "brand": "Mystic",
+   "pdfKeyword": "carbon"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Senza"
+   ],
+   "slug": "senza",
+   "name": "Senza charcoal panels",
+   "category": "Charcoal panels",
+   "brand": "Mystic",
+   "pdfKeyword": "senza"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "2mm Alabaster-luxxuronyx"
+   ],
+   "slug": "alabaster-2mm",
+   "name": "2 mm Alabaster (Luxxuronyx)",
+   "category": "Alabaster & backlit",
+   "brand": "Mystic",
+   "pdfKeyword": "2mm alabaster"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "ACRYLIC RESIN PANEL-ALABASTER-ONYX"
+   ],
+   "slug": "acrylic-resin-alabaster",
+   "name": "Acrylic resin alabaster & onyx panels",
+   "category": "Alabaster & backlit",
+   "brand": "Mystic",
+   "pdfKeyword": "6 & 8mm alabaster"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Lystra 8x4 backlit panels"
+   ],
+   "slug": "lystra",
+   "name": "Lystra 8 × 4 ft backlit panels",
+   "category": "Alabaster & backlit",
+   "brand": "Mystic",
+   "pdfKeyword": "lystra"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Acrosheen 1.5mm acrylic sheets"
+   ],
+   "slug": "acrosheen",
+   "name": "Acrosheen 1.5 mm acrylic",
+   "category": "Acrylic & gloss sheets",
+   "brand": "Mystic",
+   "pdfKeyword": "acrosheen"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "ACRYSTA 2.0 mm Acrylic Laminates"
+   ],
+   "slug": "acrysta",
+   "name": "Acrysta 2 mm acrylic laminates",
+   "category": "Acrylic & gloss sheets",
+   "brand": "Mystic",
+   "pdfKeyword": "acrysta"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Acrylite 1.25mm"
+   ],
+   "slug": "acrylite",
+   "name": "Acrylite 1.25 mm acrylic",
+   "category": "Acrylic & gloss sheets",
+   "brand": "Mystic",
+   "pdfKeyword": "acrylite"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Glazze acrylic sheets 1.5mm"
+   ],
+   "slug": "glazze",
+   "name": "Glazze 1.5 mm acrylic sheets",
+   "category": "Acrylic & gloss sheets",
+   "brand": "Mystic",
+   "pdfKeyword": "glazze"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Pristina"
+   ],
+   "slug": "pristina",
+   "name": "Pristina acrylic laminates",
+   "category": "Acrylic & gloss sheets",
+   "brand": "Mystic",
+   "pdfKeyword": "pristina"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Shyne"
+   ],
+   "slug": "shyne",
+   "name": "Shyne 1.5 mm acrylic",
+   "category": "Acrylic & gloss sheets",
+   "brand": "Mystic",
+   "pdfKeyword": "shyne",
+   "review": true
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Miracryl"
+   ],
+   "slug": "miracryl",
+   "name": "Miracryl",
+   "category": "Acrylic & gloss sheets",
+   "brand": "Mystic",
+   "review": true
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "GlaciLume"
+   ],
+   "slug": "glacilume",
+   "name": "Glacilume 2 mm sheets (8 × 4 ft)",
+   "category": "Acrylic & gloss sheets",
+   "brand": "Mystic",
+   "pdfKeyword": "glacilume"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Axion-1mm Polymer sheets"
+   ],
+   "slug": "axion",
+   "name": "Axion 1 mm polymer sheets",
+   "category": "Polymer & ASA sheets",
+   "brand": "Mystic",
+   "pdfKeyword": "axion"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Akaasa"
+   ],
+   "slug": "akaasa",
+   "name": "Akaasa ASA sheets",
+   "category": "Polymer & ASA sheets",
+   "brand": "Mystic",
+   "pdfKeyword": "akaasa"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Zytra"
+   ],
+   "slug": "zytra",
+   "name": "Zytra polymer sheets",
+   "category": "Polymer & ASA sheets",
+   "brand": "Mystic",
+   "pdfKeyword": "zytra"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Stone crest-PU panel"
+   ],
+   "slug": "stone-crest",
+   "name": "Stone Crest PU panels",
+   "category": "Stone & PU panels",
+   "brand": "Mystic",
+   "pdfKeyword": "stone crest"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Arlo & Main"
+   ],
+   "slug": "arlo-main",
+   "name": "Arlo & Main soft stone panels",
+   "category": "Stone & PU panels",
+   "brand": "Mystic",
+   "pdfKeyword": "arlo"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Tessera"
+   ],
+   "slug": "tessera",
+   "name": "Tessera panels (2400 × 600 mm)",
+   "category": "Stone & PU panels",
+   "brand": "Mystic",
+   "pdfKeyword": "tessera"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Rattanex Cane"
+   ],
+   "slug": "rattanex",
+   "name": "Rattanex cane webbing",
+   "category": "Cane & rattan",
+   "brand": "Mystic",
+   "pdfKeyword": "rattanex"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Exora"
+   ],
+   "slug": "exora",
+   "name": "Exora rattan cane",
+   "category": "Cane & rattan",
+   "brand": "Mystic",
+   "pdfKeyword": "exora"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Mosaic"
+   ],
+   "slug": "mosaic",
+   "name": "Mosaic highlighters",
+   "category": "Mosaic & highlighters",
+   "brand": "Mystic",
+   "pdfKeyword": "mosaic"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Met-tex"
+   ],
+   "slug": "met-tex",
+   "name": "Met-Tex metallic textures",
+   "category": "Decorative panels",
+   "brand": "Mystic",
+   "pdfKeyword": "met-tex"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Hermes"
+   ],
+   "slug": "hermes",
+   "name": "Hermes panels",
+   "category": "Decorative panels",
+   "brand": "Mystic",
+   "review": true
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Cressa"
+   ],
+   "slug": "cressa",
+   "name": "Cressa panels",
+   "category": "Decorative panels",
+   "brand": "Mystic",
+   "review": true
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "ARTWALL-RIPL Series"
+   ],
+   "slug": "artwall",
+   "name": "Artwall RIPL series",
+   "category": "Decorative panels",
+   "brand": "Mystic",
+   "pdfKeyword": "artwall"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Magnet Bond"
+   ],
+   "slug": "magnet-bond",
+   "name": "Magnett Bond adhesive",
+   "category": "Accessories",
+   "brand": "Mystic"
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "E-catalog"
+   ],
+   "slug": "e-catalogues",
+   "name": "Mystic e-catalogues",
+   "category": "Catalogues",
+   "brand": "Mystic",
+   "include": "e[\\s_-]*catalog|client",
+   "exclude": "\\bbox\\b|handy",
+   "kinds": [
+    "pdf"
+   ]
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "E-catalog",
+    "catalog images"
+   ],
+   "publish": false
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Ikea"
+   ],
+   "publish": false
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD",
+    "Mystic Statics"
+   ],
+   "publish": false
+  },
+  {
+   "path": [
+    "Mantralam@MDWORLD"
+   ],
+   "slug": "mystic-brochures",
+   "name": "Mystic brochures",
+   "category": "Catalogues",
+   "brand": "Mystic",
+   "kinds": [
+    "pdf"
+   ],
+   "review": true,
+   "note": "Root-level PDFs: confirm they are customer-facing before going live."
+  },
+  {
+   "path": [
+    "MANTRALAM E-CATALOGUE 2024-25"
+   ],
+   "slug": "mantralam-catalogue-2024",
+   "name": "Mantra Lam e-catalogue 2024–25",
+   "category": "Catalogues",
+   "brand": "Mantra Lam"
+  }
+ ]
+}
