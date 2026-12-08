@@ -255,8 +255,7 @@ export async function submitAeonzapEnquiry(
     `Phone: ${payload.customer_phone}`,
     payload.customer_email ? `Email: ${payload.customer_email}` : '',
     compositeMessage.trim(),
-  ].filter(Boolean).join('
-');
+  ].filter(Boolean).join('\n');
 
   return {
     // ok only when the store actually received it; the visitor's own browser buffer is not delivery

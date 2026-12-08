@@ -191,3 +191,4 @@ html[data-hero-dusk] .site-nav.is-overlay .site-nav-enquiry { background: #f3efe
 .site-nav-drawer > a, .site-nav-drawer > button { padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 15px; display: flex; align-items: center; gap: 8px; text-align: left; }
 .site-nav-drawer p { padding-top: 14px; font-size: 13px; color: var(--mute); display: flex; flex-direction: column; gap: 4px; }
 .site-nav-drawer p a { color: var(--ink); font-weight: 600; }
+@media (min-width: 768px) { .site-nav-icon.md\:hidden { display: none; } }

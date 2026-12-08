@@ -35,8 +35,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({ product, onClose }) 
         product_code: product.design_code,
         product_name: product.name,
         project_location: city || undefined,
-        message: `${hasPrice(product) ? '' : 'Request: price (no price listed on website)
-'}${quantity ? `Estimated Quantity: ${quantity}\n` : ''}${notes ? `Notes: ${notes}` : ''}`,
+        message: `${hasPrice(product) ? '' : 'Request: price (no price listed on website)\n'}${quantity ? `Estimated Quantity: ${quantity}\n` : ''}${notes ? `Notes: ${notes}` : ''}`,
         lead_type: 'single_product',
       });
 
