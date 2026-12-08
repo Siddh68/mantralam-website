@@ -1,8 +1,9 @@
 import { useState, useMemo, useEffect } from 'react';
 import rawCatalogue from './data/catalogue.json';
 import type { Product, SpatialStageConfig } from './types';
+import { IntroLoader } from './components/IntroLoader';
 import { Navbar } from './components/Navbar';
-import { CinematicHero } from './components/hero/CinematicHero';
+import { PhotoHero } from './components/hero/PhotoHero';
 import { FeaturedCollections } from './components/FeaturedCollections';
 import { Applications } from './components/Applications';
 import { ProductCard } from './components/ProductCard';
@@ -398,6 +399,9 @@ export function App() {
   // ----------------------------------------------------
   return (
     <div className="min-h-screen bg-white text-neutral-900 flex flex-col font-sans selection:bg-neutral-900 selection:text-white">
+      {/* 0. Intro loader with the Mantra Lam logo */}
+      <IntroLoader />
+
       {/* 1. Header */}
       <Navbar
         overlay={isOverHero}
@@ -411,11 +415,7 @@ export function App() {
 
       <main className="flex-1 w-full flex flex-col">
         {/* 2. Pinned Scrollytelling Hero */}
-        <CinematicHero
-          onShowProduct={(id) => {
-            const p = allProducts.find((x) => x.id === id);
-            if (p) setActiveProduct(p);
-          }}
+        <PhotoHero
           onShowCollection={() => handleJumpToCatalogue()}
           onOpenStudio={() => document.getElementById('studio')?.scrollIntoView({ behavior: 'smooth' })}
         />
