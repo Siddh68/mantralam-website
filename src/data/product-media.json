@@ -1,0 +1,195 @@
+{
+ "MDW-WEB-169573-01": {
+  "match": "name",
+  "media": [
+   {
+    "id": "1NF-x0_R1ieROaaPcHDDeauvsdLZb7wha",
+    "name": "Double Square Dark.jpg"
+   }
+  ]
+ },
+ "MDW-WEB-169573-02": {
+  "match": "name",
+  "media": [
+   {
+    "id": "1MbK2aQhDRA1vFoNzM1VW-H5edhagx-P8",
+    "name": "Double Square brown.jpg"
+   }
+  ]
+ },
+ "MDW-WEB-169573-03": {
+  "match": "name",
+  "media": [
+   {
+    "id": "1orZj3ivQkK-Ds5-qNJkN9JtKdDxii2g4",
+    "name": "Weave Yellow.jpg"
+   }
+  ]
+ },
+ "MDW-WEB-169573-04": {
+  "match": "name",
+  "media": [
+   {
+    "id": "1PMePxUEQWHc-xmZWJTLpMT-Ne1FQ-qM5",
+    "name": "Natural Mat.jpg"
+   }
+  ]
+ },
+ "MDW-WEB-169573-05": {
+  "match": "name",
+  "media": [
+   {
+    "id": "1rzGBrWfKrgdspDno1QEsE040VZKj1z6V",
+    "name": "Star Natural Dark.jpg"
+   },
+   {
+    "id": "1REQGOpZy9LK6Gc-a7XhCoF4pm6gf_HBB",
+    "name": "Star Natural Dark.png"
+   }
+  ]
+ },
+ "MDW-WEB-169573-06": {
+  "match": "name",
+  "media": [
+   {
+    "id": "1FAQ3W-2aWnymwtRYrYqhPoJ64FqRAQ8e",
+    "name": "STAR NATURAL BROWN .jpg"
+   },
+   {
+    "id": "1LlrS8JK_DLMsqN9Jilxovdd_TA9UMKD4",
+    "name": "Star Natural Brown.jpg"
+   },
+   {
+    "id": "1WPFoO_M-MZTQCreLa8pIoy6ILSir6SnJ",
+    "name": "star natural brown roll.png"
+   }
+  ]
+ },
+ "MDW-WEB-169573-07": {
+  "match": "name",
+  "media": [
+   {
+    "id": "1bdpoZ9wYrgBTs7iye-ulXvplGUnjaR6j",
+    "name": "Star Natural Mix 1.jpeg"
+   },
+   {
+    "id": "18ktE6qqsfrxAOzOIYBRsOEksRJr5c6fS",
+    "name": "Star Natural Mix 2.jpeg"
+   },
+   {
+    "id": "1nKIVmyyeuDAZDSsu8jrXYvoea3sLGI-M",
+    "name": "Star Natural Mix 3.jpeg"
+   },
+   {
+    "id": "1lEL1GmUY-O9s_LiECh-3HqchBue3YmY_",
+    "name": "Star Natural Mix Roll.png"
+   }
+  ]
+ },
+ "MDW-WEB-169573-09": {
+  "match": "name",
+  "media": [
+   {
+    "id": "1f9ic2fdRdABVPetlzzFQmoqCLptuh9cv",
+    "name": "Square Natural Dark.jpg"
+   },
+   {
+    "id": "19nBddNqq7DjYpkhAJrZX0d5ZBQ5AcjAe",
+    "name": "Square Natural dark roll.png"
+   }
+  ]
+ },
+ "MDW-WEB-169573-10": {
+  "match": "name",
+  "media": [
+   {
+    "id": "1v66RM4Yx0EFbcvNziDKCfaRlhPFFRkOL",
+    "name": "Square Natural Brown 1.jpeg"
+   },
+   {
+    "id": "1B8yUWSCT6vMd7S6-GcAThA5L4hucOXwG",
+    "name": "Square Natural Brown 2.jpeg"
+   },
+   {
+    "id": "1cCnRE_sELdgPvW5MyG7-dMq_MQ6_NAzO",
+    "name": "Square Natural Brown 3.jpeg"
+   },
+   {
+    "id": "1VzFsaHlTB5gNP-bIp4PlIK7k5mSNRI8i",
+    "name": "Square Natural Brown Roll.png"
+   }
+  ]
+ },
+ "MDW-WEB-169573-11": {
+  "match": "name",
+  "media": [
+   {
+    "id": "17lruK6n4Kh_OHrHJmfFUmLFXTzzvBOfO",
+    "name": "Square Natural Mix 1.jpeg"
+   },
+   {
+    "id": "1oqQXyWLE95RO0hlNEJSoE-Ns-YNx1NxV",
+    "name": "Square Natural Mix 2.jpeg"
+   },
+   {
+    "id": "19HOtiguh_fKq5BrgkOGKOnOWg_0sc96o",
+    "name": "Square Natural Mix 3.jpeg"
+   },
+   {
+    "id": "1zYo5n9u7dvkikViZJBER2NP0is2-49RS",
+    "name": "Square Natural Mix Roll.png"
+   }
+  ]
+ },
+ "MDW-WEB-169573-12": {
+  "match": "name",
+  "media": [
+   {
+    "id": "172TpIin-IGIt07W-fc0LV_JLCsPzGikq",
+    "name": "Square Yellow.jpg"
+   }
+  ]
+ },
+ "MDW-WEB-169573-13": {
+  "match": "name",
+  "media": [
+   {
+    "id": "1nJePBZW2jSQ_wUGIZh0VczGalokoxLhF",
+    "name": "Diamond Natural Dark 1.jpeg"
+   },
+   {
+    "id": "1MXrYekffhtjWRPmI43CjLFM7eeUDY8gd",
+    "name": "Diamond Natural Dark 2.jpeg"
+   },
+   {
+    "id": "1L05N9RFSd_zW40ekfq4FlIWrzAG7pqY2",
+    "name": "Diamond Natural Dark 3.jpeg"
+   },
+   {
+    "id": "1eseQ20UIQC49FpF0GOlW0bAAjRdhvkxM",
+    "name": "Diamond Natural Dark Roll.png"
+   }
+  ]
+ },
+ "MDW-WEB-169573-14": {
+  "match": "name",
+  "media": [
+   {
+    "id": "1Z3fQdlhgmMpOIu_EaIuek9GTSH1UUk_t",
+    "name": "Diamond Natural Brown 1.jpeg"
+   },
+   {
+    "id": "1JnplmnjC3-lPAbMDeTKBHh8Ew8wWbfXC",
+    "name": "Diamond Natural Brown 2.jpeg"
+   },
+   {
+    "id": "1XkeYFwuMj4N8Q0sZpjqLi0sW3-hIK5gG",
+    "name": "Diamond Natural Brown 3.jpeg"
+   },
+   {
+    "id": "19EQX9gl-sn2brGovD5XnGGHZTg0n1jJu",
+    "name": "Diamond Natural Brown Roll.png"
+   }
+  ]
+ }
+}

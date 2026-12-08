@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import type { Product } from '../types';
 import { hasPrice } from '../lib/price';
+import { sized } from '../lib/drive';
 
 interface ProductCardProps {
   product: Product;
@@ -29,7 +30,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onSelect, onE
       <div className="relative aspect-square w-full overflow-hidden bg-neutral-100">
         {!imgError && product.primary_image ? (
           <img
-            src={product.primary_image}
+            src={sized(product.primary_image, 640)}
             alt={`${product.design_code} ${product.name}`}
             loading="lazy"
             className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 ease-out"

@@ -3,6 +3,8 @@ import rawCatalogue from './data/catalogue.json';
 import type { Product, SpatialStageConfig } from './types';
 import { IntroLoader } from './components/IntroLoader';
 import { Navbar } from './components/Navbar';
+import productMedia from './data/product-media.json';
+import { driveImage } from './lib/drive';
 import { PhotoHero } from './components/hero/PhotoHero';
 import { FeaturedCollections } from './components/FeaturedCollections';
 import { Applications } from './components/Applications';
@@ -277,7 +279,13 @@ export function App() {
       .filter((p) => !deletedSet.has(p.id))
       .map((p) => {
         const override = productOverrides[p.id] || {};
-        const withOverride = { ...p, ...override };
+        let withOverride = { ...p, ...override };
+        // higher-resolution manufacturer photos from Drive (exact code/name matches only)
+        const media = (productMedia as Record<string, { media: { id: string }[] }>)[p.id]?.media;
+        if (media?.length && !override.primary_image) {
+          const drive = media.map((m) => driveImage(m.id, 1600));
+          withOverride = { ...withOverride, primary_image: drive[0], gallery: [...drive, ...(p.gallery || [])] };
+        }
         return customImages[p.id]
           ? { ...withOverride, primary_image: customImages[p.id] }
           : withOverride;

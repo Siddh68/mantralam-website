@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import type { Product } from '../types';
 import { hasPrice } from '../lib/price';
+import { sized } from '../lib/drive';
 
 interface ProductModalProps {
   product: Product | null;
@@ -21,8 +22,12 @@ export const ProductModal: React.FC<ProductModalProps> = ({
 }) => {
   const [imgError, setImgError] = useState(false);
   const [selectedThickness, setSelectedThickness] = useState<string | null>(null);
+  const [activeImg, setActiveImg] = useState(0);
+  useEffect(() => { setActiveImg(0); setImgError(false); }, [product?.id]);
 
   if (!product) return null;
+  const images = Array.from(new Set([product.primary_image, ...(product.gallery || [])].filter(Boolean))) as string[];
+  const mainImg = images[Math.min(activeImg, images.length - 1)];
 
   return (
     <div 
@@ -47,12 +52,14 @@ export const ProductModal: React.FC<ProductModalProps> = ({
         <div className="w-full md:w-1/2 flex flex-col gap-4">
           <div className="aspect-square w-full max-w-[340px] sm:max-w-none mx-auto bg-neutral-100 border border-neutral-200 rounded-md flex items-center justify-center overflow-hidden">
             {!imgError && product.primary_image ? (
-              <img 
-                src={product.primary_image} 
-                alt={`${product.design_code} - ${product.name}`}
-                className="w-full h-full object-cover"
-                onError={() => setImgError(true)}
-              />
+              <a href={sized(mainImg, 2400)} target="_blank" rel="noreferrer" className="block w-full h-full cursor-zoom-in" title="Open full size">
+                <img
+                  src={sized(mainImg, 1200)}
+                  alt={`${product.design_code} - ${product.name}`}
+                  className="w-full h-full object-cover"
+                  onError={() => setImgError(true)}
+                />
+              </a>
             ) : (
               <div className="w-full h-full flex flex-col items-center justify-center p-8 text-center bg-neutral-100">
                 <span className="text-xs uppercase tracking-wider text-neutral-500 font-semibold mb-1">
@@ -68,6 +75,23 @@ export const ProductModal: React.FC<ProductModalProps> = ({
               </div>
             )}
           </div>
+
+          {images.length > 1 && (
+            <div className="flex gap-2 overflow-x-auto no-scrollbar" role="list" aria-label="Product photos">
+              {images.map((src, i) => (
+                <button
+                  key={src}
+                  type="button"
+                  role="listitem"
+                  onClick={() => { setActiveImg(i); setImgError(false); }}
+                  className={`shrink-0 w-16 h-16 rounded overflow-hidden border ${i === activeImg ? 'border-neutral-900' : 'border-neutral-200 opacity-70 hover:opacity-100'}`}
+                  aria-label={`Photo ${i + 1} of ${images.length}`}
+                >
+                  <img src={sized(src, 160)} alt="" className="w-full h-full object-cover" loading="lazy" />
+                </button>
+              ))}
+            </div>
+          )}
 
           {/* Admin Photo Replacement Button */}
           {isAdminAuthenticated && (
