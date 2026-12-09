@@ -1,11 +1,15 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowUpRight, Columns2, Plus } from 'lucide-react';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
+import { ArrowUpRight, Columns2, Plus, Camera } from 'lucide-react';
+
+// the visualiser (and its in-browser AI model) loads only when someone opens it
+const RoomVisualiser = lazy(() => import('../visualiser/RoomVisualiser'));
 import type { Product } from '../../types';
 import { driveImage, driveOriginal } from '../../lib/drive';
 import { type Collection, loadLibrary, toProduct } from '../../lib/collections';
 import { STUDIO_ROOMS, type StudioFinish } from './studioRooms';
 
 interface Props {
+  products: Product[];
   onOpenCollection: (slug: string) => void;
   onEnquire: (p: Product) => void;
   onAddToEnquiry: (p: Product) => void;
@@ -15,13 +19,14 @@ const SRC = (id: string, w: number) => driveImage(id, w);
 const norm = (c: string) => c.replace(/\D/g, '');
 
 /** "One room, every finish": the manufacturers' renders of the same room, swapped in place. */
-export function MaterialStudio({ onOpenCollection, onEnquire, onAddToEnquiry }: Props) {
+export function MaterialStudio({ products, onOpenCollection, onEnquire, onAddToEnquiry }: Props) {
   const [roomIdx, setRoomIdx] = useState(0);
   const [finishIdx, setFinishIdx] = useState(0);
   const [seen, setSeen] = useState<Set<string>>(() => new Set([STUDIO_ROOMS[0].finishes[0].id]));
   const [compare, setCompare] = useState<number | null>(null);
   const [split, setSplit] = useState(50);
   const [library, setLibrary] = useState<Collection[] | null>(null);
+  const [ownRoom, setOwnRoom] = useState(false);
   const stage = useRef<HTMLDivElement>(null);
   const dragging = useRef(false);
 
@@ -92,6 +97,15 @@ export function MaterialStudio({ onOpenCollection, onEnquire, onAddToEnquiry }: 
             The same room, photographed by the manufacturers in each of their finishes. Change the wall, compare two side by side, and add the one you like to your enquiry.
           </p>
         </header>
+
+        <button type="button" className="ms-own" onClick={() => setOwnRoom(true)}>
+          <span className="ms-own-icon"><Camera size={20} /></span>
+          <span className="ms-own-text">
+            <strong>Try it in your own room</strong>
+            <span>Upload a photo of your wall or wardrobe, tap the surface, and see our laminates on it — with suggestions picked for your room.</span>
+          </span>
+          <ArrowUpRight size={18} />
+        </button>
 
         <div className="ms-rooms" role="tablist" aria-label="Room">
           {STUDIO_ROOMS.map((r, i) => (
@@ -191,6 +205,11 @@ export function MaterialStudio({ onOpenCollection, onEnquire, onAddToEnquiry }: 
           </aside>
         </div>
       </div>
+      {ownRoom && (
+        <Suspense fallback={<div className="rv rv--loading"><span className="rv-spinner" /></div>}>
+          <RoomVisualiser products={products} onClose={() => setOwnRoom(false)} onEnquire={onEnquire} onAddToEnquiry={onAddToEnquiry} />
+        </Suspense>
+      )}
     </section>
   );
 }

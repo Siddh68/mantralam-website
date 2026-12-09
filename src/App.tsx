@@ -446,6 +446,7 @@ export function App() {
 
         {/* 3a. Material Studio: one manufacturer room in each finish */}
         <MaterialStudio
+          products={allProducts}
           onOpenCollection={setOpenCollection}
           onEnquire={(p) => setEnquiryProduct(p)}
           onAddToEnquiry={handleAddToEnquiry}
