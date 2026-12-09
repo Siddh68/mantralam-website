@@ -1,5 +1,5 @@
-import { useEffect, useMemo, useState } from 'react';
-import { Search, ArrowUpRight, LayoutGrid, Layers, X } from 'lucide-react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { Search, ArrowUpRight, LayoutGrid, Layers, X, ChevronLeft, ChevronRight } from 'lucide-react';
 import type { Product } from '../../types';
 import { type Collection, categoryRank, loadLibrary, toProduct } from '../../lib/collections';
 import { sized } from '../../lib/drive';
@@ -27,6 +27,8 @@ interface Item { p: Product; category: string; range: string; slug: string | nul
 
 const HASH = '#collection/';
 const PAGE = 48;
+/** pseudo-category: the products listed on the website (with prices) */
+const OURS = 'Our products';
 const digits = (s: string) => s.replace(/\D/g, '');
 const norm = (s: string) => s.toLowerCase().replace(/[\s\-_.]/g, '');
 
@@ -66,7 +68,8 @@ export function Catalogue(props: Props) {
   const [failed, setFailed] = useState(false);
   const [view, setView] = useState<'designs' | 'ranges'>('designs');
   const [range, setRange] = useState('');
-  const [shown, setShown] = useState(PAGE);
+  const [page, setPage] = useState(1);
+  const nextRange = useRef('');
 
   useEffect(() => { loadLibrary().then(setLib, () => setFailed(true)); }, []);
 
@@ -110,7 +113,7 @@ export function Catalogue(props: Props) {
   const ranges = useMemo(() => {
     const m = new Map<string, { name: string; slug: string | null; n: number }>();
     for (const i of items) {
-      if (category !== 'All' && i.category !== category) continue;
+      if (category !== 'All' && (category === OURS ? !i.site : i.category !== category)) continue;
       const r = m.get(i.range) ?? { name: i.range, slug: i.slug, n: 0 };
       r.n++; r.slug ??= i.slug;
       m.set(i.range, r);
@@ -122,17 +125,36 @@ export function Catalogue(props: Props) {
     const s = query.trim().toLowerCase();
     const ns = norm(s);
     return items
-      .filter((i) => (category === 'All' || i.category === category) && (!range || i.range === range))
+      .filter((i) => (category === 'All' || (category === OURS ? i.site : i.category === category)) && (!range || i.range === range))
       .filter((i) => !s || norm(i.p.design_code).includes(ns) || i.p.name.toLowerCase().includes(s) || i.range.toLowerCase().includes(s)
         || i.p.colour.toLowerCase().includes(s) || i.category.toLowerCase().includes(s))
       // category order, and within a category the best photographs first
-      .sort((a, b) => categoryRank(a.category) - categoryRank(b.category) || b.quality - a.quality || Number(b.site) - Number(a.site));
+      // our own products first, then by category, best photographs first
+      .sort((a, b) => Number(b.site) - Number(a.site) || categoryRank(a.category) - categoryRank(b.category) || b.quality - a.quality);
   }, [items, category, range, query]);
 
-  useEffect(() => setShown(PAGE), [category, range, query]);
-  useEffect(() => setRange(''), [category]);
+  useEffect(() => setPage(1), [category, range, query]);
+  const pages = Math.max(1, Math.ceil(filtered.length / PAGE));
+  const goPage = (n: number) => { setPage(n); document.getElementById('catalogue')?.scrollIntoView({ behavior: 'smooth' }); };
+  useEffect(() => { setRange(nextRange.current); nextRange.current = ''; }, [category]);
 
-  const collections = useMemo(() => (lib ?? []).filter((c) => category === 'All' || c.category === category), [lib, category]);
+  // range cards: the Drive collections, plus website ranges that have no collection of their own
+  const rangeCards = useMemo(() => {
+    const cards: { key: string; name: string; category: string; cover: string | null; counts: string; slug: string | null }[] = [];
+    const n = (x: number, w: string) => (x ? `${x.toLocaleString('en-IN')} ${w}${x === 1 ? '' : 's'}` : '');
+    for (const c of lib ?? []) {
+      if (c.category === 'Catalogues') continue;
+      const designs = items.filter((i) => i.slug === c.slug).length;
+      cards.push({ key: c.slug, name: c.name, category: c.category, cover: c.cover, slug: c.slug,
+        counts: [n(designs, 'design'), n(c.images.length, 'photo'), n(c.videos.length, 'video'), n(c.pdfs.length, 'catalogue')].filter(Boolean).join(' · ') });
+    }
+    const siteOnly = new Map<string, Item[]>();
+    for (const i of items) if (i.site && !i.slug) siteOnly.set(i.range, [...(siteOnly.get(i.range) ?? []), i]);
+    for (const [name, list] of siteOnly) cards.push({ key: `site:${name}`, name, category: list[0].category, cover: list[0].p.primary_image || null, slug: null, counts: n(list.length, 'design') });
+    return cards.sort((a, b) => categoryRank(a.category) - categoryRank(b.category));
+  }, [lib, items]);
+  const rangeCount = (cat: string) => rangeCards.filter((r) => cat === 'All' || r.category === cat).length;
+  const visibleRanges = rangeCards.filter((r) => category === 'All' || category === OURS || r.category === category);
   const current = open ? lib?.find((c) => c.slug === open) : undefined;
   const rangeSlug = range ? ranges.find((r) => r.name === range)?.slug : null;
 
@@ -148,7 +170,7 @@ export function Catalogue(props: Props) {
           <p className="ct-lede">
             Laminates, louvers, charcoal and stone panels, alabaster, acrylics and cane — every design from our own range and the manufacturers' catalogues, in one place.
             <span className="ct-stats">
-              {items.length.toLocaleString('en-IN')} designs · {(lib?.length ?? 0) || '…'} ranges
+              {items.length.toLocaleString('en-IN')} designs · {rangeCards.length || '…'} ranges · {items.filter((i) => i.site).length} with prices
             </span>
           </p>
         </header>
@@ -167,11 +189,16 @@ export function Catalogue(props: Props) {
 
         <div className="dc-cats ct-cats" role="tablist" aria-label="Category">
           <button type="button" role="tab" aria-selected={category === 'All'} className={category === 'All' ? 'is-on' : ''} onClick={() => onCategory('All')}>
-            All <span>{items.length.toLocaleString('en-IN')}</span>
+            All <span>{view === 'ranges' ? rangeCards.length : items.length.toLocaleString('en-IN')}</span>
           </button>
+          {view === 'designs' && (
+            <button type="button" role="tab" aria-selected={category === OURS} className={`ct-ours${category === OURS ? ' is-on' : ''}`} onClick={() => onCategory(OURS)}>
+              {OURS} <span>{items.filter((i) => i.site).length}</span>
+            </button>
+          )}
           {categories.map(([name, n]) => (
             <button key={name} type="button" role="tab" aria-selected={category === name} className={category === name ? 'is-on' : ''} onClick={() => onCategory(name)}>
-              {name} <span>{n}</span>
+              {name} <span>{view === 'ranges' ? rangeCount(name) : n}</span>
             </button>
           ))}
         </div>
@@ -180,7 +207,7 @@ export function Catalogue(props: Props) {
 
         {view === 'designs' ? (
           <>
-            {category !== 'All' && ranges.length > 1 && (
+            {category !== 'All' && category !== OURS && ranges.length > 1 && (
               <div className="ct-ranges">
                 <select value={range} onChange={(e) => setRange(e.target.value)} aria-label="Range">
                   <option value="">All ranges in {category}</option>
@@ -194,13 +221,14 @@ export function Catalogue(props: Props) {
               </div>
             )}
             <p className="ct-count">
+              {filtered.length > PAGE && `${((page - 1) * PAGE + 1).toLocaleString('en-IN')}–${Math.min(page * PAGE, filtered.length).toLocaleString('en-IN')} of `}
               {filtered.length.toLocaleString('en-IN')} design{filtered.length === 1 ? '' : 's'}
               {range ? ` in ${range}` : category !== 'All' ? ` in ${category}` : ''}
               {query.trim() ? ` matching “${query.trim()}”` : ''}
             </p>
             {filtered.length ? (
               <div className="ct-grid">
-                {filtered.slice(0, shown).map((i) => (
+                {filtered.slice((page - 1) * PAGE, page * PAGE).map((i) => (
                   <ProductCard key={i.p.id} product={i.p} brand={i.range} onSelect={onSelectProduct} onEnquire={onEnquire} onAdd={onAddToEnquiry} />
                 ))}
               </div>
@@ -210,33 +238,43 @@ export function Catalogue(props: Props) {
                 <button type="button" className="sx-pill" onClick={() => { onQuery(''); onCategory('All'); setRange(''); }}>Show everything</button>
               </div>
             )}
-            {filtered.length > shown && (
-              <div className="ct-more">
-                <button type="button" onClick={() => setShown((n) => n + PAGE * 2)}>
-                  Show more <span>{Math.min(PAGE * 2, filtered.length - shown)} of {(filtered.length - shown).toLocaleString('en-IN')} left</span>
-                </button>
-              </div>
+            {pages > 1 && (
+              <nav className="ct-pager" aria-label="Pages">
+                <button type="button" disabled={page === 1} onClick={() => goPage(page - 1)} aria-label="Previous page"><ChevronLeft size={16} /> <span>Previous</span></button>
+                <span className="ct-pages">
+                  {Array.from({ length: pages }, (_, k) => k + 1)
+                    .filter((n) => n === 1 || n === pages || Math.abs(n - page) <= 1)
+                    .map((n, k, arr) => (
+                      <span key={n}>
+                        {k > 0 && n - arr[k - 1] > 1 && <em>…</em>}
+                        <button type="button" className={n === page ? 'is-on' : ''} aria-current={n === page ? 'page' : undefined} onClick={() => goPage(n)}>{n}</button>
+                      </span>
+                    ))}
+                </span>
+                <button type="button" disabled={page === pages} onClick={() => goPage(page + 1)} aria-label="Next page"><span>Next</span> <ChevronRight size={16} /></button>
+              </nav>
             )}
           </>
         ) : (
-          <div className="dc-grid">
-            {!lib && !failed && Array.from({ length: 8 }, (_, k) => <div key={k} className="dc-card is-loading" />)}
-            {collections.map((c) => (
-              <button key={c.slug} type="button" className="dc-card" onClick={() => onOpen(c.slug)}>
-                <span className="dc-cover">
-                  {c.cover ? <img referrerPolicy="no-referrer" src={sized(c.cover, 720)} alt="" loading="lazy" /> : <span className="dc-cover-none">{c.name}</span>}
-                </span>
-                <span className="dc-meta">
-                  <span className="dc-cat">{c.category}</span>
-                  <span className="dc-name">{c.name} <ArrowUpRight size={16} /></span>
-                  <span className="dc-counts">
-                    {[[c.products.length, 'design'], [c.images.length, 'photo'], [c.videos.length, 'video'], [c.pdfs.length, 'catalogue']]
-                      .filter(([n]) => n).map(([n, w]) => `${(n as number).toLocaleString('en-IN')} ${w}${n === 1 ? '' : 's'}`).join(' · ')}
+          <>
+            <p className="ct-count">{visibleRanges.length} range{visibleRanges.length === 1 ? '' : 's'}{category !== 'All' && category !== OURS ? ` in ${category}` : ''}</p>
+            <div className="dc-grid">
+              {!lib && !failed && Array.from({ length: 8 }, (_, k) => <div key={k} className="dc-card is-loading" />)}
+              {visibleRanges.map((c) => (
+                <button key={c.key} type="button" className="dc-card"
+                  onClick={() => { if (c.slug) return onOpen(c.slug); if (c.category === category) setRange(c.name); else { nextRange.current = c.name; onCategory(c.category); } setView('designs'); }}>
+                  <span className="dc-cover">
+                    {c.cover ? <img referrerPolicy="no-referrer" src={sized(c.cover, 720)} alt="" loading="lazy" /> : <span className="dc-cover-none">{c.name}</span>}
                   </span>
-                </span>
-              </button>
-            ))}
-          </div>
+                  <span className="dc-meta">
+                    <span className="dc-cat">{c.category}</span>
+                    <span className="dc-name">{c.name} <ArrowUpRight size={16} /></span>
+                    <span className="dc-counts">{c.counts}</span>
+                  </span>
+                </button>
+              ))}
+            </div>
+          </>
         )}
 
         <div className="ct-foot">

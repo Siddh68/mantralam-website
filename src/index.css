@@ -518,3 +518,15 @@ html[data-hero-dusk] .site-nav.is-overlay .site-nav-enquiry { background: #f3efe
   .ct-grid .pc-actions { justify-content: space-between; }
   .ct-grid .pc-actions button:last-child { flex: 1; }
 }
+.ct-ours { border-color: var(--color-ink) !important; }
+.ct-pager { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 34px; flex-wrap: wrap; }
+.ct-pager > button { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 600; padding: 10px 16px; border-radius: 999px; border: 1px solid var(--color-line); background: #fff; color: var(--color-ink); }
+.ct-pager > button:hover:not(:disabled) { border-color: var(--color-ink); }
+.ct-pager > button:disabled { opacity: .35; }
+.ct-pages { display: flex; align-items: center; gap: 4px; }
+.ct-pages > span { display: inline-flex; align-items: center; gap: 4px; }
+.ct-pages em { font-style: normal; color: var(--color-mute); padding: 0 2px; }
+.ct-pages button { min-width: 38px; height: 38px; border-radius: 999px; font-size: 13px; font-weight: 600; color: var(--color-ink-soft); }
+.ct-pages button:hover { background: rgba(0,0,0,.05); }
+.ct-pages button.is-on { background: var(--color-ink); color: #fff; }
+@media (max-width: 520px) { .ct-pager > button span { display: none; } .ct-pager > button { padding: 10px 12px; } }

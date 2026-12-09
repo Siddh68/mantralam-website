@@ -5,6 +5,7 @@ import { IntroLoader } from './components/IntroLoader';
 import { Navbar } from './components/Navbar';
 import productMedia from './data/product-media.json';
 import siteImageUpgrades from './data/site-image-upgrades.json';
+import sitePhotoEnhanced from './data/site-photo-enhanced.json';
 import { driveImage } from './lib/drive';
 import { PhotoHero } from './components/hero/PhotoHero';
 import { Catalogue } from './components/collections/Catalogue';
@@ -291,6 +292,15 @@ export function App() {
         const sharper = (siteImageUpgrades as Record<string, string>)[p.id];
         if (!media?.length && sharper && !override.primary_image) {
           withOverride = { ...withOverride, primary_image: `./${sharper}`, gallery: [`./${sharper}`, p.primary_image, ...(p.gallery || [])] };
+        }
+        // otherwise the AI-enhanced photo (scripts/enhance-site-photos.py); originals stay in the gallery
+        const enhanced = (sitePhotoEnhanced as Record<string, string>)[p.id];
+        if (!media?.length && !sharper && enhanced && !override.primary_image) {
+          withOverride = { ...withOverride, primary_image: `./${enhanced}`, gallery: [`./${enhanced}`, ...(p.gallery || [])] };
+        } else if (!override.primary_image && withOverride.primary_image === p.edgeband_image) {
+          // never lead with the thin edge-band strip when a photo of the laminate itself exists
+          const laminate = (p.gallery || []).find((g) => g !== p.edgeband_image);
+          if (laminate) withOverride = { ...withOverride, primary_image: laminate };
         }
         return customImages[p.id]
           ? { ...withOverride, primary_image: customImages[p.id] }
