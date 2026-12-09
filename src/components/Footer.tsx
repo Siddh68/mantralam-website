@@ -54,7 +54,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdmin }) => {
               <li><a href="#collection/mantralam-laminates" className="hover:text-white transition-colors">Mantra Lam laminates</a></li>
               <li><a href="#collection/rattanex" className="hover:text-white transition-colors">Rattanex cane webbing</a></li>
               <li><a href="#studio" className="hover:text-white transition-colors">Material Studio</a></li>
-              <li><a href="#ranges" className="hover:text-white transition-colors">Website catalogue</a></li>
+              <li><a href="#catalogue" className="hover:text-white transition-colors">Full catalogue</a></li>
             </ul>
           </div>
 

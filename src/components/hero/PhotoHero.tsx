@@ -117,7 +117,7 @@ function FilmHero({ onShowCollection, onOpenStudio }: Props) {
     const p = i === N - 1 ? 1 : (i + 0.25) / (N - 1 + 0.6);
     scrollTo({ top: track.offsetTop + total * p, behavior: 'smooth' });
   };
-  const skip = () => document.getElementById('collections')?.scrollIntoView({ behavior: 'smooth' });
+  const skip = () => document.getElementById('catalogue')?.scrollIntoView({ behavior: 'smooth' });
 
   return (
     <section ref={trackRef} className="film-track" style={{ height: `${N * 92 + 60}vh` }} aria-label="Rooms finished with Mantra Lam and Mystic surfaces">
@@ -183,7 +183,7 @@ function SceneCopy({ s, index, active, onShowCollection, onOpenStudio, onSkip }:
         )}
         {last && (
           <>
-            <button type="button" className="btn btn--light" tabIndex={active ? 0 : -1} onClick={onSkip}>Explore collections</button>
+            <button type="button" className="btn btn--light" tabIndex={active ? 0 : -1} onClick={onSkip}>Explore the catalogue</button>
             <button type="button" className="btn btn--ghost-light" tabIndex={active ? 0 : -1} onClick={onOpenStudio}>Open the Material Studio</button>
           </>
         )}
@@ -204,7 +204,7 @@ function StillHero({ onShowCollection, onOpenStudio }: Props) {
           <h1 className="film-title is-static">{first.title.map((l) => <span className="line" key={l}><span>{l}</span></span>)}</h1>
           <p className="film-body">{first.body}</p>
           <div className="film-actions">
-            <button type="button" className="btn btn--light" onClick={() => document.getElementById('collections')?.scrollIntoView()}>Explore collections</button>
+            <button type="button" className="btn btn--light" onClick={() => document.getElementById('catalogue')?.scrollIntoView()}>Explore the catalogue</button>
             <button type="button" className="btn btn--ghost-light" onClick={onOpenStudio}>Open the Material Studio</button>
           </div>
         </div>

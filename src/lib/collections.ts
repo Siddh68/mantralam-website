@@ -27,7 +27,7 @@ let library: Promise<Collection[]> | null = null;
 /** Showroom order: hero ranges first, supplies and brochures last. */
 export const CATEGORY_ORDER = [
   'Louvers', 'Charcoal panels', 'Alabaster & backlit', 'Stone & PU panels', 'Acrylic & gloss sheets',
-  'Decorative panels', 'Laminates', 'Polymer & ASA sheets', 'Cane & rattan', 'Mosaic & highlighters', 'Accessories', 'Catalogues',
+  'Decorative panels', 'Laminates', 'Polymer & ASA sheets', 'Cane & rattan', 'Mosaic & highlighters', 'Plywood & boards', 'Accessories', 'Catalogues',
 ];
 export const categoryRank = (c: string) => { const i = CATEGORY_ORDER.indexOf(c); return i < 0 ? CATEGORY_ORDER.length - 1.5 : i; };
 

@@ -15,9 +15,8 @@ interface NavbarProps {
 }
 
 const LINKS: Array<[string, string]> = [
-  ['#collections', 'Collections'],
-  ['#studio', 'Material Studio'],
   ['#catalogue', 'Catalogue'],
+  ['#studio', 'Material Studio'],
   ['#applications', 'Applications'],
   ['#contact', 'Contact'],
 ];

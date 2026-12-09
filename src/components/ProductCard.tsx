@@ -7,14 +7,19 @@ interface ProductCardProps {
   product: Product;
   onSelect: (product: Product) => void;
   onEnquire: (product: Product) => void;
+  /** quick add to the enquiry list */
+  onAdd?: (product: Product) => void;
+  /** range / brand label shown on the photo */
+  brand?: string;
 }
 
-export const ProductCard: React.FC<ProductCardProps> = ({ product, onSelect, onEnquire }) => {
+export const ProductCard: React.FC<ProductCardProps> = ({ product, onSelect, onEnquire, onAdd, brand: rangeLabel }) => {
   const [imgError, setImgError] = useState(false);
 
   // Extract brand name cleanly
-  let brand = 'Mahaveer Decor';
-  if (product.name.includes('Mantra Lam')) brand = 'Mantra Lam';
+  let brand = rangeLabel || 'Mahaveer Decor';
+  if (rangeLabel) { /* given by the catalogue */ }
+  else if (product.name.includes('Mantra Lam')) brand = 'Mantra Lam';
   else if (product.name.includes('Axilam')) brand = 'Axilam';
   else if (product.name.includes('Mystic 3D') || product.name.includes('Mystic')) brand = 'Mystic 3D';
   else if (product.name.includes('Rattanex') || product.design_code.startsWith('RTX')) brand = 'Rattanex';
@@ -51,13 +56,13 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onSelect, onE
         )}
 
         {/* Brand Label */}
-        <div className="absolute top-2.5 left-2.5 bg-white/95 px-2 py-0.5 text-xs text-neutral-700 border border-neutral-200 rounded-sm font-medium">
+        <div className="pc-brand absolute top-2.5 left-2.5 max-w-[80%] truncate bg-white/95 px-2 py-0.5 text-xs text-neutral-700 border border-neutral-200 rounded-sm font-medium">
           {brand}
         </div>
 
         {/* Edge-band indicator */}
         {product.edgeband_image && (
-          <div className="absolute top-2.5 right-2.5 bg-neutral-900 text-white px-2 py-0.5 text-[11px] rounded-sm font-medium">
+          <div className="pc-band absolute top-2.5 right-2.5 bg-neutral-900 text-white px-2 py-0.5 text-[11px] rounded-sm font-medium">
             Matching Band
           </div>
         )}
@@ -70,7 +75,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onSelect, onE
             <span className="text-xs font-semibold text-neutral-900">
               {product.design_code || 'Standard'}
             </span>
-            <span className="text-xs text-neutral-500 truncate">
+            <span className="pc-cat text-xs text-neutral-500 truncate">
               {product.category}
             </span>
           </div>
@@ -79,23 +84,19 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onSelect, onE
             {product.name}
           </h3>
 
-          <div className="text-xs text-neutral-600 mt-2 flex items-center flex-wrap gap-x-1.5 gap-y-0.5">
-            <span>{product.finish || 'Standard Finish'}</span>
-            <span className="text-neutral-400">/</span>
-            <span>{product.dimensions || '8 x 4 ft'}</span>
-            {product.thickness && (
-              <>
-                <span className="text-neutral-400">/</span>
-                <span className="font-medium text-neutral-800">
-                  {product.thickness}
-                </span>
-              </>
-            )}
-          </div>
+          {(() => {
+            const facts = [product.colour, product.finish, product.dimensions, product.thickness].filter(Boolean);
+            return facts.length ? (
+              <div className="text-xs text-neutral-600 mt-2 line-clamp-1">{facts.join(' / ')}</div>
+            ) : null;
+          })()}
+          {product.approval_status === 'needs_review' && (
+            <div className="text-[11px] text-amber-700 mt-1.5">Code to be confirmed</div>
+          )}
         </div>
 
         {/* Price and Action */}
-        <div className="pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
+        <div className="pc-foot pt-3 border-t border-neutral-100 flex items-center justify-between gap-2">
           <div>
             {!hasPrice(product) ? (
               <span className="text-xs font-medium text-neutral-600">
@@ -115,6 +116,16 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onSelect, onE
             )}
           </div>
 
+          <div className="pc-actions flex items-center gap-1.5">
+          {onAdd && (
+            <button
+              type="button"
+              onClick={(e) => { e.stopPropagation(); onAdd(product); }}
+              className="text-xs font-semibold w-7 h-7 grid place-items-center border border-neutral-300 text-neutral-800 hover:bg-neutral-900 hover:text-white rounded transition-colors"
+              aria-label={`Add ${product.design_code} to enquiry list`}
+              title="Add to enquiry list"
+            >+</button>
+          )}
           <button
             type="button"
             onClick={(e) => {
@@ -125,6 +136,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onSelect, onE
           >
             {hasPrice(product) ? 'Enquire' : 'Request price'}
           </button>
+          </div>
         </div>
       </div>
     </article>

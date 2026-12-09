@@ -4,13 +4,12 @@ import type { Product, SpatialStageConfig } from './types';
 import { IntroLoader } from './components/IntroLoader';
 import { Navbar } from './components/Navbar';
 import productMedia from './data/product-media.json';
+import siteImageUpgrades from './data/site-image-upgrades.json';
 import { driveImage } from './lib/drive';
 import { PhotoHero } from './components/hero/PhotoHero';
-import { FeaturedCollections } from './components/FeaturedCollections';
-import { DriveCollections } from './components/collections/DriveCollections';
+import { Catalogue } from './components/collections/Catalogue';
 import { MaterialStudio } from './components/studio/MaterialStudio';
 import { Applications } from './components/Applications';
-import { ProductCard } from './components/ProductCard';
 import { ProductModal } from './components/ProductModal';
 import { EnquiryModal } from './components/EnquiryModal';
 import { AboutSection } from './components/AboutSection';
@@ -19,7 +18,6 @@ import { Footer } from './components/Footer';
 import { EnquiryListModal } from './components/EnquiryListModal';
 // admin tools load only when /admin is opened
 const AdminPage = lazy(() => import('./pages/AdminPage').then((m) => ({ default: m.AdminPage })));
-import { Search, Lock } from 'lucide-react';
 
 const baseProducts: Product[] = rawCatalogue as Product[];
 
@@ -289,6 +287,11 @@ export function App() {
           const drive = media.map((m) => driveImage(m.id, 1600));
           withOverride = { ...withOverride, primary_image: drive[0], gallery: [...drive, ...(p.gallery || [])] };
         }
+        // otherwise a sharper crop of the same design from the manufacturer's catalogue page
+        const sharper = (siteImageUpgrades as Record<string, string>)[p.id];
+        if (!media?.length && sharper && !override.primary_image) {
+          withOverride = { ...withOverride, primary_image: `./${sharper}`, gallery: [`./${sharper}`, p.primary_image, ...(p.gallery || [])] };
+        }
         return customImages[p.id]
           ? { ...withOverride, primary_image: customImages[p.id] }
           : withOverride;
@@ -331,39 +334,6 @@ export function App() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, [currentView]);
 
-  // Category list
-  const categories = useMemo(() => {
-    return [
-      { id: 'All', label: 'All Materials (80)' },
-      { id: 'Laminate Sheet', label: 'Decorative Laminates (20)' },
-      { id: 'Wall Panel', label: 'Charcoal 3D Panels (24)' },
-      { id: 'Webbing Roll', label: 'Cane Webbing (16)' },
-      { id: 'axilam laminated sheet', label: 'Axilam Woodgrains (6)' },
-      { id: 'Acrylic Laminates', label: 'Acrylic Marble Slabs (3)' },
-      { id: 'Plywood Board', label: 'Plywood & Boards (5)' },
-      { id: 'Charcoal Wall Panel', label: 'Fluted Louvers (1)' },
-      { id: 'Resin Panel', label: 'Resin Panels (1)' },
-      { id: 'Sunmica Laminate', label: 'Sunmica Laminate (2)' },
-      { id: 'phenolic sheet', label: 'Phenolic Sheet (1)' },
-      { id: 'decorative laminated sheet', label: 'Decorative Sheets (1)' },
-    ];
-  }, []);
-
-  // Filtered products
-  const filteredProducts = useMemo(() => {
-    return allProducts.filter((p) => {
-      const matchesCategory = selectedCategory === 'All' || p.category === selectedCategory;
-      const q = searchQuery.toLowerCase().trim();
-      const matchesSearch =
-        !q ||
-        p.name.toLowerCase().includes(q) ||
-        p.design_code.toLowerCase().includes(q) ||
-        p.category.toLowerCase().includes(q) ||
-        p.id.toLowerCase().includes(q);
-      return matchesCategory && matchesSearch;
-    });
-  }, [allProducts, selectedCategory, searchQuery]);
-
   const [openCollection, setOpenCollection] = useState<string | null>(null);
 
   const handleAddToEnquiry = (prod: Product) => {
@@ -375,14 +345,6 @@ export function App() {
 
   const handleRemoveFromEnquiry = (id: string) => {
     setEnquiryItems((prev) => prev.filter((i) => i.id !== id));
-  };
-
-  const handleJumpToCatalogue = (category?: string) => {
-    if (category) {
-      setSelectedCategory(category);
-    }
-    const el = document.getElementById('catalogue');
-    el?.scrollIntoView({ behavior: 'smooth' });
   };
 
   // ----------------------------------------------------
@@ -435,13 +397,19 @@ export function App() {
           onOpenStudio={() => document.getElementById('studio')?.scrollIntoView({ behavior: 'smooth' })}
         />
 
-        {/* 3. Drive collections: every range with its catalogue designs, photos, videos and PDFs */}
-        <DriveCollections
+        {/* 3. The catalogue: website products and every catalogue design, one grid */}
+        <Catalogue
+          siteProducts={allProducts}
+          query={searchQuery}
+          onQuery={setSearchQuery}
+          category={selectedCategory}
+          onCategory={setSelectedCategory}
           open={openCollection}
           onOpen={setOpenCollection}
           onSelectProduct={(p) => setActiveProduct(p)}
           onEnquire={(p) => setEnquiryProduct(p)}
           onAddToEnquiry={handleAddToEnquiry}
+          onOpenAdmin={navigateToAdmin}
         />
 
         {/* 3a. Material Studio: one manufacturer room in each finish */}
@@ -452,96 +420,8 @@ export function App() {
           onAddToEnquiry={handleAddToEnquiry}
         />
 
-        {/* 3b. Featured ranges from the website catalogue */}
-        <FeaturedCollections onSelectCategory={(cat) => handleJumpToCatalogue(cat)} />
-
         {/* 4. Spatial Applications */}
         <Applications onOpenCollection={setOpenCollection} />
-
-        {/* 5. Complete Material Catalogue Grid */}
-        <section id="catalogue" className="sx">
-          <div className="sx-wrap flex flex-col gap-6 sm:gap-8">
-            {/* Header & Search */}
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 pb-5 sm:pb-6 border-b border-neutral-200">
-              <div>
-                <span className="sx-kicker">Website catalogue</span>
-                <h2 className="section-title flex items-baseline gap-3 flex-wrap">
-                  <span>The surface library.</span>
-                  <span className="font-sans text-xs font-semibold text-neutral-600 bg-white px-3 py-1 rounded-full border border-neutral-300 tracking-normal">
-                    {filteredProducts.length} items
-                  </span>
-                </h2>
-              </div>
-
-              {/* Action buttons: Admin Portal trigger & Search Filter */}
-              <div className="w-full md:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3">
-                <button
-                  onClick={navigateToAdmin}
-                  className="px-4 py-2.5 whitespace-nowrap bg-white hover:bg-neutral-100 text-neutral-900 border border-neutral-300 text-xs font-semibold rounded-full flex items-center justify-center gap-2 transition-colors"
-                  title="Administrator Portal"
-                >
-                  <Lock className="w-3.5 h-3.5 text-neutral-600" />
-                  <span>Admin Portal</span>
-                </button>
-
-                <div className="w-full sm:w-72 relative">
-                  <Search className="absolute left-3 top-2.5 w-4 h-4 text-neutral-400" />
-                  <input
-                    type="text"
-                    value={searchQuery}
-                    onChange={(e) => setSearchQuery(e.target.value)}
-                    placeholder="Search by code or finish..."
-                    className="w-full pl-9 pr-3 py-2.5 bg-white border border-neutral-300 rounded-full text-xs text-neutral-900 focus:border-neutral-900 focus:outline-none placeholder:text-neutral-400"
-                  />
-                </div>
-              </div>
-            </div>
-
-            {/* Category Filter Pills */}
-            <div className="flex items-center gap-2 overflow-x-auto pb-2 no-scrollbar -mx-4 px-4 sm:mx-0 sm:px-0">
-              {categories.map((c) => (
-                <button
-                  key={c.id}
-                  onClick={() => setSelectedCategory(c.id)}
-                  className={`sx-pill ${selectedCategory === c.id ? 'is-on' : ''}`}
-                >
-                  {c.label}
-                </button>
-              ))}
-            </div>
-
-            {/* Product Cards Grid */}
-            {filteredProducts.length > 0 ? (
-              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
-                {filteredProducts.map((p) => (
-                  <ProductCard
-                    key={p.id}
-                    product={p}
-                    onSelect={(prod) => setActiveProduct(prod)}
-                    onEnquire={(prod) => setEnquiryProduct(prod)}
-                  />
-                ))}
-              </div>
-            ) : (
-              <div className="p-16 text-center bg-white border border-neutral-200 rounded-md flex flex-col items-center justify-center gap-3">
-                <span className="text-xs uppercase tracking-wider text-neutral-500 font-semibold">Material Index</span>
-                <h4 className="text-xl font-bold text-neutral-900">No Materials Found</h4>
-                <p className="text-xs text-neutral-600 max-w-sm">
-                  No materials match your active search filter. Reset filters to view all 80 catalogued designs.
-                </p>
-                <button
-                  onClick={() => {
-                    setSelectedCategory('All');
-                    setSearchQuery('');
-                  }}
-                  className="mt-2 inline-flex items-center gap-2 px-5 py-2.5 bg-neutral-900 text-white text-xs font-semibold uppercase tracking-wider rounded hover:bg-neutral-800 transition-colors"
-                >
-                  <span>Reset Material Filters</span>
-                </button>
-              </div>
-            )}
-          </div>
-        </section>
 
         {/* 6. About Mahaveer Decor World & Nikesh Jain */}
         <AboutSection />

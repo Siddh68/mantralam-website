@@ -67,13 +67,20 @@ REJECT = set(json.loads((ROOT / 'scripts/swatch-reject.json').read_text(encoding
 
 out, skipped = [], {'room render / not a plain texture': 0, 'catalogue excerpt': 0, 'no image': 0}
 
+UPGRADES = json.loads((ROOT / 'src/data/site-image-upgrades.json').read_text(encoding='utf-8'))
 for p in json.loads((ROOT / 'src/data/catalogue.json').read_text(encoding='utf-8')):
     if p['category'] in SKIP_CATS:
         continue
+    if p['id'] in UPGRADES:  # sharper catalogue photo (scripts/site-image-upgrades.py)
+        p['primary_image'] = './' + UPGRADES[p['id']]
     img = ROOT / 'public' / p['primary_image'].lstrip('./')
     if not img.exists():
         skipped['no image'] += 1
         continue
+    with Image.open(img) as im0:
+        if max(im0.size) > 2.5 * min(im0.size):
+            skipped['room render / not a plain texture'] += 1  # edge-band strip, too thin to tile
+            continue
     f, uniform = features(img)
     if not uniform or p['id'] in REJECT:
         skipped['room render / not a plain texture'] += 1
