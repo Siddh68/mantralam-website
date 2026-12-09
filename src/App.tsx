@@ -1,4 +1,4 @@
-import { useState, useMemo, useEffect } from 'react';
+import { useState, useMemo, useEffect, lazy, Suspense } from 'react';
 import rawCatalogue from './data/catalogue.json';
 import type { Product, SpatialStageConfig } from './types';
 import { IntroLoader } from './components/IntroLoader';
@@ -8,6 +8,7 @@ import { driveImage } from './lib/drive';
 import { PhotoHero } from './components/hero/PhotoHero';
 import { FeaturedCollections } from './components/FeaturedCollections';
 import { DriveCollections } from './components/collections/DriveCollections';
+import { MaterialStudio } from './components/studio/MaterialStudio';
 import { Applications } from './components/Applications';
 import { ProductCard } from './components/ProductCard';
 import { ProductModal } from './components/ProductModal';
@@ -16,7 +17,8 @@ import { AboutSection } from './components/AboutSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { EnquiryListModal } from './components/EnquiryListModal';
-import { AdminPage } from './pages/AdminPage';
+// admin tools load only when /admin is opened
+const AdminPage = lazy(() => import('./pages/AdminPage').then((m) => ({ default: m.AdminPage })));
 import { Search, Lock } from 'lucide-react';
 
 const baseProducts: Product[] = rawCatalogue as Product[];
@@ -388,6 +390,7 @@ export function App() {
   // ----------------------------------------------------
   if (currentView === 'admin') {
     return (
+      <Suspense fallback={<div className="min-h-screen grid place-items-center text-sm text-neutral-500">Loading admin…</div>}>
       <AdminPage
         products={allProducts}
         spatialStages={spatialStages}
@@ -402,6 +405,7 @@ export function App() {
         onResetSpatialStages={handleResetSpatialStages}
         onExitAdmin={navigateToShowroom}
       />
+      </Suspense>
     );
   }
 
@@ -436,6 +440,13 @@ export function App() {
           open={openCollection}
           onOpen={setOpenCollection}
           onSelectProduct={(p) => setActiveProduct(p)}
+          onEnquire={(p) => setEnquiryProduct(p)}
+          onAddToEnquiry={handleAddToEnquiry}
+        />
+
+        {/* 3a. Material Studio: one manufacturer room in each finish */}
+        <MaterialStudio
+          onOpenCollection={setOpenCollection}
           onEnquire={(p) => setEnquiryProduct(p)}
           onAddToEnquiry={handleAddToEnquiry}
         />

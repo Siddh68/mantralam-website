@@ -288,3 +288,53 @@ html[data-hero-dusk] .site-nav.is-overlay .site-nav-enquiry { background: #f3efe
 .lb-note { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); background: #fff; color: var(--color-ink); font-size: 13px; font-weight: 600; padding: 8px 16px; border-radius: 999px; }
 @media (max-width: 640px) { .lb-nav { display: none; } .lb-count { display: none; } }
 @media (prefers-reduced-motion: reduce) { .cp, .lb { animation: none; } .lb-img, .dc-card, .dc-cover img { transition: none; } }
+
+/* ---------- Material Studio ---------- */
+.ms { background: #151412; color: #f3f0ea; padding: clamp(64px, 10vw, 128px) 0; }
+.ms-wrap { max-width: 1400px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); }
+.ms-head { display: grid; gap: 20px; align-items: end; margin-bottom: 32px; }
+@media (min-width: 900px) { .ms-head { grid-template-columns: 1.1fr 1fr; } }
+.ms-kicker { display: block; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: rgba(243,240,234,.55); font-weight: 600; margin-bottom: 12px; }
+.ms-lede { color: rgba(243,240,234,.72); font-size: 15px; line-height: 1.65; max-width: 50ch; }
+.ms-rooms { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin-bottom: 20px; }
+.ms-rooms button { white-space: nowrap; border: 1px solid rgba(243,240,234,.2); color: rgba(243,240,234,.8); font-size: 12px; font-weight: 600; padding: 8px 14px; border-radius: 999px; transition: background .2s, color .2s, border-color .2s; }
+.ms-rooms button span { opacity: .5; margin-left: 4px; }
+.ms-rooms button:hover { border-color: #f3f0ea; }
+.ms-rooms button.is-on { background: #f3f0ea; color: #151412; border-color: #f3f0ea; }
+.ms-grid { display: grid; gap: clamp(16px, 2.4vw, 32px); }
+@media (min-width: 1024px) { .ms-grid { grid-template-columns: minmax(0, 2fr) minmax(300px, 1fr); align-items: start; } }
+.ms-stage { position: relative; aspect-ratio: 3 / 2; border-radius: 6px; overflow: hidden; background: #24221f; touch-action: pan-y; user-select: none; }
+.ms-stage.is-compare { cursor: ew-resize; }
+.ms-shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.02); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform 1.4s cubic-bezier(.2,.7,.2,1); }
+.ms-shot.is-on { opacity: 1; transform: none; }
+.ms-shot--cmp { transition: none; z-index: 2; }
+.ms-handle { position: absolute; top: 0; bottom: 0; width: 2px; margin-left: -1px; background: #fff; z-index: 3; pointer-events: none; box-shadow: 0 0 12px rgba(0,0,0,.4); }
+.ms-handle span { position: absolute; top: 50%; left: 50%; width: 40px; height: 40px; margin: -20px 0 0 -20px; border-radius: 50%; background: #fff; box-shadow: 0 4px 16px rgba(0,0,0,.35); }
+.ms-handle span::before, .ms-handle span::after { content: ''; position: absolute; top: 50%; width: 0; height: 0; margin-top: -5px; border: 5px solid transparent; }
+.ms-handle span::before { left: 7px; border-right-color: #151412; }
+.ms-handle span::after { right: 7px; border-left-color: #151412; }
+.ms-tag { position: absolute; top: 12px; z-index: 3; font-size: 11px; font-weight: 700; background: rgba(21,20,18,.75); color: #fff; padding: 4px 9px; border-radius: 3px; }
+.ms-tag--l { left: 12px; } .ms-tag--r { right: 12px; }
+.ms-range { position: absolute; inset: auto 0 0 0; width: 100%; opacity: 0; height: 1px; pointer-events: none; }
+.ms-range:focus-visible { opacity: 1; height: auto; pointer-events: auto; }
+.ms-panel { display: flex; flex-direction: column; }
+.ms-code { font-family: var(--font-display); font-weight: 500; font-size: clamp(40px, 5vw, 64px); line-height: 1; letter-spacing: -.01em; }
+.ms-coll { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 14px; color: rgba(243,240,234,.8); border-bottom: 1px solid rgba(243,240,234,.3); padding-bottom: 2px; }
+.ms-coll:hover { color: #fff; border-color: #fff; }
+.ms-swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 24px 0; }
+.ms-sw { position: relative; border-radius: 4px; overflow: hidden; aspect-ratio: 1; outline: 2px solid transparent; outline-offset: 2px; transition: outline-color .2s; }
+.ms-sw img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; transform: scale(1.6); transform-origin: 50% 22%; }
+.ms-sw span { position: absolute; left: 0; right: 0; bottom: 0; font-size: 10.5px; font-weight: 700; padding: 14px 6px 5px; background: linear-gradient(0deg, rgba(0,0,0,.7), transparent); }
+.ms-sw:hover { outline-color: rgba(243,240,234,.4); }
+.ms-sw.is-on { outline-color: #f3f0ea; }
+.ms-sw.is-cmp { outline-color: rgba(243,240,234,.4); outline-style: dashed; }
+.ms-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.ms-btn { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 600; padding: 11px 16px; border-radius: 999px; border: 1px solid rgba(243,240,234,.3); color: #f3f0ea; transition: background .2s, color .2s, border-color .2s; }
+.ms-btn:hover, .ms-btn.is-on { border-color: #f3f0ea; background: rgba(243,240,234,.08); }
+.ms-btn--dark { background: #f3f0ea; color: #151412; border-color: #f3f0ea; }
+.ms-btn--dark:hover { background: #fff; }
+.ms-btn:disabled { opacity: .45; cursor: default; }
+.ms-tip { margin-top: 14px; font-size: 12.5px; color: rgba(243,240,234,.7); }
+.ms-note { margin-top: 22px; font-size: 11.5px; line-height: 1.55; color: rgba(243,240,234,.45); }
+@media (prefers-reduced-motion: reduce) { .ms-shot { transition: none; transform: none; } }
+@media (max-width: 1023px) { .ms-swatches { grid-template-columns: repeat(auto-fill, minmax(68px, 1fr)); margin: 18px 0; } .ms-sw span { font-size: 9.5px; padding: 10px 4px 4px; } }
