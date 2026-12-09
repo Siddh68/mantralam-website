@@ -45,12 +45,12 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdmin }) => {
               Curated Collections
             </h4>
             <ul className="flex flex-col gap-2 text-xs text-neutral-400">
-              <li><a href="#collections" className="hover:text-white transition-colors">Decorative Laminates</a></li>
-              <li><a href="#collections" className="hover:text-white transition-colors">Charcoal 3D Wall Panels</a></li>
-              <li><a href="#collections" className="hover:text-white transition-colors">Natural Cane Webbing Rolls</a></li>
-              <li><a href="#collections" className="hover:text-white transition-colors">Acrylic Marble Slabs</a></li>
-              <li><a href="#collections" className="hover:text-white transition-colors">Axilam Natural Woodgrains</a></li>
-              <li><a href="#collections" className="hover:text-white transition-colors">Calibrated BWP Plywood</a></li>
+              <li><a href="#ranges" className="hover:text-white transition-colors">Decorative Laminates</a></li>
+              <li><a href="#ranges" className="hover:text-white transition-colors">Charcoal 3D Wall Panels</a></li>
+              <li><a href="#ranges" className="hover:text-white transition-colors">Natural Cane Webbing Rolls</a></li>
+              <li><a href="#ranges" className="hover:text-white transition-colors">Acrylic Marble Slabs</a></li>
+              <li><a href="#ranges" className="hover:text-white transition-colors">Axilam Natural Woodgrains</a></li>
+              <li><a href="#ranges" className="hover:text-white transition-colors">Calibrated BWP Plywood</a></li>
             </ul>
           </div>
 

@@ -9,7 +9,7 @@ which PDF belongs to which collection, and the Drive inventory to prefer a Drive
 over a page crop when a file with the same code exists.
 
 Writes:
-  src/data/catalogue-products.json      one record per product found
+  public/data/catalogue-products.json      one record per product found
   public/catalogue/<slug>/<code>.webp   swatch cropped from the catalogue page (only when
                                         no Drive photo with that code exists)
   scripts/reports/catalogue-products-report.md
@@ -239,7 +239,7 @@ for p in items:
     c = col_by_slug.get(p['collection'])
     p['collectionName'] = c['name'] if c else p['collection']
     p['category'] = c['category'] if c else ('Laminates' if 'laminate' in p['collection'] else 'Louvers' if 'louver' in p['collection'] else 'Acrylic & gloss sheets')
-(ROOT / 'src/data/catalogue-products.json').write_text(json.dumps(items, ensure_ascii=False, indent=0), encoding='utf-8')
+(ROOT / 'public/data/catalogue-products.json').write_text(json.dumps(items, ensure_ascii=False, indent=0), encoding='utf-8')
 
 rep = ['# Products extracted from e-catalogues', '', f'{len(items)} products from {sum(1 for v in stats.values() if v[1])} PDFs.', '',
        '| PDF | Collection | Codes found |', '|---|---|---|']

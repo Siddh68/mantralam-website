@@ -188,7 +188,7 @@ export const EnquiryListModal: React.FC<EnquiryListModalProps> = ({
                       <div className="flex items-center gap-3 min-w-0">
                         {item.primary_image && (
                           <div className="w-12 h-12 bg-white rounded shrink-0 overflow-hidden border border-neutral-200">
-                            <img src={item.primary_image} alt={item.name} className="w-full h-full object-cover" />
+                            <img referrerPolicy="no-referrer" src={item.primary_image} alt={item.name} className="w-full h-full object-cover" />
                           </div>
                         )}
                         <div className="min-w-0">

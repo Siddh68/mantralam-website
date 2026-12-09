@@ -7,6 +7,7 @@ import productMedia from './data/product-media.json';
 import { driveImage } from './lib/drive';
 import { PhotoHero } from './components/hero/PhotoHero';
 import { FeaturedCollections } from './components/FeaturedCollections';
+import { DriveCollections } from './components/collections/DriveCollections';
 import { Applications } from './components/Applications';
 import { ProductCard } from './components/ProductCard';
 import { ProductModal } from './components/ProductModal';
@@ -361,6 +362,8 @@ export function App() {
     });
   }, [allProducts, selectedCategory, searchQuery]);
 
+  const [openCollection, setOpenCollection] = useState<string | null>(null);
+
   const handleAddToEnquiry = (prod: Product) => {
     if (!enquiryItems.some((i) => i.id === prod.id)) {
       setEnquiryItems((prev) => [...prev, prod]);
@@ -424,11 +427,20 @@ export function App() {
       <main className="flex-1 w-full flex flex-col">
         {/* 2. Pinned Scrollytelling Hero */}
         <PhotoHero
-          onShowCollection={() => handleJumpToCatalogue()}
+          onShowCollection={(slug) => setOpenCollection(slug)}
           onOpenStudio={() => document.getElementById('studio')?.scrollIntoView({ behavior: 'smooth' })}
         />
 
-        {/* 3. Featured Collections */}
+        {/* 3. Drive collections: every range with its catalogue designs, photos, videos and PDFs */}
+        <DriveCollections
+          open={openCollection}
+          onOpen={setOpenCollection}
+          onSelectProduct={(p) => setActiveProduct(p)}
+          onEnquire={(p) => setEnquiryProduct(p)}
+          onAddToEnquiry={handleAddToEnquiry}
+        />
+
+        {/* 3b. Featured ranges from the website catalogue */}
         <FeaturedCollections onSelectCategory={(cat) => handleJumpToCatalogue(cat)} />
 
         {/* 4. Spatial Applications */}

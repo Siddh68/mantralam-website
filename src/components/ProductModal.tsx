@@ -53,7 +53,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
           <div className="aspect-square w-full max-w-[340px] sm:max-w-none mx-auto bg-neutral-100 border border-neutral-200 rounded-md flex items-center justify-center overflow-hidden">
             {!imgError && product.primary_image ? (
               <a href={sized(mainImg, 2400)} target="_blank" rel="noreferrer" className="block w-full h-full cursor-zoom-in" title="Open full size">
-                <img
+                <img referrerPolicy="no-referrer"
                   src={sized(mainImg, 1200)}
                   alt={`${product.design_code} - ${product.name}`}
                   className="w-full h-full object-cover"
@@ -87,7 +87,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                   className={`shrink-0 w-16 h-16 rounded overflow-hidden border ${i === activeImg ? 'border-neutral-900' : 'border-neutral-200 opacity-70 hover:opacity-100'}`}
                   aria-label={`Photo ${i + 1} of ${images.length}`}
                 >
-                  <img src={sized(src, 160)} alt="" className="w-full h-full object-cover" loading="lazy" />
+                  <img referrerPolicy="no-referrer" src={sized(src, 160)} alt="" className="w-full h-full object-cover" loading="lazy" />
                 </button>
               ))}
             </div>
@@ -126,7 +126,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                 Color-matched 22mm edge-banding tape manufactured specifically for seamless panel and cabinet edging.
               </p>
               <div className="h-10 w-full overflow-hidden bg-neutral-100 border border-neutral-200 rounded mt-1">
-                <img 
+                <img referrerPolicy="no-referrer" 
                   src={product.edgeband_image} 
                   alt={`${product.name} Edge Band`}
                   className="w-full h-full object-cover"
@@ -188,19 +188,19 @@ export const ProductModal: React.FC<ProductModalProps> = ({
             <div className="grid grid-cols-2 gap-2 text-xs">
               <div className="p-3 bg-neutral-50 border border-neutral-200 rounded">
                 <span className="text-neutral-500 text-xs uppercase tracking-wider block">Dimensions</span>
-                <span className="text-xs font-semibold text-neutral-900 mt-0.5 block">{product.dimensions || '8 x 4 ft'}</span>
+                <span className="text-xs font-semibold text-neutral-900 mt-0.5 block">{product.dimensions || 'On request'}</span>
               </div>
               <div className="p-3 bg-neutral-50 border border-neutral-200 rounded">
                 <span className="text-neutral-500 text-xs uppercase tracking-wider block">Thickness</span>
-                <span className="text-xs font-semibold text-neutral-900 mt-0.5 block">{selectedThickness || product.thickness || 'Standard'}</span>
+                <span className="text-xs font-semibold text-neutral-900 mt-0.5 block">{selectedThickness || product.thickness || 'On request'}</span>
               </div>
               <div className="p-3 bg-neutral-50 border border-neutral-200 rounded">
                 <span className="text-neutral-500 text-xs uppercase tracking-wider block">Surface Finish</span>
-                <span className="text-xs font-medium text-neutral-900 mt-0.5 block">{product.finish || 'Architectural Texture'}</span>
+                <span className="text-xs font-medium text-neutral-900 mt-0.5 block">{product.finish || 'On request'}</span>
               </div>
               <div className="p-3 bg-neutral-50 border border-neutral-200 rounded">
                 <span className="text-neutral-500 text-xs uppercase tracking-wider block">Colour / Shade</span>
-                <span className="text-xs font-medium text-neutral-900 mt-0.5 block">{product.colour || 'Natural'}</span>
+                <span className="text-xs font-medium text-neutral-900 mt-0.5 block">{product.colour || 'As shown'}</span>
               </div>
               <div className="p-3 bg-neutral-50 border border-neutral-200 rounded col-span-2">
                 <span className="text-neutral-500 text-xs uppercase tracking-wider block">Catalogue SKU</span>
@@ -253,7 +253,7 @@ export const ProductModal: React.FC<ProductModalProps> = ({
                 rel="noreferrer" 
                 className="text-neutral-800 hover:underline font-medium"
               >
-                Profile Reference
+                {product.id.startsWith('CAT-') ? 'View catalogue' : 'Profile Reference'}
               </a>
             </div>
           </div>

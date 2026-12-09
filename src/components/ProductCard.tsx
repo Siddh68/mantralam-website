@@ -29,7 +29,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onSelect, onE
       {/* Specimen Visual Swatch Frame */}
       <div className="relative aspect-square w-full overflow-hidden bg-neutral-100">
         {!imgError && product.primary_image ? (
-          <img
+          <img referrerPolicy="no-referrer"
             src={sized(product.primary_image, 640)}
             alt={`${product.design_code} ${product.name}`}
             loading="lazy"
