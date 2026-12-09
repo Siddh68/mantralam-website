@@ -24,7 +24,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onSelect, onE
   return (
     <article
       onClick={() => onSelect(product)}
-      className="group cursor-pointer bg-white border border-neutral-200 hover:border-neutral-900 rounded-md transition-colors duration-200 flex flex-col justify-between overflow-hidden"
+      className="sx-card group cursor-pointer flex flex-col justify-between"
     >
       {/* Specimen Visual Swatch Frame */}
       <div className="relative aspect-square w-full overflow-hidden bg-neutral-100">

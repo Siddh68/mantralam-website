@@ -455,20 +455,18 @@ export function App() {
         <FeaturedCollections onSelectCategory={(cat) => handleJumpToCatalogue(cat)} />
 
         {/* 4. Spatial Applications */}
-        <Applications />
+        <Applications onOpenCollection={setOpenCollection} />
 
         {/* 5. Complete Material Catalogue Grid */}
-        <section id="catalogue" className="py-14 sm:py-20 md:py-28 border-b border-neutral-200 bg-neutral-50">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-6 sm:gap-8">
+        <section id="catalogue" className="sx">
+          <div className="sx-wrap flex flex-col gap-6 sm:gap-8">
             {/* Header & Search */}
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 pb-5 sm:pb-6 border-b border-neutral-200">
               <div>
-                <span className="text-xs uppercase tracking-wider text-neutral-500 block mb-1.5 sm:mb-2 font-semibold">
-                  Complete Catalogue Archive
-                </span>
-                <h2 className="text-2xl sm:text-3xl md:text-4xl text-neutral-900 font-bold flex items-center gap-2.5 sm:gap-3 flex-wrap tracking-tight">
-                  <span>Architectural Surface Library</span>
-                  <span className="text-xs sm:text-sm font-normal text-neutral-600 bg-neutral-200/70 px-2.5 sm:px-3 py-0.5 sm:py-1 rounded border border-neutral-300">
+                <span className="sx-kicker">Website catalogue</span>
+                <h2 className="section-title flex items-baseline gap-3 flex-wrap">
+                  <span>The surface library.</span>
+                  <span className="font-sans text-xs font-semibold text-neutral-600 bg-white px-3 py-1 rounded-full border border-neutral-300 tracking-normal">
                     {filteredProducts.length} items
                   </span>
                 </h2>
@@ -478,7 +476,7 @@ export function App() {
               <div className="w-full md:w-auto flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 sm:gap-3">
                 <button
                   onClick={navigateToAdmin}
-                  className="px-3.5 py-2 bg-white hover:bg-neutral-100 text-neutral-900 border border-neutral-300 text-xs font-semibold uppercase tracking-wider rounded flex items-center justify-center gap-2 transition-colors"
+                  className="px-4 py-2.5 whitespace-nowrap bg-white hover:bg-neutral-100 text-neutral-900 border border-neutral-300 text-xs font-semibold rounded-full flex items-center justify-center gap-2 transition-colors"
                   title="Administrator Portal"
                 >
                   <Lock className="w-3.5 h-3.5 text-neutral-600" />
@@ -492,7 +490,7 @@ export function App() {
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
                     placeholder="Search by code or finish..."
-                    className="w-full pl-9 pr-3 py-2 bg-white border border-neutral-300 rounded text-xs text-neutral-900 focus:border-neutral-900 focus:outline-none placeholder:text-neutral-400"
+                    className="w-full pl-9 pr-3 py-2.5 bg-white border border-neutral-300 rounded-full text-xs text-neutral-900 focus:border-neutral-900 focus:outline-none placeholder:text-neutral-400"
                   />
                 </div>
               </div>
@@ -504,11 +502,7 @@ export function App() {
                 <button
                   key={c.id}
                   onClick={() => setSelectedCategory(c.id)}
-                  className={`px-3 py-1.5 text-xs font-medium uppercase tracking-wider rounded whitespace-nowrap transition-colors border ${
-                    selectedCategory === c.id
-                      ? 'bg-neutral-900 text-white border-neutral-900'
-                      : 'bg-white text-neutral-700 border-neutral-300 hover:border-neutral-400'
-                  }`}
+                  className={`sx-pill ${selectedCategory === c.id ? 'is-on' : ''}`}
                 >
                   {c.label}
                 </button>

@@ -7,8 +7,11 @@ interface FooterProps {
 
 export const Footer: React.FC<FooterProps> = ({ onOpenAdmin }) => {
   return (
-    <footer className="w-full bg-neutral-900 text-neutral-200 pt-12 sm:pt-16 pb-10 sm:pb-12 border-t border-neutral-800">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <footer className="w-full bg-[#151412] text-neutral-200 pt-16 sm:pt-24 pb-10 sm:pb-12">
+      <div className="sx-wrap">
+        <p className="font-display text-[clamp(44px,8vw,120px)] leading-[.95] tracking-tight text-[#f3f0ea] mb-12 sm:mb-16">
+          Surfaces that<br />define spaces.
+        </p>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 md:gap-12 pb-10 sm:pb-14 border-b border-neutral-800">
           
           {/* Brand & Identity Column */}
@@ -42,15 +45,16 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdmin }) => {
           {/* Collections Column */}
           <div className="lg:col-span-3 flex flex-col gap-3">
             <h4 className="text-xs font-semibold uppercase tracking-wider text-neutral-200">
-              Curated Collections
+              Collections
             </h4>
             <ul className="flex flex-col gap-2 text-xs text-neutral-400">
-              <li><a href="#ranges" className="hover:text-white transition-colors">Decorative Laminates</a></li>
-              <li><a href="#ranges" className="hover:text-white transition-colors">Charcoal 3D Wall Panels</a></li>
-              <li><a href="#ranges" className="hover:text-white transition-colors">Natural Cane Webbing Rolls</a></li>
-              <li><a href="#ranges" className="hover:text-white transition-colors">Acrylic Marble Slabs</a></li>
-              <li><a href="#ranges" className="hover:text-white transition-colors">Axilam Natural Woodgrains</a></li>
-              <li><a href="#ranges" className="hover:text-white transition-colors">Calibrated BWP Plywood</a></li>
+              <li><a href="#collection/walluxe" className="hover:text-white transition-colors">Walluxe louvers</a></li>
+              <li><a href="#collection/carbon-charcoal" className="hover:text-white transition-colors">Carbon charcoal panels</a></li>
+              <li><a href="#collection/acrylic-resin-alabaster" className="hover:text-white transition-colors">Alabaster &amp; backlit panels</a></li>
+              <li><a href="#collection/mantralam-laminates" className="hover:text-white transition-colors">Mantra Lam laminates</a></li>
+              <li><a href="#collection/rattanex" className="hover:text-white transition-colors">Rattanex cane webbing</a></li>
+              <li><a href="#studio" className="hover:text-white transition-colors">Material Studio</a></li>
+              <li><a href="#ranges" className="hover:text-white transition-colors">Website catalogue</a></li>
             </ul>
           </div>
 

@@ -22,7 +22,7 @@ const CollectionCard: React.FC<{
   return (
     <article
       onClick={() => onSelect(col.category)}
-      className="group cursor-pointer bg-white border border-neutral-200 hover:border-neutral-400 rounded-md overflow-hidden transition-all duration-200 flex flex-col justify-between shadow-sm hover:shadow"
+      className="sx-card group cursor-pointer flex flex-col justify-between"
     >
       <div className="relative aspect-[4/3] w-full overflow-hidden bg-neutral-100">
         {!hasError && col.image ? (
@@ -58,7 +58,7 @@ const CollectionCard: React.FC<{
 
       <div className="p-5 sm:p-6 flex flex-col justify-between flex-1 gap-4">
         <div>
-          <h3 className="text-lg sm:text-xl font-semibold text-neutral-900 group-hover:text-neutral-700 transition-colors">
+          <h3 className="font-display text-2xl leading-tight text-neutral-900">
             {col.title}
           </h3>
           <p className="text-sm text-neutral-600 mt-2 leading-relaxed">
@@ -67,8 +67,8 @@ const CollectionCard: React.FC<{
         </div>
 
         <div className="pt-3 border-t border-neutral-100 flex items-center justify-between text-xs font-semibold uppercase tracking-wider text-neutral-800 group-hover:text-neutral-950 transition-colors">
-          <span>View Collection</span>
-          <span className="text-neutral-400 group-hover:text-neutral-700 transition-colors">Select</span>
+          <span>View in catalogue</span>
+          <span className="text-neutral-400 group-hover:text-neutral-900 transition-transform group-hover:translate-x-1">→</span>
         </div>
       </div>
     </article>
@@ -142,20 +142,16 @@ export const FeaturedCollections: React.FC<FeaturedCollectionsProps> = ({ onSele
   };
 
   return (
-    <section id="ranges" className="py-16 sm:py-24 border-b border-neutral-200 bg-neutral-50">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="ranges" className="sx sx--paper">
+      <div className="sx-wrap">
         
         {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 mb-10 sm:mb-14">
+        <div className="sx-head">
           <div>
-            <span className="text-xs uppercase tracking-wider text-neutral-500 font-semibold block mb-2">
-              CURATED MATERIAL PORTFOLIO
-            </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl text-neutral-900 font-bold tracking-tight">
-              Featured Collections
-            </h2>
+            <span className="sx-kicker">In stock at the warehouse</span>
+            <h2 className="section-title">Featured ranges.</h2>
           </div>
-          <p className="text-sm text-neutral-600 max-w-md leading-relaxed">
+          <p className="sx-lede">
             Every collection represents architectural durability, authentic texture, and verified specifications for architects, interior designers, and bespoke furniture manufacturers.
           </p>
         </div>

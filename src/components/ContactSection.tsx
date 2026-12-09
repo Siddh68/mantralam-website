@@ -32,18 +32,16 @@ export const ContactSection: React.FC = () => {
   };
 
   return (
-    <section id="contact" className="py-16 sm:py-24 border-b border-neutral-200 bg-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="contact" className="sx">
+      <div className="sx-wrap">
         
         {/* Section Header */}
-        <div className="max-w-2xl mb-12 sm:mb-16">
-          <span className="text-xs uppercase tracking-wider text-neutral-500 font-semibold block mb-2">
-            Commercial Desk and Warehousing
-          </span>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl text-neutral-900 font-bold tracking-tight">
-            Trade Specification & Location
-          </h2>
-          <p className="text-sm text-neutral-600 mt-3 leading-relaxed">
+        <div className="sx-head">
+          <div>
+            <span className="sx-kicker">Visit · Call · Write</span>
+            <h2 className="section-title">Come and see the samples.</h2>
+          </div>
+          <p className="sx-lede">
             Direct your architectural material inquiries, sample requests, lot reservations, and volume trade quotations to our Bengaluru warehouse.
           </p>
         </div>
@@ -58,7 +56,7 @@ export const ContactSection: React.FC = () => {
                 <span className="text-xs uppercase tracking-wider text-neutral-500 font-semibold block mb-1">
                   Established 1998, Bengaluru
                 </span>
-                <h3 className="text-xl font-bold text-neutral-900">
+                <h3 className="font-display text-3xl text-neutral-900">
                   Mahaveer Decor World
                 </h3>
                 <p className="text-xs text-neutral-600 mt-0.5">
@@ -133,7 +131,7 @@ export const ContactSection: React.FC = () => {
                     <span className="text-xs uppercase tracking-wider text-emerald-700 font-semibold block mb-1">
                       Enquiry received
                     </span>
-                    <h3 className="text-2xl font-bold text-neutral-900">
+                    <h3 className="font-display text-3xl text-neutral-900">
                       Enquiry Successfully Received
                     </h3>
                     <p className="text-sm text-neutral-600 mt-1 leading-relaxed">
@@ -181,7 +179,7 @@ export const ContactSection: React.FC = () => {
                     <span className="text-xs uppercase tracking-wider text-neutral-500 font-semibold block mb-1">
                       Direct Trade Portal
                     </span>
-                    <h3 className="text-xl sm:text-2xl font-bold text-neutral-900">
+                    <h3 className="font-display text-3xl text-neutral-900">
                       Dispatch Trade Inquiry or Sample Request
                     </h3>
                     <p className="text-sm text-neutral-600 mt-1 leading-relaxed">

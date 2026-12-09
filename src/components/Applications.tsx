@@ -1,133 +1,70 @@
-import React, { useState } from 'react';
+import React from 'react';
+import { ArrowUpRight } from 'lucide-react';
+import { driveImage } from '../lib/drive';
 
-interface SpaceItem {
+interface Space {
   title: string;
-  tag: string;
-  desc: string;
-  materials: string;
-  image: string;
+  note: string;
+  /** Drive file id (allowlisted collection media) */
+  id: string;
+  collection: string;
+  material: string;
+  kind: 'Installation' | 'Manufacturer render' | 'Manufacturer photo';
+  span?: 'wide' | 'tall';
 }
 
-const ApplicationCard: React.FC<{ sp: SpaceItem }> = ({ sp }) => {
-  const [hasError, setHasError] = useState(false);
+// Real photographs from the Drive library: installations where we have them, otherwise the
+// manufacturers' own renders — each one says which it is.
+const SPACES: Space[] = [
+  { title: 'Backlit ceilings', note: 'Light passes through the stone, so the whole ceiling glows.', id: '13-od9zGJ9GAD92PgtuOqsQPobGsAtZ9W', collection: 'acrylic-resin-alabaster', material: 'Acrylic resin alabaster', kind: 'Installation', span: 'wide' },
+  { title: 'Reception desks', note: 'A front desk people remember.', id: '1eGhpM6IDUjeBBZi_7mnqFfxVIdxe6Lou', collection: 'acrylic-resin-alabaster', material: 'Acrylic resin alabaster', kind: 'Installation' },
+  { title: 'Living rooms', note: 'A full-height louvered wall behind the sofa.', id: '1hoSHFqMYl54Ew4i_mtINxYOE19gpyaYW', collection: 'tuscany-5', material: 'Tuscany 5 · MN 177', kind: 'Manufacturer render', span: 'tall' },
+  { title: 'Retail & display', note: 'Lit counters that show off the product on top.', id: '1nr9mvNYi2o2LDNPlSRVTZE0FKz2NZiQz', collection: 'acrylic-resin-alabaster', material: 'Acrylic resin alabaster', kind: 'Installation' },
+  { title: 'Wardrobes', note: 'Cane webbing on shutters lets the wardrobe breathe.', id: '13oJ0O-iMmr6SoqsFTq316jADoJNub1lD', collection: 'rattanex', material: 'Rattanex · Square natural dark', kind: 'Manufacturer photo', span: 'tall' },
+  { title: 'Lobbies & corridors', note: 'Long runs of backlit panels for public spaces.', id: '1YRGJazAO3sas1eM5UWRbE9KraIp318C7', collection: 'acrylic-resin-alabaster', material: 'Acrylic resin alabaster', kind: 'Installation', span: 'wide' },
+  { title: 'Bedrooms', note: 'Louvers framing the headboard wall.', id: '177-BGKy3-1MIOpz0lH-8ED08Cfw2jjYg', collection: 'tuscany-6', material: 'Tuscany 6 · MN 8618', kind: 'Manufacturer render' },
+  { title: 'TV & feature walls', note: 'Backlit borders around the TV wall.', id: '1ltOB4f2FQBA7Oz0BrCXuG6HeX_u33pXE', collection: 'acrylic-resin-alabaster', material: 'Acrylic resin alabaster', kind: 'Installation', span: 'tall' },
+  { title: 'Passages & doors', note: 'Louvers carried down a corridor wall.', id: '10dmblTKltm9GYUzx6Lv_KaYceAcYm0OS', collection: 'tuscany-5', material: 'Tuscany 5 louvers', kind: 'Installation' },
+];
 
-  return (
-    <article className="bg-white border border-neutral-200 rounded-md overflow-hidden flex flex-col justify-between shadow-sm hover:shadow transition-shadow">
-      <div>
-        <div className="relative aspect-[16/10] overflow-hidden bg-neutral-100">
-          {!hasError && sp.image ? (
+export const Applications: React.FC<{ onOpenCollection?: (slug: string) => void }> = ({ onOpenCollection }) => (
+  <section id="applications" className="ap">
+    <div className="ap-wrap">
+      <header className="ap-head">
+        <div>
+          <span className="ap-kicker">Applications</span>
+          <h2 className="section-title">Where it goes.</h2>
+        </div>
+        <p className="ap-lede">
+          Real installations and manufacturer photography: ceilings, counters, wardrobes and walls. Tap any picture to see the full range behind it.
+        </p>
+      </header>
+
+      <div className="ap-grid">
+        {SPACES.map((s) => (
+          <button
+            key={s.id}
+            type="button"
+            className={`ap-card${s.span ? ` ap-card--${s.span}` : ''}`}
+            onClick={() => onOpenCollection?.(s.collection)}
+          >
             <img
-              src={sp.image}
-              alt={sp.title}
+              src={driveImage(s.id, 1200)}
+              srcSet={`${driveImage(s.id, 700)} 700w, ${driveImage(s.id, 1200)} 1200w, ${driveImage(s.id, 1800)} 1800w`}
+              sizes="(min-width: 1024px) 40vw, (min-width: 640px) 50vw, 100vw"
+              alt={`${s.title}: ${s.material}`}
               loading="lazy"
-              onError={() => setHasError(true)}
-              className="w-full h-full object-cover"
+              referrerPolicy="no-referrer"
             />
-          ) : (
-            <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-neutral-100 select-none">
-              <span className="text-xs font-semibold uppercase tracking-wider text-neutral-500 mb-1">
-                SPATIAL ARCHIVE
-              </span>
-              <span className="text-sm text-neutral-800 font-medium">
-                {sp.title}
-              </span>
-            </div>
-          )}
-          <div className="absolute bottom-2.5 left-2.5 bg-neutral-900 text-white px-2.5 py-1 text-xs font-medium uppercase rounded shadow-sm">
-            {sp.tag}
-          </div>
-        </div>
-
-        <div className="p-5 sm:p-6">
-          <h3 className="text-lg sm:text-xl font-semibold text-neutral-900">
-            {sp.title}
-          </h3>
-          <p className="text-sm text-neutral-600 mt-2 leading-relaxed">
-            {sp.desc}
-          </p>
-        </div>
+            <span className="ap-kind">{s.kind}</span>
+            <span className="ap-cap">
+              <span className="ap-title">{s.title} <ArrowUpRight size={16} /></span>
+              <span className="ap-note">{s.note}</span>
+              <span className="ap-mat">{s.material}</span>
+            </span>
+          </button>
+        ))}
       </div>
-
-      <div className="mx-5 sm:mx-6 pb-5 pt-3 border-t border-neutral-100 text-xs text-neutral-600">
-        <span className="text-xs uppercase tracking-wider text-neutral-500 font-semibold block mb-0.5">
-          Specified Materials
-        </span>
-        <span className="text-xs text-neutral-800">{sp.materials}</span>
-      </div>
-    </article>
-  );
-};
-
-export const Applications: React.FC = () => {
-  const spaces: SpaceItem[] = [
-    {
-      title: 'Living Spaces',
-      tag: 'Acoustic Walls & Panelling',
-      desc: 'Fluted charcoal louvers and tactile fabric laminates creating serene, sound-tempered living sanctuaries.',
-      materials: 'Mystic 3D Charcoal MN-33, Mantra Lam Roman Fabric',
-      image: './images/rooms/living_room_mn33.jpg'
-    },
-    {
-      title: 'Architectural Kitchens',
-      tag: 'Countertops & Cabinetry',
-      desc: 'Seamless Calacatta acrylic marble waterfall counters paired with moisture-resistant calibrated plywood cores.',
-      materials: 'Indygo IN-90901 Calacatta, Calibrated BWP Board',
-      image: './images/rooms/kitchen.jpg'
-    },
-    {
-      title: 'Master Bedrooms',
-      tag: 'Fluted Headboards & Louvers',
-      desc: 'Warm European oak synchronized laminates integrated with vertical slats for grounding bedroom backdrops.',
-      materials: 'Axilam 1360-ISH Cerejeira Walnut, Fluted Louver Slabs',
-      image: './images/rooms/bedroom.jpg'
-    },
-    {
-      title: 'Bespoke Wardrobe Suites',
-      tag: 'Natural Cane Webbing Doors',
-      desc: 'Hand-woven Rattanex cane webbing inserts offering breathable, vintage-modern cabinetry elegance.',
-      materials: 'Rattanex Double Square Cane, Natural Octagonal Roll',
-      image: './images/rooms/wardrobe.jpg'
-    },
-    {
-      title: 'Feature Wall Installations',
-      tag: 'Sculptural Relief Panelling',
-      desc: 'Geometric 3D charcoal tiles creating architectural depth, dramatic shadow play, and visual texture.',
-      materials: 'Mystic 3D Wave Grid, Beige Marble Geometric Panels',
-      image: './images/products/MDW-PAN-204009-15/MN-339-Mystic-MN-339-Beige-Marble-Diamond-Geometric-Charcoal-Panel.png'
-    },
-    {
-      title: 'Commercial & Retail Interiors',
-      tag: 'High-Traffic Surfaces',
-      desc: 'Heavy-duty 1.0mm laminates and phenolic compact sheets engineered for endurance in hotels, offices, and boutiques.',
-      materials: 'Mantra Lam High-Pressure 1.0mm, Phenolic Compact Sheets',
-      image: './images/products/MDW-PHE-285940-01/PHE-LAM-HPL-Industrial-Phenolic-High-Pressure-Compact-Laminate.jpeg'
-    }
-  ];
-
-  return (
-    <section id="applications" className="py-16 sm:py-24 bg-white border-b border-neutral-200">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div className="max-w-2xl mb-10 sm:mb-14">
-          <span className="text-xs uppercase tracking-wider text-neutral-500 font-semibold block mb-2">
-            SPATIAL ENVIRONMENTS
-          </span>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl text-neutral-900 font-bold tracking-tight">
-            Applications & Architectural Context
-          </h2>
-          <p className="text-sm text-neutral-600 mt-3 leading-relaxed">
-            Architectural materials perform best when purposefully paired with specific spatial requirements. 
-            Here is how designers deploy Mahaveer Decor World materials across residential and commercial settings.
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-          {spaces.map((sp, i) => (
-            <ApplicationCard key={i} sp={sp} />
-          ))}
-        </div>
-
-      </div>
-    </section>
-  );
-};
+    </div>
+  </section>
+);

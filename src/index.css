@@ -338,3 +338,41 @@ html[data-hero-dusk] .site-nav.is-overlay .site-nav-enquiry { background: #f3efe
 .ms-note { margin-top: 22px; font-size: 11.5px; line-height: 1.55; color: rgba(243,240,234,.45); }
 @media (prefers-reduced-motion: reduce) { .ms-shot { transition: none; transform: none; } }
 @media (max-width: 1023px) { .ms-swatches { grid-template-columns: repeat(auto-fill, minmax(68px, 1fr)); margin: 18px 0; } .ms-sw span { font-size: 9.5px; padding: 10px 4px 4px; } }
+
+/* ---------- Applications ---------- */
+.ap { background: #fff; border-bottom: 1px solid var(--color-line); padding: clamp(64px, 10vw, 128px) 0; }
+.ap-wrap { max-width: 1400px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); }
+.ap-head { display: grid; gap: 20px; align-items: end; margin-bottom: 36px; }
+@media (min-width: 900px) { .ap-head { grid-template-columns: 1.1fr 1fr; } }
+.ap-kicker { display: block; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--color-mute); font-weight: 600; margin-bottom: 14px; }
+.ap-lede { color: var(--color-ink-soft); font-size: 15px; line-height: 1.65; max-width: 50ch; }
+.ap-grid { display: grid; gap: clamp(10px, 1.4vw, 16px); grid-template-columns: 1fr; grid-auto-rows: 320px; grid-auto-flow: dense; }
+@media (min-width: 640px) { .ap-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 280px; } }
+@media (min-width: 1024px) { .ap-grid { grid-template-columns: repeat(3, 1fr); grid-auto-rows: 300px; } .ap-card--wide { grid-column: span 2; } }
+@media (min-width: 640px) { .ap-card--tall { grid-row: span 2; } }
+.ap-card { position: relative; overflow: hidden; border-radius: 6px; background: var(--color-stone); text-align: left; color: #fff; }
+.ap-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s cubic-bezier(.2,.7,.2,1); }
+.ap-card::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(12,11,10,.78) 0%, rgba(12,11,10,.15) 45%, rgba(12,11,10,0) 70%); transition: opacity .4s; }
+.ap-card:hover img { transform: scale(1.05); }
+.ap-kind { position: absolute; top: 12px; left: 12px; z-index: 1; font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; background: rgba(255,255,255,.88); color: var(--color-ink); padding: 3px 8px; border-radius: 3px; }
+.ap-cap { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; padding: 18px 20px; display: flex; flex-direction: column; gap: 4px; }
+.ap-title { display: flex; align-items: center; gap: 6px; font-family: var(--font-display); font-size: clamp(24px, 2.4vw, 32px); line-height: 1.05; }
+.ap-title svg { opacity: 0; transform: translate(-4px, 4px); transition: opacity .3s, transform .3s; }
+.ap-card:hover .ap-title svg { opacity: 1; transform: none; }
+.ap-note { font-size: 13px; color: rgba(255,255,255,.82); max-width: 40ch; }
+.ap-mat { font-size: 11px; font-weight: 600; letter-spacing: .04em; color: rgba(255,255,255,.6); }
+@media (prefers-reduced-motion: reduce) { .ap-card img { transition: none; } }
+
+/* ---------- shared section language (older sections) ---------- */
+.sx { background: #fff; border-bottom: 1px solid var(--color-line); padding: clamp(64px, 10vw, 128px) 0; }
+.sx--paper { background: var(--color-paper); }
+.sx-wrap { max-width: 1320px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); }
+.sx-head { display: grid; gap: 20px; align-items: end; margin-bottom: 36px; }
+@media (min-width: 900px) { .sx-head { grid-template-columns: 1.1fr 1fr; } }
+.sx-kicker { display: block; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--color-mute); font-weight: 600; margin-bottom: 14px; }
+.sx-lede { color: var(--color-ink-soft); font-size: 15px; line-height: 1.65; max-width: 52ch; }
+.sx-card { background: #fff; border: 1px solid var(--color-line); border-radius: 6px; overflow: hidden; transition: border-color .25s, transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s; }
+.sx-card.group:hover { border-color: var(--color-ink); transform: translateY(-3px); box-shadow: 0 18px 40px -24px rgba(20,20,20,.35); }
+.sx-pill { white-space: nowrap; border: 1px solid var(--color-line); background: #fff; color: var(--color-ink-soft); font-size: 12px; font-weight: 600; padding: 8px 14px; border-radius: 999px; transition: background .2s, color .2s, border-color .2s; }
+.sx-pill:hover { border-color: var(--color-ink); }
+.sx-pill.is-on { background: var(--color-ink); border-color: var(--color-ink); color: #fff; }
