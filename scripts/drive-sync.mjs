@@ -231,8 +231,13 @@ async function crawl() {
 // public catalogue material, which category they belong to, and per-folder notes.
 // Folders without a rule are reported as "unmapped" and never published.
 function loadRules() {
-  if (!fs.existsSync(RULES_FILE)) return { collections: [] };
-  return JSON.parse(fs.readFileSync(RULES_FILE, 'utf8'));
+  const rules = fs.existsSync(RULES_FILE) ? JSON.parse(fs.readFileSync(RULES_FILE, 'utf8')) : { collections: [] };
+  // the Drive engine adds AI-approved new folders and files it rejected (prices, non-product)
+  const extra = process.env.ENGINE_EXTRA_RULES;
+  if (extra && fs.existsSync(extra)) rules.collections = [...rules.collections, ...JSON.parse(fs.readFileSync(extra, 'utf8'))];
+  const ex = process.env.ENGINE_EXCLUDE_IDS;
+  rules.excludeIds = new Set(ex && fs.existsSync(ex) ? JSON.parse(fs.readFileSync(ex, 'utf8')) : []);
+  return rules;
 }
 
 function ruleFor(file, rules) {
@@ -290,6 +295,7 @@ async function buildManifest(state) {
       continue;
     }
     if (dupIds.has(f.id)) continue;
+    if (rules.excludeIds.has(f.id)) { excluded.push(f); continue; }
     // never publish dealer/price media; rules can narrow further with include/exclude patterns
     if (globalExclude && globalExclude.test(f.name) && !(r.include && new RegExp(r.include, 'i').test(f.name))) { excluded.push(f); continue; }
     if (r.include && !new RegExp(r.include, 'i').test(f.name)) { excluded.push(f); continue; }

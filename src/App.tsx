@@ -1,6 +1,6 @@
-import { useState, useMemo, useEffect, lazy, Suspense } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import rawCatalogue from './data/catalogue.json';
-import type { Product, SpatialStageConfig } from './types';
+import type { Product } from './types';
 import { IntroLoader } from './components/IntroLoader';
 import { Navbar } from './components/Navbar';
 import productMedia from './data/product-media.json';
@@ -17,145 +17,11 @@ import { AboutSection } from './components/AboutSection';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { EnquiryListModal } from './components/EnquiryListModal';
-// admin tools load only when /admin is opened
-const AdminPage = lazy(() => import('./pages/AdminPage').then((m) => ({ default: m.AdminPage })));
 
 const baseProducts: Product[] = rawCatalogue as Product[];
 
-const defaultSpatialStages: SpatialStageConfig[] = [
-  {
-    index: 0,
-    number: '01',
-    title: 'Living Room',
-    headline: 'Surfaces That Define Spaces.',
-    subline: 'Mystic MN-33 Cobblestone 3D Relief Feature Wall & Curated Living Ambience',
-    image: './images/rooms/living_room_mn33.jpg',
-    pins: [
-      {
-        id: 'pin-mn33',
-        x: '28%',
-        y: '38%',
-        productId: 'MDW-PAN-780928-02',
-        label: 'Mystic MN-33 Cobblestone',
-        spec: 'Matte White 3D Relief Charcoal Wall Panel',
-        side: 'right',
-      },
-    ],
-  },
-  {
-    index: 1,
-    number: '02',
-    title: 'Architectural Kitchen',
-    headline: 'Precision Craftsmanship.',
-    subline: 'Flutes Vintage Charcoal Louvers on Island & Mantra Lam Roman Fabric Ivory Cabinetry',
-    image: './images/rooms/kitchen.jpg',
-    pins: [
-      {
-        id: 'pin-kitchen-louver',
-        x: '48%',
-        y: '56%',
-        productId: 'MDW-PAN-285241-01',
-        label: 'Flutes Vintage Louver Panel',
-        spec: 'Slim Fit Charcoal Slat Louver Island Front',
-        side: 'right',
-      },
-      {
-        id: 'pin-kitchen-laminate',
-        x: '76%',
-        y: '30%',
-        productId: 'MDW-LAM-190117-06',
-        label: 'Mantra Lam ML-8356',
-        spec: 'Roman Fabric Ivory Textured Cabinetry',
-        side: 'left',
-      },
-    ],
-  },
-  {
-    index: 2,
-    number: '03',
-    title: 'Master Bedroom',
-    headline: 'Tactile Architectural Serenity.',
-    subline: 'Full-Height Flutes Vintage Charcoal Louver Feature Wall with Cove LED Glow',
-    image: './images/rooms/bedroom.jpg',
-    pins: [
-      {
-        id: 'pin-bedroom-louver',
-        x: '50%',
-        y: '34%',
-        productId: 'MDW-PAN-285241-01',
-        label: 'Flutes Vintage Louver Slat Wall',
-        spec: 'Slim Fit Fluted Charcoal Acoustic Louver Panel',
-        side: 'right',
-      },
-    ],
-  },
-  {
-    index: 3,
-    number: '04',
-    title: 'Walk-In Wardrobe Suite',
-    headline: 'Bespoke Dressing Architecture.',
-    subline: 'Hand-Woven Natural Rattan Cane Webbing Inset Tall Wardrobe Doors',
-    image: './images/rooms/wardrobe.jpg',
-    pins: [
-      {
-        id: 'pin-wardrobe-cane',
-        x: '34%',
-        y: '42%',
-        productId: 'MDW-WEB-780929-01',
-        label: 'Rattanex Natural Cane Webbing',
-        spec: 'Hand-Woven Octagonal Natural Cane Mesh Door Insets',
-        side: 'right',
-      },
-    ],
-  },
-];
 
 export function App() {
-  // Standalone Route Mode: Showroom vs Dedicated Admin Page
-  const [currentView, setCurrentView] = useState<'showroom' | 'admin'>(() => {
-    if (typeof window !== 'undefined') {
-      if (
-        window.location.pathname.startsWith('/admin') ||
-        window.location.hash.startsWith('#/admin')
-      ) {
-        return 'admin';
-      }
-    }
-    return 'showroom';
-  });
-
-  useEffect(() => {
-    const handlePopState = () => {
-      if (
-        window.location.pathname.startsWith('/admin') ||
-        window.location.hash.startsWith('#/admin')
-      ) {
-        setCurrentView('admin');
-      } else {
-        setCurrentView('showroom');
-      }
-    };
-
-    window.addEventListener('popstate', handlePopState);
-    window.addEventListener('hashchange', handlePopState);
-    return () => {
-      window.removeEventListener('popstate', handlePopState);
-      window.removeEventListener('hashchange', handlePopState);
-    };
-  }, []);
-
-  const navigateToAdmin = () => {
-    setCurrentView('admin');
-    window.location.hash = '#/admin';
-    window.scrollTo({ top: 0, behavior: 'instant' });
-  };
-
-  const navigateToShowroom = () => {
-    setCurrentView('showroom');
-    window.location.hash = '#/';
-    window.scrollTo({ top: 0, behavior: 'instant' });
-  };
-
   // State Management
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [searchQuery, setSearchQuery] = useState<string>('');
@@ -165,114 +31,10 @@ export function App() {
   const [isEnquiryListOpen, setIsEnquiryListOpen] = useState(false);
   const [isOverHero, setIsOverHero] = useState(true);
 
-  // 3D Spatial Hotspot Configuration
-  const [spatialStages, setSpatialStages] = useState<SpatialStageConfig[]>(() => {
-    try {
-      const saved = localStorage.getItem('mdw_spatial_config');
-      return saved ? JSON.parse(saved) : defaultSpatialStages;
-    } catch {
-      return defaultSpatialStages;
-    }
-  });
-
-  // Persistent user-uploaded photos via localStorage
-  const [customImages, setCustomImages] = useState<Record<string, string>>(() => {
-    try {
-      const saved = localStorage.getItem('mdw_custom_product_images');
-      return saved ? JSON.parse(saved) : {};
-    } catch {
-      return {};
-    }
-  });
-
-  // Product specification overrides & custom additions
-  const [productOverrides, setProductOverrides] = useState<Record<string, Partial<Product>>>(() => {
-    try {
-      const saved = localStorage.getItem('mdw_product_overrides');
-      return saved ? JSON.parse(saved) : {};
-    } catch {
-      return {};
-    }
-  });
-
-  const [deletedProductIds, setDeletedProductIds] = useState<string[]>(() => {
-    try {
-      const saved = localStorage.getItem('mdw_deleted_products');
-      return saved ? JSON.parse(saved) : [];
-    } catch {
-      return [];
-    }
-  });
-
-  const handleUpdateCustomImage = (productId: string, newImageUrl: string) => {
-    setCustomImages((prev) => {
-      const updated = { ...prev, [productId]: newImageUrl };
-      try {
-        localStorage.setItem('mdw_custom_product_images', JSON.stringify(updated));
-      } catch (err) {
-        console.warn('LocalStorage quota limit reached:', err);
-      }
-      return updated;
-    });
-  };
-
-  const handleResetCustomImage = (productId: string) => {
-    setCustomImages((prev) => {
-      const updated = { ...prev };
-      delete updated[productId];
-      try {
-        localStorage.setItem('mdw_custom_product_images', JSON.stringify(updated));
-      } catch {
-        // ignore
-      }
-      return updated;
-    });
-  };
-
-  const handleResetAllCustomImages = () => {
-    setCustomImages({});
-    try {
-      localStorage.removeItem('mdw_custom_product_images');
-    } catch {
-      // ignore
-    }
-  };
-
-  // Product CRUD Handlers
-  const handleUpdateProduct = (updated: Product) => {
-    setProductOverrides((prev) => {
-      const next = { ...prev, [updated.id]: updated };
-      localStorage.setItem('mdw_product_overrides', JSON.stringify(next));
-      return next;
-    });
-  };
-
-  const handleAddProduct = (newProd: Product) => {
-    setProductOverrides((prev) => {
-      const next = { ...prev, [newProd.id]: newProd };
-      localStorage.setItem('mdw_product_overrides', JSON.stringify(next));
-      return next;
-    });
-  };
-
-  const handleDeleteProduct = (productId: string) => {
-    setDeletedProductIds((prev) => {
-      const next = [...prev, productId];
-      localStorage.setItem('mdw_deleted_products', JSON.stringify(next));
-      return next;
-    });
-  };
-
-  // Spatial Hotspots Handlers
-  const handleUpdateSpatialStages = (stages: SpatialStageConfig[]) => {
-    setSpatialStages(stages);
-    localStorage.setItem('mdw_spatial_config', JSON.stringify(stages));
-  };
-
-  const handleResetSpatialStages = () => {
-    setSpatialStages(defaultSpatialStages);
-    localStorage.removeItem('mdw_spatial_config');
-  };
+  // Catalogue data comes only from the build (the browser-only admin editor was removed)
+  const customImages: Record<string, string> = {};
+  const productOverrides: Record<string, Partial<Product>> = {};
+  const deletedProductIds: string[] = [];
 
   // Derive consolidated active catalogue
   const allProducts = useMemo(() => {
@@ -327,8 +89,6 @@ export function App() {
 
   // Show header once user scrolls past hero section
   useEffect(() => {
-    if (currentView === 'admin') return;
-
     const handleScroll = () => {
       const collectionsEl = document.getElementById('collections');
       if (collectionsEl) {
@@ -342,7 +102,7 @@ export function App() {
     window.addEventListener('scroll', handleScroll, { passive: true });
     handleScroll();
     return () => window.removeEventListener('scroll', handleScroll);
-  }, [currentView]);
+  }, []);
 
   const [openCollection, setOpenCollection] = useState<string | null>(null);
 
@@ -356,30 +116,6 @@ export function App() {
   const handleRemoveFromEnquiry = (id: string) => {
     setEnquiryItems((prev) => prev.filter((i) => i.id !== id));
   };
-
-  // ----------------------------------------------------
-  // ROUTE 1: Dedicated Standalone Admin Page View
-  // ----------------------------------------------------
-  if (currentView === 'admin') {
-    return (
-      <Suspense fallback={<div className="min-h-screen grid place-items-center text-sm text-neutral-500">Loading admin…</div>}>
-      <AdminPage
-        products={allProducts}
-        spatialStages={spatialStages}
-        customImages={customImages}
-        onUpdateProduct={handleUpdateProduct}
-        onAddProduct={handleAddProduct}
-        onDeleteProduct={handleDeleteProduct}
-        onUpdateImage={handleUpdateCustomImage}
-        onResetImage={handleResetCustomImage}
-        onResetAllImages={handleResetAllCustomImages}
-        onUpdateSpatialStages={handleUpdateSpatialStages}
-        onResetSpatialStages={handleResetSpatialStages}
-        onExitAdmin={navigateToShowroom}
-      />
-      </Suspense>
-    );
-  }
 
   // ----------------------------------------------------
   // ROUTE 2: Public Customer Showroom View
@@ -396,8 +132,6 @@ export function App() {
         onSearchChange={setSearchQuery}
         enquiryCount={enquiryItems.length}
         onOpenEnquiryList={() => setIsEnquiryListOpen(true)}
-        isAdminAuthenticated={false}
-        onOpenAdmin={navigateToAdmin}
       />
 
       <main className="flex-1 w-full flex flex-col">
@@ -419,7 +153,6 @@ export function App() {
           onSelectProduct={(p) => setActiveProduct(p)}
           onEnquire={(p) => setEnquiryProduct(p)}
           onAddToEnquiry={handleAddToEnquiry}
-          onOpenAdmin={navigateToAdmin}
         />
 
         {/* 3a. Material Studio: one manufacturer room in each finish */}
@@ -441,7 +174,7 @@ export function App() {
       </main>
 
       {/* 8. Editorial Luxury Footer */}
-      <Footer onOpenAdmin={navigateToAdmin} />
+      <Footer />
 
       {/* Single Product Specification Enquiry Modal (Direct Aeonzap Engine API) */}
       <EnquiryModal

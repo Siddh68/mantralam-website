@@ -20,7 +20,6 @@ interface Props {
   onSelectProduct: (p: Product) => void;
   onEnquire: (p: Product) => void;
   onAddToEnquiry: (p: Product) => void;
-  onOpenAdmin: () => void;
 }
 
 interface Item { p: Product; category: string; range: string; slug: string | null; hasImage: boolean; site: boolean; quality: number }
@@ -63,7 +62,7 @@ function siteCollection(p: Product): string | null {
 }
 
 export function Catalogue(props: Props) {
-  const { siteProducts, query, onQuery, category, onCategory, open, onOpen, onSelectProduct, onEnquire, onAddToEnquiry, onOpenAdmin } = props;
+  const { siteProducts, query, onQuery, category, onCategory, open, onOpen, onSelectProduct, onEnquire, onAddToEnquiry } = props;
   const [lib, setLib] = useState<Collection[] | null>(null);
   const [failed, setFailed] = useState(false);
   const [view, setView] = useState<'designs' | 'ranges'>('designs');
@@ -276,10 +275,6 @@ export function Catalogue(props: Props) {
             </div>
           </>
         )}
-
-        <div className="ct-foot">
-          <button type="button" onClick={onOpenAdmin} className="ct-admin">Admin portal</button>
-        </div>
       </div>
 
       {current && (

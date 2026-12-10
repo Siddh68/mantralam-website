@@ -1,13 +1,11 @@
 import React, { useState } from 'react';
-import { Search, ShoppingBag, Menu, X, Lock, ShieldCheck } from 'lucide-react';
+import { Search, ShoppingBag, Menu, X } from 'lucide-react';
 
 interface NavbarProps {
   searchQuery: string;
   onSearchChange: (q: string) => void;
   enquiryCount: number;
   onOpenEnquiryList: () => void;
-  isAdminAuthenticated: boolean;
-  onOpenAdmin: () => void;
   /** kept for API compatibility; the bar is always reachable now */
   visible?: boolean;
   /** true while the cinematic hero is under the bar: transparent, lighter chrome */
@@ -26,8 +24,6 @@ export const Navbar: React.FC<NavbarProps> = ({
   onSearchChange,
   enquiryCount,
   onOpenEnquiryList,
-  isAdminAuthenticated,
-  onOpenAdmin,
   overlay = false,
 }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -101,16 +97,6 @@ export const Navbar: React.FC<NavbarProps> = ({
             <a key={href} href={href} onClick={() => setMobileMenuOpen(false)}>{label}</a>
           ))}
           <a href="#about" onClick={() => setMobileMenuOpen(false)}>About</a>
-          <button
-            type="button"
-            onClick={() => {
-              setMobileMenuOpen(false);
-              onOpenAdmin();
-            }}
-          >
-            {isAdminAuthenticated ? <ShieldCheck className="w-4 h-4" /> : <Lock className="w-4 h-4" />}
-            <span>{isAdminAuthenticated ? 'Admin panel' : 'Admin'}</span>
-          </button>
           <p>
             Sunder Industrial Estate, Mysore Road, Bengaluru
             <a href="tel:9845236513">+91 98452 36513</a>

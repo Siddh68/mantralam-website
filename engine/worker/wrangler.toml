@@ -1,0 +1,20 @@
+name = "mantralam-catalogue"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[triggers]
+crons = ["* * * * *"]
+
+[vars]
+GITHUB_REPO = "Siddh68/mantralam-website"
+ALLOWED_ORIGINS = "https://mantralamstudio.in,https://www.mantralamstudio.in,https://mahaveerdecorworld.aeonzap.store"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mantralam-catalogue"
+database_id = "REPLACE_AFTER_wrangler_d1_create"
+
+# Secrets (set with `wrangler secret put`, never in this file):
+#   GOOGLE_API_KEY  Google Cloud API key restricted to the Drive API
+#   GITHUB_TOKEN    fine-grained token, this repo only, Contents: read & write (for repository_dispatch)
+#   ENGINE_TOKEN    long random string shared with the GitHub Actions job

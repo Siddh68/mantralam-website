@@ -1,0 +1,83 @@
+name: Drive engine
+
+# Started by the live API within ~1 minute of a Drive change, plus a full check every 6 hours.
+on:
+  repository_dispatch:
+    types: [drive-changed]
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'normal | baseline | dry-run'
+        default: normal
+
+concurrency:
+  group: drive-engine
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Tools (Tesseract OCR, PyMuPDF)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr >/dev/null
+          pip install -q pymupdf pillow
+
+      # Catalogue PDFs only (never the photo/video library); evicted by GitHub after 7 days unused
+      - uses: actions/cache@v4
+        with:
+          path: engine/.pdfcache
+          key: pdfs-${{ github.run_id }}
+          restore-keys: pdfs-
+
+      - name: Start the FreeLLMAPI gateway
+        env:
+          FREEAPI_CONFIG_JSON: ${{ secrets.FREEAPI_CONFIG_JSON }}
+        run: |
+          mkdir -p llmdata
+          docker run -d --name llm -p 3001:3001 \
+            -e ENCRYPTION_KEY="$(openssl rand -hex 32)" \
+            -e FREEAPI_CONFIG_JSON \
+            -v "$PWD/llmdata:/app/server/data" \
+            ghcr.io/tashfeenahmed/freellmapi:latest
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:3001/api/ping >/dev/null && break; sleep 2; done
+          KEY=$(sudo python3 -c "import sqlite3;print(sqlite3.connect('llmdata/freeapi.db').execute(\"select value from settings where key='unified_api_key'\").fetchone()[0])")
+          echo "::add-mask::$KEY"
+          echo "LLM_API_KEY=$KEY" >> "$GITHUB_ENV"
+
+      - name: Catalogue Drive changes
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+          ENGINE_TOKEN: ${{ secrets.ENGINE_TOKEN }}
+          CATALOGUE_API: ${{ vars.CATALOGUE_API }}
+          LLM_BASE_URL: http://127.0.0.1:3001/v1
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          FLAG=""
+          [ "$MODE" = "baseline" ] && FLAG=--baseline
+          [ "$MODE" = "dry-run" ] && FLAG=--dry-run
+          node engine/job/run.mjs $FLAG
+
+      - name: Save engine state
+        if: always()
+        run: |
+          git config user.name "drive-engine"
+          git config user.email "drive-engine@users.noreply.github.com"
+          git add engine/state
+          git diff --cached --quiet || (git commit -q -m "Drive engine: state $(date -u +%F' '%H:%M)" && git push -q)
+
+      - name: Gateway log on failure
+        if: failure()
+        run: docker logs llm 2>&1 | tail -40 | grep -viE 'key|token|secret' || true
