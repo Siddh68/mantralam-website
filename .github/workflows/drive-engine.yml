@@ -1,16 +1,20 @@
 name: Drive engine
 
-# Started by the live API within ~1 minute of a Drive change, plus a full check every 6 hours.
+# Started by the live API within ~1 minute of a Drive change, plus one full check a day.
+# (A private repo has 2,000 free Actions minutes a month; a normal run takes ~5-15.)
 on:
   repository_dispatch:
     types: [drive-changed]
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 21 * * *'   # 02:47 IST
   workflow_dispatch:
     inputs:
       mode:
         description: 'normal | baseline | dry-run'
         default: normal
+      max_describe:
+        description: 'descriptions to write this run (backfill: up to ~250)'
+        default: '30'
 
 concurrency:
   group: drive-engine
@@ -22,7 +26,7 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
@@ -63,6 +67,8 @@ jobs:
           ENGINE_TOKEN: ${{ secrets.ENGINE_TOKEN }}
           CATALOGUE_API: ${{ vars.CATALOGUE_API }}
           LLM_BASE_URL: http://127.0.0.1:3001/v1
+          MAX_DESCRIBE: ${{ github.event.inputs.max_describe || '30' }}
+          AI_PARALLEL: '3'
         run: |
           MODE="${{ github.event.inputs.mode }}"
           FLAG=""

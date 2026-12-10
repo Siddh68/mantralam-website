@@ -25,14 +25,19 @@ async function alternates() {
   return modelList;
 }
 
+// models known to read images; an answer about a photo from any other model is discarded
+const VISION = /gemini|gemma-?[34]|llama-?4|pixtral|mistral-(?:medium|small)-?3|qwen[\d.]*-?vl|-vl\b|vision|gpt-4o|gpt-4\.1|gpt-5|agnes|glm-[\d.]+v/i;
+const hasImage = (messages) => messages.some((m) => Array.isArray(m.content) && m.content.some((c) => c.type === 'image_url'));
+
 export async function chat({ messages, model = 'auto', avoid = [], json = true, maxTokens = 900, tries = 6 }) {
   let lastErr;
   const avoidFam = new Set(avoid.map(family).filter(Boolean));
+  const needsVision = hasImage(messages);
   let alt = [];
   for (let i = 0; i < tries; i++) {
-    if (i > 0 && avoidFam.size) {
-      // 'auto' keeps routing to the writer's model: name a model from another family instead
-      if (!alt.length) alt = (await alternates()).filter((m) => !avoidFam.has(family(m)));
+    if (i > 1 || (i > 0 && avoidFam.size)) {
+      // 'auto' failed twice or keeps routing to the writer's family: name another model instead
+      if (!alt.length) alt = (await alternates()).filter((m) => !avoidFam.has(family(m)) && (!needsVision || VISION.test(m)));
       model = alt.shift() || 'auto';
     }
     try {
@@ -51,6 +56,10 @@ export async function chat({ messages, model = 'auto', avoid = [], json = true, 
       const routed = res.headers.get('x-routed-via') || '';
       const data = await res.json();
       const served = routed || data.model || '';
+      if (needsVision && !VISION.test(served)) {
+        lastErr = new Error(`answered by a model that cannot see images (${served})`);
+        continue;
+      }
       if (avoidFam.has(family(served))) {
         lastErr = new Error(`same model family as writer (${served})`);
         continue;

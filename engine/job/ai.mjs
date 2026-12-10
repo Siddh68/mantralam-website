@@ -8,6 +8,7 @@
 import { chat, driveImageDataUrl, image, text } from './llm.mjs';
 
 const PRICE_WORDS = /(₹|\brs\.?\s*\d|\binr\b|\bmrp\b|\bprice|\boffer|\bdiscount|\bscheme|\bdealer|\bper\s*sq)/i;
+const DESC_PRICE = /(₹|\brs\.?\s*\d|\binr\b|\bmrp\b|\bprice|\bdiscount|\bdealer|\bper\s*sq|\bin stock|\bstock\b)/i;
 // performance / compliance claims are never made unless the facts say so
 const CLAIMS = /(scratch|durab|waterproof|water[- ]?resist|moisture|fire[- ]?(?:resist|retard|proof|rated)|flame|termite|antibacterial|anti[- ]?microbial|stain[- ]?(?:resist|proof)|\buv\b|warrant|certif|guarantee|eco[- ]?friendly|non[- ]?toxic|lifetime|resistan)/i;
 const FINISHES = /\b(gloss|glossy|high[- ]gloss|matt|matte|suede|satin|textured|metallic)\b/i;
@@ -97,6 +98,8 @@ export async function checkFolder(folderPath, samples, existingCategories) {
 
 /** A short description written only from printed facts, then checked twice. */
 export async function describe(facts, imageUrl) {
+  // without a picture or a printed colour there is nothing true to describe: keep the catalogue text
+  if (!imageUrl && !facts.Colour) return { skipped: true };
   const factLines = Object.entries(facts).filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join('\n');
   const allowed = new Set(numbersIn(Object.values(facts).join(' ')));
   const content = [text(`Facts (the only facts you may state):\n${factLines}\n\nWrite a 2–3 sentence product description (35–70 words) for a premium interior-surfaces showroom website. Describe the look and where it suits (furniture, wardrobes, kitchens, wall panelling, etc.). You may describe what is visible in the image. Write only about appearance (colour and pattern; a finish such as gloss or matte only if it is in the facts or clearly visible in the image) and typical interior uses. Do NOT claim durability, scratch, water, fire, stain or UV resistance, certifications, eco claims or any performance property. Do NOT state any size, thickness, price, stock, warranty or number that is not in the facts. Return JSON: {"description": string}`)];
@@ -107,15 +110,19 @@ export async function describe(facts, imageUrl) {
     const words = d.split(/\s+/).length;
     const extraNumbers = numbersIn(d).filter((n) => !allowed.has(n));
     const factText = Object.values(facts).join(' ');
-    if (!d || words < 20 || words > 90 || extraNumbers.length || PRICE_WORDS.test(d) || (CLAIMS.test(d) && !CLAIMS.test(factText)) || (!facts.Finish && !imageUrl && FINISHES.test(d))) continue;
+    if (!d || words < 20 || words > 90 || extraNumbers.length || DESC_PRICE.test(d) || (CLAIMS.test(d) && !CLAIMS.test(factText)) || (!imageUrl && FINISHES.test(d) && !FINISHES.test(factText))) {
+      if (process.env.ENGINE_DEBUG) console.log('  rejected by rules:', d);
+      continue;
+    }
     const j = await chat({
       avoid: [w.model],
       messages: [
         { role: 'system', content: 'You are a strict fact checker. JSON only.' },
-        { role: 'user', content: [text(`Facts:\n${factLines}\n\nDescription:\n${d}\n\nDoes the description claim anything that is not supported by the facts${imageUrl ? ' or clearly visible in the image' : ''} (sizes, numbers, materials, certifications, brands, uses that contradict the facts)? Return JSON: {"supported": boolean, "problem": string}`), ...(imageUrl ? [image(imageUrl)] : [])] },
+        { role: 'user', content: [text(`Facts:\n${factLines}\n\nDescription:\n${d}\n\nDoes the description claim anything that is not supported by the facts${imageUrl ? ' or clearly visible in the image' : ''} (colours, patterns or finishes not in the facts and not visible, sizes, numbers, materials, certifications, brands, performance properties)? General suggestions of interior uses such as furniture, wardrobes, kitchens or wall panelling are allowed. Return JSON: {"supported": boolean, "problem": string}`), ...(imageUrl ? [image(imageUrl)] : [])] },
       ],
     });
     if (j.data.supported === true) return { description: d, models: [w.model, j.model] };
+    if (process.env.ENGINE_DEBUG) console.log('  rejected by checker:', j.data.problem, '|', d);
   }
   return null;
 }

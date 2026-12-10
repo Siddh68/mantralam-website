@@ -8,7 +8,7 @@
 //   node engine/job/run.mjs --dry-run    do everything except publishing
 //
 // Env: GOOGLE_API_KEY, LLM_BASE_URL, LLM_API_KEY, CATALOGUE_API (https://...workers.dev),
-//      ENGINE_TOKEN, MAX_DESCRIBE (default 60), MAX_AI_FILES (default 40)
+//      ENGINE_TOKEN, MAX_DESCRIBE (default 30), AI_PARALLEL (default 3), MAX_AI_FILES (default 40)
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -22,7 +22,7 @@ const CACHE = path.join(ROOT, 'scripts', '.cache');
 const args = new Set(process.argv.slice(2));
 const BASELINE = args.has('--baseline');
 const DRY = args.has('--dry-run');
-const MAX_DESCRIBE = Number(process.env.MAX_DESCRIBE || 60);
+const MAX_DESCRIBE = Number(process.env.MAX_DESCRIBE || 30);
 const MAX_AI_FILES = Number(process.env.MAX_AI_FILES || 40);
 const API = (process.env.CATALOGUE_API || '').replace(/\/$/, '');
 
@@ -40,7 +40,8 @@ const aiFiles = st('ai-files.json', {});          // fileId -> AI decision
 const folders = st('folders.json', {});           // folder path -> AI decision for new folders
 const autoRules = st('auto-rules.json', []);      // collections created from AI-approved folders
 const descriptions = st('descriptions.json', {}); // "collection|code" -> { text, facts, models }
-const review = [];                                 // this run's items for a human
+const review = [];
+const pendingNew = new Set();                     // new photos not yet AI-checked: hidden for now
 
 // 1. Drive scan (keeps the crawl state in engine/state so it survives between CI runs)
 const invState = path.join(STATE, 'drive-inventory.json');
@@ -105,31 +106,42 @@ if (BASELINE) {
       review.push({ kind: 'error', what: key, note: String(err).slice(0, 200) });
     }
   }
-  // then every new or changed file in a published range
-  let budget = MAX_AI_FILES;
+  // then every new or changed photo in a published range: two AI models check each one
+  const toCheck = [];
   for (const f of fresh) {
     const r = ruleFor(f);
     if (f.kind === 'pdf') { pdfChanged = true; seen[f.id] = fp(f); continue; }
-    if (!r) { seen[f.id] = fp(f); continue; }
+    // videos follow the folder rules only (a thumbnail is not enough for the AI to judge)
+    if (f.kind === 'video' || !r) { seen[f.id] = fp(f); continue; }
     // dealer / price media by name is never published, no AI call needed
     if (globalExclude.test(f.name)) { seen[f.id] = fp(f); continue; }
-    if (budget-- <= 0) break; // the rest waits for the next run (gateway rate limits)
-    try {
-      const codeFromName = (f.name.replace(/\.[a-z0-9]+$/i, '').match(/\b([A-Z]{1,5})?[\s-]?(\d{2,6})\b/i) || [])[2] || null;
-      const d = await checkImage(f, { rangeName: r.name, candidates: codesFor(r.slug), codeFromName });
-      aiFiles[f.id] = { ...d, name: f.name, at: new Date().toISOString() };
-      if (d.review) review.push({ kind: d.publish ? 'note' : 'held', what: `${r.name} / ${f.name}`, note: d.review });
-      seen[f.id] = fp(f);
-      log(`AI: ${f.name} -> ${d.publish ? 'publish' : 'hold'}${d.code ? ` (${d.code})` : ''}`);
-    } catch (err) {
-      review.push({ kind: 'error', what: f.name, note: String(err).slice(0, 200) }); // retried next run
-    }
+    toCheck.push({ f, r });
   }
+  // the rest waits for the next run (gateway rate limits); a NEW photo stays hidden until checked
+  for (const { f } of toCheck.slice(MAX_AI_FILES)) if (seen[f.id] === undefined) pendingNew.add(f.id);
+  const batch = toCheck.slice(0, MAX_AI_FILES);
+  let bi = 0;
+  await Promise.all(Array.from({ length: Number(process.env.AI_PARALLEL || 3) }, async () => {
+    while (bi < batch.length) {
+      const { f, r } = batch[bi++];
+      try {
+        const codeFromName = (f.name.replace(/\.[a-z0-9]+$/i, '').match(/\b([A-Z]{1,5})?[\s-]?(\d{2,6})\b/i) || [])[2] || null;
+        const d = await checkImage(f, { rangeName: r.name, candidates: codesFor(r.slug), codeFromName });
+        aiFiles[f.id] = { ...d, name: f.name, at: new Date().toISOString() };
+        if (d.review) review.push({ kind: d.publish ? 'note' : 'held', what: `${r.name} / ${f.name}`, note: d.review });
+        seen[f.id] = fp(f);
+        log(`AI: ${f.name} -> ${d.publish ? 'publish' : 'hold'}${d.code ? ` (${d.code})` : ''}`);
+      } catch (err) {
+        if (seen[f.id] === undefined) pendingNew.add(f.id);
+        review.push({ kind: 'error', what: f.name, note: String(err).slice(0, 200) }); // retried next run
+      }
+    }
+  }));
 }
 
 // 3. Rebuild the manifest with AI-approved folders and without AI-rejected files
 save('auto-rules.json', autoRules);
-const excludeIds = Object.values(aiFiles).filter((d) => !d.publish).map((d) => d.id);
+const excludeIds = [...Object.values(aiFiles).filter((d) => !d.publish).map((d) => d.id), ...pendingNew];
 process.env.ENGINE_EXTRA_RULES = path.join(STATE, 'auto-rules.json');
 fs.writeFileSync(path.join(STATE, 'exclude-ids.json'), JSON.stringify(excludeIds));
 process.env.ENGINE_EXCLUDE_IDS = path.join(STATE, 'exclude-ids.json');
@@ -158,34 +170,53 @@ if (pdfChanged || !catalogue) {
   catalogue = extracted;
 }
 
+// the site's bundled fallback copy stays identical to the merged catalogue
+writeJson(path.join(ROOT, 'public', 'data', 'catalogue-products.json'), catalogue);
+
 // 5. Descriptions for designs that have none yet (a few per run, gateway-friendly)
 let described = 0;
-if (!BASELINE) for (const p of catalogue) {
-  const k = `${p.collection}|${p.code}`;
+const todo = BASELINE ? [] : catalogue.filter((p) => {
   const facts = { Code: p.code, Range: p.collectionName, Category: p.category, Colour: p.colour || '', Finish: p.finish || '', Size: p.size || '' };
-  const sig = JSON.stringify(facts);
-  if (descriptions[k]?.sig === sig) continue;
-  if (described >= MAX_DESCRIBE) break;
-  let img = null;
-  try {
-    if (p.image?.drive) img = await driveImageDataUrl(p.image.drive, 768);
-    else if (p.image?.crop && !p.image.excerpt) {
-      const local = path.join(ROOT, 'public', p.image.crop);
-      if (fs.existsSync(local)) img = `data:image/webp;base64,${fs.readFileSync(local).toString('base64')}`;
-    }
-    const d = await describe(facts, img);
-    described++;
-    if (d) descriptions[k] = { sig, text: d.description, models: d.models };
-    else review.push({ kind: 'description', what: `${p.collectionName} ${p.code}`, note: 'Both description attempts failed the fact check; the plain catalogue text is shown' });
-  } catch (err) {
-    review.push({ kind: 'error', what: `describe ${k}`, note: String(err).slice(0, 200) });
-  }
+  return descriptions[`${p.collection}|${p.code}`]?.sig !== JSON.stringify(facts);
+});
+// a design without a usable picture or printed colour keeps the catalogue text (no AI call)
+const hasPicture = (p) => p.image?.drive || (p.image?.crop && !p.image.excerpt);
+const queue = todo.filter((p) => hasPicture(p) || p.colour).slice(0, MAX_DESCRIBE);
+for (const p of todo) if (!hasPicture(p) && !p.colour) {
+  descriptions[`${p.collection}|${p.code}`] = { sig: JSON.stringify({ Code: p.code, Range: p.collectionName, Category: p.category, Colour: '', Finish: p.finish || '', Size: p.size || '' }), text: null };
 }
+let qi = 0;
+await Promise.all(Array.from({ length: Number(process.env.AI_PARALLEL || 3) }, async () => {
+  while (qi < queue.length) {
+    const p = queue[qi++];
+    const k = `${p.collection}|${p.code}`;
+    const facts = { Code: p.code, Range: p.collectionName, Category: p.category, Colour: p.colour || '', Finish: p.finish || '', Size: p.size || '' };
+    const sig = JSON.stringify(facts);
+    try {
+      let img = null;
+      if (p.image?.drive) img = await driveImageDataUrl(p.image.drive, 768);
+      else if (p.image?.crop && !p.image.excerpt) {
+        const local = path.join(ROOT, 'public', p.image.crop);
+        if (fs.existsSync(local)) img = `data:image/webp;base64,${fs.readFileSync(local).toString('base64')}`;
+      }
+      const d = await describe(facts, img);
+      if (d?.skipped) { descriptions[k] = { sig, text: null }; continue; }
+      described++;
+      if (d) descriptions[k] = { sig, text: d.description, models: d.models };
+      else {
+        descriptions[k] = { sig, text: null, failed: true }; // not retried until its facts change
+        review.push({ kind: 'description', what: `${p.collectionName} ${p.code}`, note: 'No description passed the fact checks; the plain catalogue text is shown' });
+      }
+    } catch (err) {
+      review.push({ kind: 'error', what: `describe ${k}`, note: String(err).slice(0, 200) }); // retried next run
+    }
+  }
+}));
+log(`${described} descriptions attempted this run, ${Math.max(0, todo.length - queue.length)} waiting or without a picture`);
 for (const p of catalogue) {
   const d = descriptions[`${p.collection}|${p.code}`];
-  if (d && d.sig === JSON.stringify({ Code: p.code, Range: p.collectionName, Category: p.category, Colour: p.colour || '', Finish: p.finish || '', Size: p.size || '' })) p.description = d.text;
+  if (d?.text && d.sig === JSON.stringify({ Code: p.code, Range: p.collectionName, Category: p.category, Colour: p.colour || '', Finish: p.finish || '', Size: p.size || '' })) p.description = d.text;
 }
-log(`${described} descriptions written this run`);
 
 // 6. Store products ↔ Drive photos
 node('scripts/match-product-media.mjs');
@@ -214,7 +245,7 @@ const counts = {
 const shrink = (a, b, pct) => prev && b < a * (1 - pct);
 const problems = [];
 if (shrink(prev?.collections, counts.collections, 0.1)) problems.push(`collections ${prev.collections} -> ${counts.collections}`);
-if (shrink(prev?.media, counts.media, 0.2)) problems.push(`media ${prev.media} -> ${counts.media}`);
+if (shrink(prev?.media, counts.media, 0.08)) problems.push(`media ${prev.media} -> ${counts.media}`);
 if (shrink(prev?.designs, counts.designs, 0.05)) problems.push(`designs ${prev.designs} -> ${counts.designs}`);
 if (shrink(prev?.linkedProducts, counts.linkedProducts, 0.2)) problems.push(`linked products ${prev.linkedProducts} -> ${counts.linkedProducts}`);
 

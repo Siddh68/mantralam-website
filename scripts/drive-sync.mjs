@@ -169,6 +169,8 @@ async function crawl() {
         folders: {},
         files: {},
         previousFiles: prev?.files || prev?.previousFiles || {},
+        // files Google already served publicly stay available; only unknown / refused ones are rechecked
+        available: Object.fromEntries(Object.entries(prev?.available || {}).filter(([, v]) => v === true)),
       };
   if (resuming) console.log(`Resuming crawl: ${state.done.length} folders done, ${state.queue.length} queued`);
 
@@ -329,15 +331,35 @@ async function buildManifest(state) {
   state.available = state.available || {};
   const toCheck = [...collections.values()].flatMap((c) => c.media).filter((m) => state.available[m.id] === undefined);
   let ci = 0;
-  await Promise.all(Array.from({ length: 16 }, async () => {
+  await Promise.all(Array.from({ length: 6 }, async () => {
     while (ci < toCheck.length) {
       const m = toCheck[ci++];
       // images must have a web rendition (lh3); PDFs/videos only need the public viewer page
       // (large PDFs never get a thumbnail, but /preview plays them fine)
-      try {
-        if (m.kind === 'image') state.available[m.id] = (await fetch(`https://lh3.googleusercontent.com/d/${m.id}=w64`)).ok;
-        else state.available[m.id] = (await fetch(`https://drive.google.com/file/d/${m.id}/view`, { redirect: 'manual' })).status === 200;
-      } catch { /* network: retry next run */ }
+      // only a definite answer counts: throttling (429) or server errors leave the file as it was
+      for (let attempt = 0; attempt < 3; attempt++) {
+        try {
+          if (m.kind !== 'image' && API_KEY) {
+            // with an API key Drive answers directly: a key only sees files shared by link
+            const api = await fetch(`https://www.googleapis.com/drive/v3/files/${m.id}?fields=id&supportsAllDrives=true&key=${API_KEY}`);
+            if (api.status === 200) { state.available[m.id] = true; break; }
+            if (api.status === 404) { state.available[m.id] = false; break; }
+            await sleep(2000);
+            continue;
+          }
+          const res = m.kind === 'image'
+            ? await fetch(`https://lh3.googleusercontent.com/d/${m.id}=w64`)
+            : await fetch(`https://drive.google.com/file/d/${m.id}/view`, { redirect: 'manual' });
+          if (res.status === 200) { state.available[m.id] = true; break; }
+          // a redirect to the sign-in page means "not shared"; one to google.com/sorry is only throttling
+          const toLogin = res.status >= 300 && res.status < 400 && /accounts\.google\.com|ServiceLogin/.test(res.headers.get('location') || '');
+          if (/google\.com\/sorry/.test(res.headers.get('location') || '')) { await sleep(10000); continue; }
+          if (res.status === 404 || res.status === 403 || (m.kind !== 'image' && toLogin)) {
+            if (attempt === 2) state.available[m.id] = false; // confirmed three times
+          }
+        } catch { /* network */ }
+        await sleep(1500 * (attempt + 1));
+      }
     }
   }));
   saveState(state);

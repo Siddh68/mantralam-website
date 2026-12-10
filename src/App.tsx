@@ -3,7 +3,8 @@ import rawCatalogue from './data/catalogue.json';
 import type { Product } from './types';
 import { IntroLoader } from './components/IntroLoader';
 import { Navbar } from './components/Navbar';
-import productMedia from './data/product-media.json';
+import bundledProductMedia from './data/product-media.json';
+import { fetchLive } from './lib/live';
 import siteImageUpgrades from './data/site-image-upgrades.json';
 import sitePhotoEnhanced from './data/site-photo-enhanced.json';
 import { driveImage } from './lib/drive';
@@ -21,7 +22,12 @@ import { EnquiryListModal } from './components/EnquiryListModal';
 const baseProducts: Product[] = rawCatalogue as Product[];
 
 
-export function App() {
+export // Catalogue data comes only from the build (the browser-only admin editor was removed)
+const customImages: Record<string, string> = {};
+const productOverrides: Record<string, Partial<Product>> = {};
+const deletedProductIds: string[] = [];
+
+function App() {
   // State Management
   const [selectedCategory, setSelectedCategory] = useState<string>('All');
   const [searchQuery, setSearchQuery] = useState<string>('');
@@ -31,10 +37,12 @@ export function App() {
   const [isEnquiryListOpen, setIsEnquiryListOpen] = useState(false);
   const [isOverHero, setIsOverHero] = useState(true);
 
-  // Catalogue data comes only from the build (the browser-only admin editor was removed)
-  const customImages: Record<string, string> = {};
-  const productOverrides: Record<string, Partial<Product>> = {};
-  const deletedProductIds: string[] = [];
+  // Drive photos matched to store products: bundled copy first, then the live engine's version
+  const [productMedia, setProductMedia] = useState(bundledProductMedia as Record<string, { media: { id: string }[] }>);
+  useEffect(() => {
+    fetchLive('product-media', async () => bundledProductMedia).then((m) => setProductMedia(m as Record<string, { media: { id: string }[] }>));
+  }, []);
+
 
   // Derive consolidated active catalogue
   const allProducts = useMemo(() => {
@@ -45,7 +53,7 @@ export function App() {
         const override = productOverrides[p.id] || {};
         let withOverride = { ...p, ...override };
         // higher-resolution manufacturer photos from Drive (exact code/name matches only)
-        const media = (productMedia as Record<string, { media: { id: string }[] }>)[p.id]?.media;
+        const media = productMedia[p.id]?.media;
         if (media?.length && !override.primary_image) {
           const drive = media.map((m) => driveImage(m.id, 1600));
           withOverride = { ...withOverride, primary_image: drive[0], gallery: [...drive, ...(p.gallery || [])] };
@@ -79,7 +87,7 @@ export function App() {
     });
 
     return combined;
-  }, [productOverrides, customImages, deletedProductIds]);
+  }, [productMedia]);
 
   // Keep active modal product in sync
   const currentActiveProduct = useMemo(() => {
