@@ -1,12 +1,13 @@
 name: Drive engine
 
-# Started by the live API within ~1 minute of a Drive change, plus one full check a day.
+# Started by the live API within ~3 minutes of a Drive change, plus two full checks a day.
 # (A private repo has 2,000 free Actions minutes a month; a normal run takes ~5-15.)
 on:
   repository_dispatch:
     types: [drive-changed]
   schedule:
     - cron: '17 21 * * *'   # 02:47 IST
+    - cron: '17 9 * * *'    # 14:47 IST (also back-fills descriptions while any are missing)
   workflow_dispatch:
     inputs:
       mode:
@@ -69,7 +70,7 @@ jobs:
           CATALOGUE_DATA: https://raw.githubusercontent.com/Siddh68/mantralam-catalogue-data/main
           LLM_BASE_URL: http://127.0.0.1:3001/v1
           MAX_DESCRIBE: ${{ github.event.inputs.max_describe || '30' }}
-          AI_PARALLEL: '3'
+          AI_PARALLEL: '2'
         run: |
           MODE="${{ github.event.inputs.mode }}"
           FLAG=""

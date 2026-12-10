@@ -29,10 +29,14 @@ async function alternates() {
 const VISION = /gemini|gemma-?[34]|llama-?4|pixtral|mistral-(?:medium|small)-?3|qwen[\d.]*-?vl|-vl\b|vision|gpt-4o|gpt-4\.1|gpt-5|agnes|glm-[\d.]+v/i;
 const hasImage = (messages) => messages.some((m) => Array.isArray(m.content) && m.content.some((c) => c.type === 'image_url'));
 
+// longest a single call waits for paused free-tier keys before giving up for this run
+const MAX_WAIT_MS = Number(process.env.LLM_MAX_WAIT_MS || 300000);
+
 export async function chat({ messages, model = 'auto', avoid = [], json = true, maxTokens = 900, tries = 6 }) {
   let lastErr;
   const avoidFam = new Set(avoid.map(family).filter(Boolean));
   const needsVision = hasImage(messages);
+  let waited = 0;
   let alt = [];
   for (let i = 0; i < tries; i++) {
     if (i > 1 || (i > 0 && avoidFam.size)) {
@@ -52,6 +56,16 @@ export async function chat({ messages, model = 'auto', avoid = [], json = true, 
           ...(json ? { response_format: { type: 'json_object' } } : {}),
         }),
       });
+      if (res.status === 429 && waited < MAX_WAIT_MS) {
+        // free-tier keys are paused: wait as long as the gateway says, then ask again (not a failure)
+        const body = await res.text();
+        const mins = Number((body.match(/in about (\d+) minute/) || [])[1] || 1);
+        const ms = Math.min(mins * 60000 + 5000, MAX_WAIT_MS - waited);
+        waited += ms;
+        i--; // does not use up a try
+        await sleep(ms);
+        continue;
+      }
       if (!res.ok) throw new Error(`gateway ${res.status}: ${(await res.text()).slice(0, 200)}`);
       const routed = res.headers.get('x-routed-via') || '';
       const data = await res.json();

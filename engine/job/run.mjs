@@ -205,8 +205,9 @@ for (const p of todo) if (!hasPicture(p) && !p.colour) {
   descriptions[`${p.collection}|${p.code}`] = { sig: JSON.stringify({ Code: p.code, Range: p.collectionName, Category: p.category, Colour: '', Finish: p.finish || '', Size: p.size || '' }), text: null };
 }
 let qi = 0;
-await Promise.all(Array.from({ length: Number(process.env.AI_PARALLEL || 3) }, async () => {
-  while (qi < queue.length) {
+let streak = 0;
+await Promise.all(Array.from({ length: Number(process.env.AI_PARALLEL || 2) }, async () => {
+  while (qi < queue.length && streak < 4) { // 4 failures in a row: providers are out of quota, try next run
     const p = queue[qi++];
     const k = `${p.collection}|${p.code}`;
     const facts = { Code: p.code, Range: p.collectionName, Category: p.category, Colour: p.colour || '', Finish: p.finish || '', Size: p.size || '' };
@@ -219,6 +220,7 @@ await Promise.all(Array.from({ length: Number(process.env.AI_PARALLEL || 3) }, a
         if (fs.existsSync(local)) img = `data:image/webp;base64,${fs.readFileSync(local).toString('base64')}`;
       }
       const d = await describe(facts, img);
+      streak = 0;
       if (d?.skipped) { descriptions[k] = { sig, text: null }; continue; }
       described++;
       if (d) descriptions[k] = { sig, text: d.description, models: d.models };
@@ -227,6 +229,7 @@ await Promise.all(Array.from({ length: Number(process.env.AI_PARALLEL || 3) }, a
         review.push({ kind: 'description', what: `${p.collectionName} ${p.code}`, note: 'No description passed the fact checks; the plain catalogue text is shown' });
       }
     } catch (err) {
+      streak++;
       log('describe error', k, String(err).slice(0, 200));
       review.push({ kind: 'error', what: `describe ${k}`, note: String(err).slice(0, 200) }); // retried next run
     }
