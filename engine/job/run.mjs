@@ -30,6 +30,7 @@ const API = (process.env.CATALOGUE_API || '').replace(/\/$/, '');
 const DATA_PUBLIC = (process.env.CATALOGUE_DATA || '').replace(/\/$/, '');
 const OUT = path.join(ROOT, 'engine', 'out');
 fs.rmSync(OUT, { recursive: true, force: true });
+fs.mkdirSync(OUT, { recursive: true });
 
 fs.mkdirSync(STATE, { recursive: true });
 fs.mkdirSync(CACHE, { recursive: true });
@@ -226,6 +227,7 @@ await Promise.all(Array.from({ length: Number(process.env.AI_PARALLEL || 3) }, a
         review.push({ kind: 'description', what: `${p.collectionName} ${p.code}`, note: 'No description passed the fact checks; the plain catalogue text is shown' });
       }
     } catch (err) {
+      log('describe error', k, String(err).slice(0, 200));
       review.push({ kind: 'error', what: `describe ${k}`, note: String(err).slice(0, 200) }); // retried next run
     }
   }
@@ -267,6 +269,7 @@ if (shrink(prev?.designs, counts.designs, 0.05)) problems.push(`designs ${prev.d
 if (shrink(prev?.linkedProducts, counts.linkedProducts, 0.2)) problems.push(`linked products ${prev.linkedProducts} -> ${counts.linkedProducts}`);
 
 // 9. Publish
+try {
 const watchFolders = Object.values(inv.folders || {}).map((f) => f.id);
 if (problems.length) {
   review.push({ kind: 'blocked', what: 'publish', note: `Not published, the catalogue would shrink: ${problems.join('; ')}` });
@@ -293,12 +296,18 @@ if (problems.length) {
   save('published-counts.json', counts);
   log('published', JSON.stringify(counts));
 } else log('dry run / no API configured: not published', JSON.stringify(counts));
+} finally {
+  saveAll();
+}
 
-// 10. Keep state for the next run
-fs.copyFileSync(path.join(CACHE, 'drive-inventory.json'), invState);
-for (const [n, v] of Object.entries({ 'seen.json': seen, 'ai-files.json': aiFiles, 'folders.json': folders, 'descriptions.json': descriptions, 'catalogue-products.json': catalogue })) save(n, v);
-const reviewFile = path.join(STATE, 'review.md');
-const old = fs.existsSync(reviewFile) ? fs.readFileSync(reviewFile, 'utf8') : '# Items for review\n';
-if (review.length) fs.writeFileSync(reviewFile, old + `\n## ${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC\n` + review.map((r) => `- **${r.kind}** ${r.what}: ${r.note}`).join('\n') + '\n');
+// 10. Keep state for the next run (also when a later step fails)
+function saveAll() {
+  fs.copyFileSync(path.join(CACHE, 'drive-inventory.json'), invState);
+  for (const [n, v] of Object.entries({ 'seen.json': seen, 'ai-files.json': aiFiles, 'folders.json': folders, 'descriptions.json': descriptions, 'catalogue-products.json': catalogue })) save(n, v);
+  const reviewFile = path.join(STATE, 'review.md');
+  const old = fs.existsSync(reviewFile) ? fs.readFileSync(reviewFile, 'utf8') : '# Items for review\n';
+  if (review.length) fs.writeFileSync(reviewFile, old + `\n## ${new Date().toISOString().slice(0, 16).replace('T', ' ')} UTC\n` + review.map((r) => `- **${r.kind}** ${r.what}: ${r.note}`).join('\n') + '\n');
+}
+
 log(`done: ${review.length} item(s) noted for review`);
 if (problems.length) process.exitCode = 2;
