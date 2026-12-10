@@ -12,7 +12,7 @@ ALLOWED_ORIGINS = "https://mantralamstudio.in,https://www.mantralamstudio.in,htt
 [[d1_databases]]
 binding = "DB"
 database_name = "mantralam-catalogue"
-database_id = "REPLACE_AFTER_wrangler_d1_create"
+database_id = "c45213e0-90e7-4f78-a29c-d87313307167"
 
 # Secrets (set with `wrangler secret put`, never in this file):
 #   GOOGLE_API_KEY  Google Cloud API key restricted to the Drive API
