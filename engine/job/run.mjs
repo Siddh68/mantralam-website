@@ -33,6 +33,19 @@ const writeJson = (p, v) => fs.writeFileSync(p, JSON.stringify(v, null, 1) + '\n
 const st = (n, d) => readJson(path.join(STATE, n), d);
 const save = (n, v) => writeJson(path.join(STATE, n), v);
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
+// network calls to the live API: retried, with a generous timeout (large JSON over slow links)
+async function send(url, init) {
+  let last;
+  for (let i = 0; i < 5; i++) {
+    try {
+      const res = await fetch(url, { ...init, signal: AbortSignal.timeout(120000) });
+      if (res.status < 500) return res;
+      last = new Error(`${res.status} ${await res.text()}`);
+    } catch (err) { last = err; }
+    await new Promise((r) => setTimeout(r, 3000 * (i + 1)));
+  }
+  throw last;
+}
 const node = (script, ...a) => execFileSync(process.execPath, [path.join(ROOT, script), ...a], { cwd: ROOT, stdio: 'inherit' });
 
 const seen = st('seen.json', {});                 // fileId -> fingerprint already handled
@@ -259,13 +272,13 @@ if (problems.length) {
   for (const u of toUpload) {
     const hash = fs.statSync(u.local).size + ':' + fs.statSync(u.local).mtimeMs;
     if (uploaded[u.crop] !== hash) {
-      const res = await fetch(`${API}/v1/engine/image?path=${encodeURIComponent(u.crop)}`, { method: 'PUT', headers: { ...auth, 'Content-Type': 'image/webp' }, body: fs.readFileSync(u.local) });
+      const res = await send(`${API}/v1/engine/image?path=${encodeURIComponent(u.crop)}`, { method: 'PUT', headers: { ...auth, 'Content-Type': 'image/webp' }, body: fs.readFileSync(u.local) });
       if (!res.ok) throw new Error(`image upload ${res.status}`);
       uploaded[u.crop] = hash;
     }
     u.p.image.crop = `${API}/v1/img/${u.crop}`;
   }
-  const res = await fetch(`${API}/v1/engine/publish`, {
+  const res = await send(`${API}/v1/engine/publish`, {
     method: 'POST',
     headers: { ...auth, 'Content-Type': 'application/json' },
     body: JSON.stringify({ docs: { 'media-manifest': manifest, 'catalogue-products': catalogue, 'product-media': productMedia }, folders: watchFolders, note: `${fresh.length} changed; ${described} described; ${review.length} for review` }),

@@ -279,6 +279,9 @@ async function buildManifest(state) {
     groups.get(k).push(f);
   }
   const duplicates = [...groups.values()].filter((g) => g.length > 1);
+  // keep the copy that sits in a published folder (deepest rule first); drop the other copies
+  const keepScore = (f) => { const r = ruleFor(f, rules); return r && r.publish !== false ? r.path.length + 1 : 0; };
+  for (const g of duplicates) g.sort((x, y) => keepScore(y) - keepScore(x));
   const dupIds = new Set(duplicates.flatMap((g) => g.slice(1).map((f) => f.id)));
 
   const collections = new Map();
