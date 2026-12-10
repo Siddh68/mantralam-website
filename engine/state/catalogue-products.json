@@ -122,7 +122,8 @@
    "crop": "catalogue/acrosheen/9001.webp"
   },
   "collectionName": "Acrosheen 1.5 mm acrylic",
-  "category": "Acrylic & gloss sheets"
+  "category": "Acrylic & gloss sheets",
+  "description": "Code 9001 presents a soft, pale cream tone with a smooth, solid appearance and a subtle gloss sheen. Its clean, uninterrupted surface lends a bright, contemporary character to interiors. It suits furniture fronts, wardrobes, kitchen units and wall panelling where a quiet, light-coloured accent is desired."
  },
  {
   "code": "9002",
@@ -211,7 +212,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Acrosheen 1.5 mm acrylic",
-  "category": "Acrylic & gloss sheets"
+  "category": "Acrylic & gloss sheets",
+  "description": "Code AS-146 from the Acrosheen 1.5 mm acrylic range presents a smooth, neutral cream surface with a solid, uniform colour. This acrylic sheet brings a refined look to interior applications such as wall panelling, wardrobes, kitchens, and custom furniture. The subtle tone provides a clean, understated aesthetic for contemporary interior surfaces."
  },
  {
   "code": "AS-147",
@@ -302,7 +304,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Acrosheen 1.5 mm acrylic",
-  "category": "Acrylic & gloss sheets"
+  "category": "Acrylic & gloss sheets",
+  "description": "AS-702 from the Acrosheen range presents a warm light-oak tone with a fine, horizontally flowing grain and the occasional soft knot figure, finished to a smooth gloss surface. The natural timber look brings gentle brightness to furniture, wardrobes and kitchen fronts. It suits contemporary wall panelling and built-in storage where a clean, luminous wood appearance is desired."
  },
  {
   "code": "AS-703",
@@ -336,7 +339,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Acrosheen 1.5 mm acrylic",
-  "category": "Acrylic & gloss sheets"
+  "category": "Acrylic & gloss sheets",
+  "description": "AS-714 presents a warm honey-toned wood grain, with fine, closely spaced horizontal lines that read as a natural oak veneer. Its glossy acrylic finish adds a soft sheen, making it well suited to wardrobe fronts, kitchen cabinetry, furniture and decorative wall panelling."
  },
  {
   "code": "AS-715",
@@ -358,7 +362,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Acrosheen 1.5 mm acrylic",
-  "category": "Acrylic & gloss sheets"
+  "category": "Acrylic & gloss sheets",
+  "description": "AS-715 presents a warm, reddish-brown timber grain with fine vertical lines and a soft, natural texture. Its understated wood appearance lends a contemporary warmth to furniture, wardrobes, kitchen cabinetry, and wall panelling within modern and transitional interiors."
  },
  {
   "code": "AS-716",
@@ -419,7 +424,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Acrosheen 1.5 mm acrylic",
-  "category": "Acrylic & gloss sheets"
+  "category": "Acrylic & gloss sheets",
+  "description": "The Acrosheen 1.5 mm acrylic sheet AS-718 showcases a deep dark stone pattern traversed by sharp, striking white linear veins. This elegant surface brings a sophisticated aesthetic to modern interiors. It is well-suited for feature walls, stylish kitchen cabinetry, wardrobes, and custom furniture applications."
  },
  {
   "code": "AS-719",

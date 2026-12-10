@@ -1,1 +1,874 @@
-{}
+{
+ "acrosheen|8002": {
+  "sig": "{\"Code\":\"8002\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|8003": {
+  "sig": "{\"Code\":\"8003\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|8004": {
+  "sig": "{\"Code\":\"8004\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|8005": {
+  "sig": "{\"Code\":\"8005\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|8006": {
+  "sig": "{\"Code\":\"8006\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|8007": {
+  "sig": "{\"Code\":\"8007\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|8008": {
+  "sig": "{\"Code\":\"8008\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|8009": {
+  "sig": "{\"Code\":\"8009\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|9002": {
+  "sig": "{\"Code\":\"9002\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|9003": {
+  "sig": "{\"Code\":\"9003\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-145": {
+  "sig": "{\"Code\":\"AS-145\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-147": {
+  "sig": "{\"Code\":\"AS-147\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-148": {
+  "sig": "{\"Code\":\"AS-148\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-149": {
+  "sig": "{\"Code\":\"AS-149\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-727": {
+  "sig": "{\"Code\":\"AS-727\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-728": {
+  "sig": "{\"Code\":\"AS-728\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-729": {
+  "sig": "{\"Code\":\"AS-729\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-730": {
+  "sig": "{\"Code\":\"AS-730\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-731": {
+  "sig": "{\"Code\":\"AS-731\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-750": {
+  "sig": "{\"Code\":\"AS-750\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-805": {
+  "sig": "{\"Code\":\"AS-805\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-831": {
+  "sig": "{\"Code\":\"AS-831\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-832": {
+  "sig": "{\"Code\":\"AS-832\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-833": {
+  "sig": "{\"Code\":\"AS-833\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-841": {
+  "sig": "{\"Code\":\"AS-841\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-842": {
+  "sig": "{\"Code\":\"AS-842\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-844": {
+  "sig": "{\"Code\":\"AS-844\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-845": {
+  "sig": "{\"Code\":\"AS-845\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-848": {
+  "sig": "{\"Code\":\"AS-848\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-850": {
+  "sig": "{\"Code\":\"AS-850\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-864": {
+  "sig": "{\"Code\":\"AS-864\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-867": {
+  "sig": "{\"Code\":\"AS-867\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-888": {
+  "sig": "{\"Code\":\"AS-888\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-889": {
+  "sig": "{\"Code\":\"AS-889\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-896": {
+  "sig": "{\"Code\":\"AS-896\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-898": {
+  "sig": "{\"Code\":\"AS-898\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-941": {
+  "sig": "{\"Code\":\"AS-941\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-952": {
+  "sig": "{\"Code\":\"AS-952\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-960": {
+  "sig": "{\"Code\":\"AS-960\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-964": {
+  "sig": "{\"Code\":\"AS-964\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrylite|AL-29": {
+  "sig": "{\"Code\":\"AL-29\",\"Range\":\"Acrylite 1.25 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrylite|AL-90": {
+  "sig": "{\"Code\":\"AL-90\",\"Range\":\"Acrylite 1.25 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrylite|AL-92": {
+  "sig": "{\"Code\":\"AL-92\",\"Range\":\"Acrylite 1.25 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrysta|MN-2839": {
+  "sig": "{\"Code\":\"MN-2839\",\"Range\":\"Acrysta 2 mm acrylic laminates\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrysta|MN-2855": {
+  "sig": "{\"Code\":\"MN-2855\",\"Range\":\"Acrysta 2 mm acrylic laminates\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrysta|MN-2856": {
+  "sig": "{\"Code\":\"MN-2856\",\"Range\":\"Acrysta 2 mm acrylic laminates\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrysta|MN-2857": {
+  "sig": "{\"Code\":\"MN-2857\",\"Range\":\"Acrysta 2 mm acrylic laminates\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrysta|MN-2860": {
+  "sig": "{\"Code\":\"MN-2860\",\"Range\":\"Acrysta 2 mm acrylic laminates\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrysta|MN-2861": {
+  "sig": "{\"Code\":\"MN-2861\",\"Range\":\"Acrysta 2 mm acrylic laminates\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrysta|MN-2863": {
+  "sig": "{\"Code\":\"MN-2863\",\"Range\":\"Acrysta 2 mm acrylic laminates\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrysta|MN-2867": {
+  "sig": "{\"Code\":\"MN-2867\",\"Range\":\"Acrysta 2 mm acrylic laminates\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "artwall|MN-84053": {
+  "sig": "{\"Code\":\"MN-84053\",\"Range\":\"Artwall RIPL series\",\"Category\":\"Decorative panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "artwall|MN-84054": {
+  "sig": "{\"Code\":\"MN-84054\",\"Range\":\"Artwall RIPL series\",\"Category\":\"Decorative panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "axion|MN-511": {
+  "sig": "{\"Code\":\"MN-511\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-512": {
+  "sig": "{\"Code\":\"MN-512\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-513": {
+  "sig": "{\"Code\":\"MN-513\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-514": {
+  "sig": "{\"Code\":\"MN-514\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-515": {
+  "sig": "{\"Code\":\"MN-515\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-516": {
+  "sig": "{\"Code\":\"MN-516\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-517": {
+  "sig": "{\"Code\":\"MN-517\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-518": {
+  "sig": "{\"Code\":\"MN-518\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-519": {
+  "sig": "{\"Code\":\"MN-519\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-520": {
+  "sig": "{\"Code\":\"MN-520\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-521": {
+  "sig": "{\"Code\":\"MN-521\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-522": {
+  "sig": "{\"Code\":\"MN-522\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-523": {
+  "sig": "{\"Code\":\"MN-523\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-524": {
+  "sig": "{\"Code\":\"MN-524\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-525": {
+  "sig": "{\"Code\":\"MN-525\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-526": {
+  "sig": "{\"Code\":\"MN-526\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-527": {
+  "sig": "{\"Code\":\"MN-527\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-528": {
+  "sig": "{\"Code\":\"MN-528\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-529": {
+  "sig": "{\"Code\":\"MN-529\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Matt\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-611": {
+  "sig": "{\"Code\":\"MN-611\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-612": {
+  "sig": "{\"Code\":\"MN-612\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-613": {
+  "sig": "{\"Code\":\"MN-613\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-614": {
+  "sig": "{\"Code\":\"MN-614\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-615": {
+  "sig": "{\"Code\":\"MN-615\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-616": {
+  "sig": "{\"Code\":\"MN-616\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-617": {
+  "sig": "{\"Code\":\"MN-617\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-618": {
+  "sig": "{\"Code\":\"MN-618\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-619": {
+  "sig": "{\"Code\":\"MN-619\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-620": {
+  "sig": "{\"Code\":\"MN-620\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-621": {
+  "sig": "{\"Code\":\"MN-621\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-622": {
+  "sig": "{\"Code\":\"MN-622\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-623": {
+  "sig": "{\"Code\":\"MN-623\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-624": {
+  "sig": "{\"Code\":\"MN-624\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-625": {
+  "sig": "{\"Code\":\"MN-625\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-626": {
+  "sig": "{\"Code\":\"MN-626\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-627": {
+  "sig": "{\"Code\":\"MN-627\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-628": {
+  "sig": "{\"Code\":\"MN-628\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "axion|MN-629": {
+  "sig": "{\"Code\":\"MN-629\",\"Range\":\"Axion 1 mm polymer sheets\",\"Category\":\"Polymer & ASA sheets\",\"Colour\":\"\",\"Finish\":\"Gloss\",\"Size\":\"2440mm x 1220mm\"}",
+  "text": null
+ },
+ "carbon-charcoal|2026": {
+  "sig": "{\"Code\":\"2026\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-145": {
+  "sig": "{\"Code\":\"MN-145\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-147": {
+  "sig": "{\"Code\":\"MN-147\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-148": {
+  "sig": "{\"Code\":\"MN-148\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-149": {
+  "sig": "{\"Code\":\"MN-149\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-831": {
+  "sig": "{\"Code\":\"MN-831\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-832": {
+  "sig": "{\"Code\":\"MN-832\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-834": {
+  "sig": "{\"Code\":\"MN-834\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-835": {
+  "sig": "{\"Code\":\"MN-835\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-836": {
+  "sig": "{\"Code\":\"MN-836\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-837": {
+  "sig": "{\"Code\":\"MN-837\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-878": {
+  "sig": "{\"Code\":\"MN-878\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-879": {
+  "sig": "{\"Code\":\"MN-879\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-883": {
+  "sig": "{\"Code\":\"MN-883\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-884": {
+  "sig": "{\"Code\":\"MN-884\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-885": {
+  "sig": "{\"Code\":\"MN-885\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-888": {
+  "sig": "{\"Code\":\"MN-888\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-889": {
+  "sig": "{\"Code\":\"MN-889\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-891": {
+  "sig": "{\"Code\":\"MN-891\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-892": {
+  "sig": "{\"Code\":\"MN-892\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-893": {
+  "sig": "{\"Code\":\"MN-893\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-894": {
+  "sig": "{\"Code\":\"MN-894\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "glazze|MN-895": {
+  "sig": "{\"Code\":\"MN-895\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-28501": {
+  "sig": "{\"Code\":\"IN-28501\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-28502": {
+  "sig": "{\"Code\":\"IN-28502\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-28503": {
+  "sig": "{\"Code\":\"IN-28503\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-28508": {
+  "sig": "{\"Code\":\"IN-28508\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-28600": {
+  "sig": "{\"Code\":\"IN-28600\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-28607": {
+  "sig": "{\"Code\":\"IN-28607\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-28609": {
+  "sig": "{\"Code\":\"IN-28609\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-29501": {
+  "sig": "{\"Code\":\"IN-29501\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-29507": {
+  "sig": "{\"Code\":\"IN-29507\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-80301": {
+  "sig": "{\"Code\":\"IN-80301\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-80309": {
+  "sig": "{\"Code\":\"IN-80309\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-80501": {
+  "sig": "{\"Code\":\"IN-80501\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-80502": {
+  "sig": "{\"Code\":\"IN-80502\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-80508": {
+  "sig": "{\"Code\":\"IN-80508\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-80601": {
+  "sig": "{\"Code\":\"IN-80601\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-80608": {
+  "sig": "{\"Code\":\"IN-80608\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-80708": {
+  "sig": "{\"Code\":\"IN-80708\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-80709": {
+  "sig": "{\"Code\":\"IN-80709\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-80801": {
+  "sig": "{\"Code\":\"IN-80801\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-80802": {
+  "sig": "{\"Code\":\"IN-80802\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-80807": {
+  "sig": "{\"Code\":\"IN-80807\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-80900": {
+  "sig": "{\"Code\":\"IN-80900\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-80903": {
+  "sig": "{\"Code\":\"IN-80903\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-80904": {
+  "sig": "{\"Code\":\"IN-80904\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-90501": {
+  "sig": "{\"Code\":\"IN-90501\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-90502": {
+  "sig": "{\"Code\":\"IN-90502\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-90507": {
+  "sig": "{\"Code\":\"IN-90507\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-90508": {
+  "sig": "{\"Code\":\"IN-90508\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-90604": {
+  "sig": "{\"Code\":\"IN-90604\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-90702": {
+  "sig": "{\"Code\":\"IN-90702\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-90706": {
+  "sig": "{\"Code\":\"IN-90706\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-90801": {
+  "sig": "{\"Code\":\"IN-90801\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-90802": {
+  "sig": "{\"Code\":\"IN-90802\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "indygo|IN-90901": {
+  "sig": "{\"Code\":\"IN-90901\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "lystra|MN-934": {
+  "sig": "{\"Code\":\"MN-934\",\"Range\":\"Lystra 8 × 4 ft backlit panels\",\"Category\":\"Alabaster & backlit\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"8ft x 4ft\"}",
+  "text": null
+ },
+ "lystra|MN-936": {
+  "sig": "{\"Code\":\"MN-936\",\"Range\":\"Lystra 8 × 4 ft backlit panels\",\"Category\":\"Alabaster & backlit\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"8ft x 4ft\"}",
+  "text": null
+ },
+ "mantralam-laminates|1304": {
+  "sig": "{\"Code\":\"1304\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|1306": {
+  "sig": "{\"Code\":\"1306\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|1333": {
+  "sig": "{\"Code\":\"1333\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|1666": {
+  "sig": "{\"Code\":\"1666\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2440 MMX 1220 MM\"}",
+  "text": null
+ },
+ "mantralam-laminates|2201": {
+  "sig": "{\"Code\":\"2201\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|5162": {
+  "sig": "{\"Code\":\"5162\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6008": {
+  "sig": "{\"Code\":\"6008\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6009": {
+  "sig": "{\"Code\":\"6009\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6046": {
+  "sig": "{\"Code\":\"6046\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6060": {
+  "sig": "{\"Code\":\"6060\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6062": {
+  "sig": "{\"Code\":\"6062\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6066": {
+  "sig": "{\"Code\":\"6066\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6109": {
+  "sig": "{\"Code\":\"6109\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6124": {
+  "sig": "{\"Code\":\"6124\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6129": {
+  "sig": "{\"Code\":\"6129\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6140": {
+  "sig": "{\"Code\":\"6140\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6143": {
+  "sig": "{\"Code\":\"6143\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6144": {
+  "sig": "{\"Code\":\"6144\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6146": {
+  "sig": "{\"Code\":\"6146\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6154": {
+  "sig": "{\"Code\":\"6154\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6166": {
+  "sig": "{\"Code\":\"6166\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6167": {
+  "sig": "{\"Code\":\"6167\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6168": {
+  "sig": "{\"Code\":\"6168\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|6200": {
+  "sig": "{\"Code\":\"6200\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|9001": {
+  "sig": "{\"Code\":\"9001\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|MB-8396": {
+  "sig": "{\"Code\":\"MB-8396\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mantralam-laminates|ML-8381": {
+  "sig": "{\"Code\":\"ML-8381\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mosaic|MN-139": {
+  "sig": "{\"Code\":\"MN-139\",\"Range\":\"Mosaic highlighters\",\"Category\":\"Mosaic & highlighters\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mosaic|MN-272": {
+  "sig": "{\"Code\":\"MN-272\",\"Range\":\"Mosaic highlighters\",\"Category\":\"Mosaic & highlighters\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mosaic|MN-273": {
+  "sig": "{\"Code\":\"MN-273\",\"Range\":\"Mosaic highlighters\",\"Category\":\"Mosaic & highlighters\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mosaic|MN-274": {
+  "sig": "{\"Code\":\"MN-274\",\"Range\":\"Mosaic highlighters\",\"Category\":\"Mosaic & highlighters\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mosaic|MN-290": {
+  "sig": "{\"Code\":\"MN-290\",\"Range\":\"Mosaic highlighters\",\"Category\":\"Mosaic & highlighters\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"1 feet x 1 feet\"}",
+  "text": null
+ },
+ "mosaic|MN-291": {
+  "sig": "{\"Code\":\"MN-291\",\"Range\":\"Mosaic highlighters\",\"Category\":\"Mosaic & highlighters\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"1 feet x 1 feet\"}",
+  "text": null
+ },
+ "mosaic|MN-292": {
+  "sig": "{\"Code\":\"MN-292\",\"Range\":\"Mosaic highlighters\",\"Category\":\"Mosaic & highlighters\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"1 feet x 1 feet\"}",
+  "text": null
+ },
+ "mosaic|MN-293": {
+  "sig": "{\"Code\":\"MN-293\",\"Range\":\"Mosaic highlighters\",\"Category\":\"Mosaic & highlighters\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"1 feet x 1 feet\"}",
+  "text": null
+ },
+ "mosaic|MN-419": {
+  "sig": "{\"Code\":\"MN-419\",\"Range\":\"Mosaic highlighters\",\"Category\":\"Mosaic & highlighters\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "mosaic|MN-420": {
+  "sig": "{\"Code\":\"MN-420\",\"Range\":\"Mosaic highlighters\",\"Category\":\"Mosaic & highlighters\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "retee|MN-95021": {
+  "sig": "{\"Code\":\"MN-95021\",\"Range\":\"Retee louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5Ft x 51\"}",
+  "text": null
+ },
+ "retee|MN-95025": {
+  "sig": "{\"Code\":\"MN-95025\",\"Range\":\"Retee louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5Ft x 51\"}",
+  "text": null
+ },
+ "retee|MN-95027": {
+  "sig": "{\"Code\":\"MN-95027\",\"Range\":\"Retee louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5Ft x 51\"}",
+  "text": null
+ },
+ "retee|MN-95029": {
+  "sig": "{\"Code\":\"MN-95029\",\"Range\":\"Retee louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5Ft x 51\"}",
+  "text": null
+ },
+ "retee|MN-95031": {
+  "sig": "{\"Code\":\"MN-95031\",\"Range\":\"Retee louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5Ft x 51\"}",
+  "text": null
+ },
+ "retee|MN-95033": {
+  "sig": "{\"Code\":\"MN-95033\",\"Range\":\"Retee louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5Ft x 51\"}",
+  "text": null
+ },
+ "shyne|MN-317": {
+  "sig": "{\"Code\":\"MN-317\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "shyne|MN-319": {
+  "sig": "{\"Code\":\"MN-319\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "shyne|MN-320": {
+  "sig": "{\"Code\":\"MN-320\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "shyne|MN-321": {
+  "sig": "{\"Code\":\"MN-321\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "shyne|MN-322": {
+  "sig": "{\"Code\":\"MN-322\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "shyne|MN-324": {
+  "sig": "{\"Code\":\"MN-324\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "shyne|MN-326": {
+  "sig": "{\"Code\":\"MN-326\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "shyne|MN-328": {
+  "sig": "{\"Code\":\"MN-328\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "shyne|MN-329": {
+  "sig": "{\"Code\":\"MN-329\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "shyne|MN-330": {
+  "sig": "{\"Code\":\"MN-330\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "shyne|MN-331": {
+  "sig": "{\"Code\":\"MN-331\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "shyne|MN-332": {
+  "sig": "{\"Code\":\"MN-332\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "strix|MN-8524": {
+  "sig": "{\"Code\":\"MN-8524\",\"Range\":\"Strix (Louvart) louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null
+ },
+ "acrosheen|AS-702": {
+  "sig": "{\"Code\":\"AS-702\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "AS-702 from the Acrosheen range presents a warm light-oak tone with a fine, horizontally flowing grain and the occasional soft knot figure, finished to a smooth gloss surface. The natural timber look brings gentle brightness to furniture, wardrobes and kitchen fronts. It suits contemporary wall panelling and built-in storage where a clean, luminous wood appearance is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "acrosheen|AS-146": {
+  "sig": "{\"Code\":\"AS-146\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code AS-146 from the Acrosheen 1.5 mm acrylic range presents a smooth, neutral cream surface with a solid, uniform colour. This acrylic sheet brings a refined look to interior applications such as wall panelling, wardrobes, kitchens, and custom furniture. The subtle tone provides a clean, understated aesthetic for contemporary interior surfaces.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "acrosheen|AS-714": {
+  "sig": "{\"Code\":\"AS-714\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "AS-714 presents a warm honey-toned wood grain, with fine, closely spaced horizontal lines that read as a natural oak veneer. Its glossy acrylic finish adds a soft sheen, making it well suited to wardrobe fronts, kitchen cabinetry, furniture and decorative wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash-lite"
+  ]
+ },
+ "acrosheen|9001": {
+  "sig": "{\"Code\":\"9001\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code 9001 presents a soft, pale cream tone with a smooth, solid appearance and a subtle gloss sheen. Its clean, uninterrupted surface lends a bright, contemporary character to interiors. It suits furniture fronts, wardrobes, kitchen units and wall panelling where a quiet, light-coloured accent is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "acrosheen|AS-718": {
+  "sig": "{\"Code\":\"AS-718\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Acrosheen 1.5 mm acrylic sheet AS-718 showcases a deep dark stone pattern traversed by sharp, striking white linear veins. This elegant surface brings a sophisticated aesthetic to modern interiors. It is well-suited for feature walls, stylish kitchen cabinetry, wardrobes, and custom furniture applications.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "acrosheen|AS-715": {
+  "sig": "{\"Code\":\"AS-715\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "AS-715 presents a warm, reddish-brown timber grain with fine vertical lines and a soft, natural texture. Its understated wood appearance lends a contemporary warmth to furniture, wardrobes, kitchen cabinetry, and wall panelling within modern and transitional interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ }
+}
