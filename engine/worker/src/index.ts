@@ -115,25 +115,22 @@ async function rollback(env: Env) {
   return json({ ok: true });
 }
 
-/** Ask Drive for files created/changed since `since` inside the watched folders. */
+/** Ask Drive for files created/changed since `since` inside the given folders.
+ *  An API key may only ask about one folder per query, so the folders are queried in parallel. */
 async function driveChangesSince(env: Env, folders: string[], since: string) {
-  const found: { id: string; name: string; mimeType: string; modifiedTime: string }[] = [];
-  for (let i = 0; i < folders.length; i += 25) {
-    const parents = folders.slice(i, i + 25).map((f) => `'${f.replace(/[^\w-]/g, '')}' in parents`).join(' or ');
-    const q = `(${parents}) and (modifiedTime > '${since}' or createdTime > '${since}')`;
+  type F = { id: string; name: string; mimeType: string; modifiedTime: string };
+  const lists = await Promise.all(folders.map(async (folder) => {
     const url = new URL('https://www.googleapis.com/drive/v3/files');
-    url.searchParams.set('q', q);
+    url.searchParams.set('q', `'${folder.replace(/[^\w-]/g, '')}' in parents and (modifiedTime > '${since}' or createdTime > '${since}')`);
     url.searchParams.set('fields', 'files(id,name,mimeType,modifiedTime)');
     url.searchParams.set('pageSize', '100');
-    url.searchParams.set('supportsAllDrives', 'true');
-    url.searchParams.set('includeItemsFromAllDrives', 'true');
     url.searchParams.set('key', env.GOOGLE_API_KEY);
     const res = await fetch(url.toString());
+    if (res.status === 404 || res.status === 403) return [] as F[]; // folder removed or unshared: the job will notice
     if (!res.ok) throw new Error(`drive ${res.status}`);
-    const data = (await res.json()) as { files?: typeof found };
-    found.push(...(data.files || []));
-  }
-  return found;
+    return ((await res.json()) as { files?: F[] }).files || [];
+  }));
+  return lists.flat();
 }
 
 async function dispatch(env: Env, reason: string, files: string[]) {
@@ -149,17 +146,25 @@ async function dispatch(env: Env, reason: string, files: string[]) {
   if (!res.ok && res.status !== 204) throw new Error(`dispatch ${res.status}`);
 }
 
+const FOLDERS_PER_RUN = 35; // free plan: ~50 outside requests per run
+
 async function watch(env: Env) {
   const folders = JSON.parse((await getDoc(env, 'watch:folders')) || '[]') as string[];
   if (!folders.length || !env.GOOGLE_API_KEY) return;
   const now = new Date();
-  // look back 2 minutes past the last check so nothing slips between runs
+  // folders are checked in turns (a full pass every few minutes); each pass looks back to
+  // 2 minutes before the previous pass began, so nothing slips between passes
+  let cursor = Number((await getDoc(env, 'watch:cursor')) || '0');
+  if (cursor >= folders.length) cursor = 0;
+  let passStart = (await getDoc(env, 'watch:passStart')) || now.toISOString();
   const last = (await getDoc(env, 'watch:since')) || new Date(now.getTime() - 10 * 60 * 1000).toISOString();
   const since = new Date(new Date(last).getTime() - 2 * 60 * 1000).toISOString().replace(/\.\d+Z$/, 'Z');
-  const changed = await driveChangesSince(env, folders, since);
+  if (cursor === 0) passStart = now.toISOString();
+  const slice = folders.slice(cursor, cursor + FOLDERS_PER_RUN);
+  const changed = await driveChangesSince(env, slice, since);
   const seen = new Set(JSON.parse((await getDoc(env, 'watch:seen')) || '[]') as string[]);
   const fresh = changed.filter((f) => !seen.has(`${f.id}@${f.modifiedTime}`));
-  let dispatched = false;
+  let held = false;
   if (fresh.length) {
     const pending = (await getDoc(env, 'engine:pending')) || '';
     if (!pending || now.getTime() - Number(pending) > DISPATCH_COOLDOWN_MS) {
@@ -170,11 +175,18 @@ async function watch(env: Env) {
         .run();
       for (const f of fresh) seen.add(`${f.id}@${f.modifiedTime}`);
       await setDoc(env, 'watch:seen', JSON.stringify([...seen].slice(-500)));
-      dispatched = true;
-    }
+    } else held = true; // the cooldown holds it back: this slice is checked again next minute
   }
-  // a change held back by the cooldown is found again on the next run
-  if (!fresh.length || dispatched) await setDoc(env, 'watch:since', now.toISOString());
+  if (held) return;
+  const next = cursor + FOLDERS_PER_RUN;
+  if (next >= folders.length) {
+    await setDoc(env, 'watch:since', passStart); // a full pass is done
+    await setDoc(env, 'watch:cursor', '0');
+  } else {
+    await setDoc(env, 'watch:cursor', String(next));
+  }
+  await setDoc(env, 'watch:passStart', passStart);
+  await setDoc(env, 'watch:checked', now.toISOString());
 }
 
 export default {
@@ -193,7 +205,7 @@ export default {
       return new Response(bytes, { headers: { 'Content-Type': 'image/webp', 'Cache-Control': 'public, max-age=86400', ...cors(req, env) } });
     }
     if (url.pathname === '/v1/health') {
-      const [version, since, pending] = await Promise.all([getDoc(env, 'version'), getDoc(env, 'watch:since'), getDoc(env, 'engine:pending')]);
+      const [version, since, pending] = await Promise.all([getDoc(env, 'version'), getDoc(env, 'watch:checked'), getDoc(env, 'engine:pending')]);
       return json({ ok: true, version, lastDriveCheck: since, jobRunning: Boolean(pending) }, 200, cors(req, env));
     }
     if (url.pathname.startsWith('/v1/engine/')) {
