@@ -13,3 +13,4 @@ engine/worker/node_modules/
 engine/worker/.wrangler/
 engine/worker/.dev.vars
 llmdata/
+engine/out/

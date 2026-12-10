@@ -25,6 +25,11 @@ const DRY = args.has('--dry-run');
 const MAX_DESCRIBE = Number(process.env.MAX_DESCRIBE || 30);
 const MAX_AI_FILES = Number(process.env.MAX_AI_FILES || 40);
 const API = (process.env.CATALOGUE_API || '').replace(/\/$/, '');
+// public data repo that visitors read (raw.githubusercontent.com is fast on Indian networks,
+// unlike *.workers.dev); the workflow pushes engine/out there after a successful publish
+const DATA_PUBLIC = (process.env.CATALOGUE_DATA || '').replace(/\/$/, '');
+const OUT = path.join(ROOT, 'engine', 'out');
+fs.rmSync(OUT, { recursive: true, force: true });
 
 fs.mkdirSync(STATE, { recursive: true });
 fs.mkdirSync(CACHE, { recursive: true });
@@ -237,7 +242,6 @@ const productMedia = readJson(path.join(ROOT, 'src', 'data', 'product-media.json
 
 // 7. Crops that the published website does not ship are served by the live API
 const shipped = new Set(st('site-crops.json', []));
-const uploaded = st('uploaded-crops.json', {});
 const toUpload = [];
 for (const p of catalogue) {
   const crop = p.image?.crop;
@@ -269,14 +273,12 @@ if (problems.length) {
   log('NOT PUBLISHED:', problems.join('; '));
 } else if (!DRY && API && process.env.ENGINE_TOKEN) {
   const auth = { Authorization: `Bearer ${process.env.ENGINE_TOKEN}` };
+  // swatch crops the published website does not ship go to the public data repo with the JSON
   for (const u of toUpload) {
-    const hash = fs.statSync(u.local).size + ':' + fs.statSync(u.local).mtimeMs;
-    if (uploaded[u.crop] !== hash) {
-      const res = await send(`${API}/v1/engine/image?path=${encodeURIComponent(u.crop)}`, { method: 'PUT', headers: { ...auth, 'Content-Type': 'image/webp' }, body: fs.readFileSync(u.local) });
-      if (!res.ok) throw new Error(`image upload ${res.status}`);
-      uploaded[u.crop] = hash;
-    }
-    u.p.image.crop = `${API}/v1/img/${u.crop}`;
+    const dest = path.join(OUT, u.crop);
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    fs.copyFileSync(u.local, dest);
+    if (DATA_PUBLIC) u.p.image.crop = `${DATA_PUBLIC}/${u.crop}`;
   }
   const res = await send(`${API}/v1/engine/publish`, {
     method: 'POST',
@@ -284,8 +286,11 @@ if (problems.length) {
     body: JSON.stringify({ docs: { 'media-manifest': manifest, 'catalogue-products': catalogue, 'product-media': productMedia }, folders: watchFolders, note: `${fresh.length} changed; ${described} described; ${review.length} for review` }),
   });
   if (!res.ok) throw new Error(`publish ${res.status} ${await res.text()}`);
+  // the copy visitors read (public data repo, pushed by the workflow after this step succeeds)
+  writeJson(path.join(OUT, 'media-manifest.json'), manifest);
+  writeJson(path.join(OUT, 'catalogue-products.json'), catalogue);
+  writeJson(path.join(OUT, 'product-media.json'), productMedia);
   save('published-counts.json', counts);
-  save('uploaded-crops.json', uploaded);
   log('published', JSON.stringify(counts));
 } else log('dry run / no API configured: not published', JSON.stringify(counts));
 

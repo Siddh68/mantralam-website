@@ -66,6 +66,7 @@ jobs:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
           ENGINE_TOKEN: ${{ secrets.ENGINE_TOKEN }}
           CATALOGUE_API: ${{ vars.CATALOGUE_API }}
+          CATALOGUE_DATA: https://raw.githubusercontent.com/Siddh68/mantralam-catalogue-data/main
           LLM_BASE_URL: http://127.0.0.1:3001/v1
           MAX_DESCRIBE: ${{ github.event.inputs.max_describe || '30' }}
           AI_PARALLEL: '3'
@@ -75,6 +76,21 @@ jobs:
           [ "$MODE" = "baseline" ] && FLAG=--baseline
           [ "$MODE" = "dry-run" ] && FLAG=--dry-run
           node engine/job/run.mjs $FLAG
+
+      # what visitors read: the public data repo (only approved, already-public catalogue data)
+      - name: Publish to the public data repo
+        if: success() && hashFiles('engine/out/media-manifest.json') != ''
+        env:
+          DATA_DEPLOY_KEY: ${{ secrets.DATA_DEPLOY_KEY }}
+        run: |
+          mkdir -p ~/.ssh && echo "$DATA_DEPLOY_KEY" > ~/.ssh/data_key && chmod 600 ~/.ssh/data_key
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/data_key -o StrictHostKeyChecking=accept-new"
+          git clone -q --depth 1 git@github.com:Siddh68/mantralam-catalogue-data.git /tmp/data
+          cp -r engine/out/. /tmp/data/
+          cd /tmp/data
+          git config user.name "drive-engine" && git config user.email "drive-engine@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -q -m "Catalogue update $(date -u +%F' '%H:%M)" && git push -q)
 
       - name: Save engine state
         if: always()
