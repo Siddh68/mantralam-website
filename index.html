@@ -70,10 +70,11 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
 
     <!-- Aeonzap Engine SDK v1.81.0 -->
+    <!-- loaded dynamically so the site still renders if the SDK is slow or unreachable -->
     <script type="module">
-      import Aeonzap from 'https://aeonzap.com/sdk/v1/mahaveerdecorworld/aeonzap.js';
-      Aeonzap.init({ slug: 'mahaveerdecorworld' });
-      window.Aeonzap = Aeonzap;
+      import('https://aeonzap.com/sdk/v1/mahaveerdecorworld/aeonzap.js')
+        .then((m) => { const Aeonzap = m.default || m; Aeonzap.init({ slug: 'mahaveerdecorworld' }); window.Aeonzap = Aeonzap; })
+        .catch(() => { /* the site works without it; src/lib/aeonzap.ts retries when needed */ });
     </script>
   </head>
   <body class="bg-white text-zinc-900 antialiased selection:bg-zinc-900 selection:text-white">
