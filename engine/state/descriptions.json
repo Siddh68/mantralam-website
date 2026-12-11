@@ -870,5 +870,237 @@
    "agnes/agnes-2.5-flash",
    "google/gemini-3.5-flash"
   ]
+ },
+ "acrosheen|AS-716": {
+  "sig": "{\"Code\":\"AS-716\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "AS-716 from the Acrosheen 1.5 mm acrylic range features a light beige wood grain pattern with subtle linear detailing. This versatile surface provides a natural aesthetic for modern interior applications. It is an ideal choice for kitchen cabinetry, custom wardrobes, furniture pieces, and decorative wall panelling in premium residential or commercial spaces.",
+  "models": [
+   "google/gemini-3-flash-preview",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "acrosheen|AS-717": {
+  "sig": "{\"Code\":\"AS-717\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Acrosheen AS-717 presents a luminous white field crossed by soft grey veining, echoing natural marble across its 1.5 mm gloss acrylic surface. The high-shine finish and subtle patterning lend a refined, contemporary character to wardrobes, kitchen fronts, and wall panelling. It suits premium interiors seeking a clean, expansive look.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash-lite"
+  ]
+ },
+ "acrosheen|AS-703": {
+  "sig": "{\"Code\":\"AS-703\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Acrosheen 1.5 mm acrylic surface in code AS-703 features a warm, light-brown wood grain pattern with subtle linear variation. This refined acrylic and gloss sheet brings natural warmth to modern interiors. It is well suited for contemporary furniture, bespoke wardrobes, stylish kitchens, and elegant wall panelling.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "acrosheen|AS-719": {
+  "sig": "{\"Code\":\"AS-719\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Acrosheen 1.5 mm acrylic sheet AS-719 features a textured grey woodgrain pattern with distinctive horizontal grain highlights. This refined surface is well suited for modern interior applications such as feature wall panelling, bespoke furniture, wardrobes, and custom kitchen cabinetry.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "acrosheen|AS-723": {
+  "sig": "{\"Code\":\"AS-723\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Acrosheen 723 presents a luminous white field softened by faint grey veining, punctuated by striking amber-gold mineral streaks that lend a refined, natural-stone character. Its clear gloss surface enhances the depth of the pattern, making it well suited to contemporary wardrobes, kitchen cabinetry, furniture fronts and feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-724": {
+  "sig": "{\"Code\":\"AS-724\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Acrosheen AS-724 presents a luminous white field streaked with soft grey and cream veining, enlivened by a delicate copper-gold accent line. This high-gloss acrylic sheet lends a refined, stone-like presence to wardrobes, kitchen fronts and wall panelling, elevating contemporary interiors with understated elegance.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-725": {
+  "sig": "{\"Code\":\"AS-725\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Acrosheen AS-725 is a glossy acrylic sheet with a luminous white marble pattern, veined with soft grey and delicate gold-ochre streaks. Its refined stone-like appearance makes it well suited to wardrobes, kitchen cabinetry, furniture fronts and feature wall panelling, adding a touch of elegance to premium interior surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-726": {
+  "sig": "{\"Code\":\"AS-726\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "AS-726 in the Acrosheen acrylic gloss range presents a luminous white field softened by delicate grey veining and slender warm copper lines, evoking natural marble. The refined stone pattern lends a contemporary elegance to wardrobes, kitchen cabinetry, furniture and wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-807": {
+  "sig": "{\"Code\":\"AS-807\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "AS-807 in the Acrosheen acrylic range presents a clean, solid white surface with a soft gloss sheen that catches the light. Its smooth, unpatterned face lends a crisp, contemporary feel to wardrobes, kitchens, furniture fronts and wall panelling. The rounded edge profile adds a refined, understated detail to modern interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-804": {
+  "sig": "{\"Code\":\"AS-804\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Acrosheen AS-804 presents a calm, warm cream tone with a clean, solid surface and softly rounded edges, lending interiors an understated contemporary calm. Its smooth gloss finish suits furniture fronts, wardrobes, kitchen cabinetry and wall panelling where a quiet, light-reflecting surface is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-815": {
+  "sig": "{\"Code\":\"AS-815\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "AS-815 presents a soft, near-white tone with a gentle glossy sheen, offering a clean, contemporary surface. The Acrosheen 1.5 mm acrylic sheet lends a refined, light-reflecting finish well suited to wardrobes, kitchen cabinetry, and wall panelling. Its understated appearance brings a calm, premium quality to modern interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-816": {
+  "sig": "{\"Code\":\"AS-816\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "AS-816 presents a calm, muted grey-green surface with a soft gloss sheen that catches the light evenly. Its clean, uniform tone lends a quietly contemporary feel to interiors. It suits wardrobe fronts, kitchen cabinetry, furniture and wall panelling where a refined, understated accent is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-837": {
+  "sig": "{\"Code\":\"AS-837\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code AS-837 from the Acrosheen 1.5 mm acrylic range presents a calm, pale aqua tone with a clean gloss finish and an even, pattern-free surface. Its soft hue lends a fresh, contemporary accent to interiors, suiting furniture fronts, wardrobes, kitchen cabinetry, and wall panelling where a subtle, light-coloured statement is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-846": {
+  "sig": "{\"Code\":\"AS-846\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "AS-846 from the Acrosheen 1.5 mm acrylic range offers a soft, pale sage-green surface with a refined gloss sheen. Its understated colour and smooth finish lend a calm, contemporary feel to interiors. It suits wardrobe doors, kitchen cabinets, furniture fronts and wall panelling where a clean, luminous look is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-852": {
+  "sig": "{\"Code\":\"AS-852\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "AS-852 presents a soft, near-white cream tone with a clean gloss finish, offering a quietly luminous surface that catches the light. Its seamless, unpatterned face lends a calm, modern character to wardrobes, kitchen fronts, furniture and wall panelling. The even colourway pairs well with both light and warm interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-857": {
+  "sig": "{\"Code\":\"AS-857\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "AS-857 presents a calm, warm ivory tone with a uniform, pattern-free surface and a smooth gloss finish, lending interiors a clean, light-filled feel. From the Acrosheen 1.5 mm acrylic range, it suits contemporary furniture fronts, wardrobes, kitchens and wall panelling where a refined, understated accent is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-856": {
+  "sig": "{\"Code\":\"AS-856\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Acrosheen AS-856 in a 1.5 mm acrylic gloss sheet presents a calm, pale mint-green tone with a smooth, light-reflecting surface and a clean, uniform solid colour. Its quiet, contemporary hue lends itself to furniture fronts, wardrobe doors, kitchen panels and wall panelling where a fresh, understated finish is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-890": {
+  "sig": "{\"Code\":\"AS-890\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "AS-890 presents a soft, muted rose-pink colour with a smooth, even surface and a subtle gloss that catches the light gently. Its calm, uniform tone lends a contemporary, understated warmth to interiors. It suits furniture fronts, wardrobe panels, kitchen cabinetry and decorative wall panelling where a refined pastel accent is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-897": {
+  "sig": "{\"Code\":\"AS-897\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "AS-897 presents a soft, ivory-white surface with a quiet, warm undertone and a smooth gloss finish. Its calm, uniform appearance lends a refined, contemporary character to interiors. Suited to wardrobes, kitchen fronts, furniture, and wall panelling, it delivers a clean, uncluttered look that pairs easily with both neutral and accent tones.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-899": {
+  "sig": "{\"Code\":\"AS-899\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "A smooth cream surface with a soft, uniform gloss, AS-899 brings a quiet, warm neutral to interior spaces. Its clean, unpatterned finish suits furniture fronts, wardrobes, kitchen cabinetry and wall panelling where a calm, refined look is wanted. The 1.5 mm Acrosheen acrylic delivers a consistent, contemporary appearance across the room.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-944": {
+  "sig": "{\"Code\":\"AS-944\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Acrosheen 1.5 mm acrylic sheet in code AS-944 features a soft, pale green hue with a subtle shimmering finish. This glossy acrylic surface is well-suited for interior applications such as feature walls, kitchen cabinetry, and custom furniture. It brings a clean, reflective aesthetic to modern residential and commercial spaces.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "acrosheen|AS-945": {
+  "sig": "{\"Code\":\"AS-945\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "A warm sand-beige tone with a soft glossy sheen and a fine, scattered sparkle that catches the light. This understated neutral brings calm depth to contemporary interiors. It suits furniture fronts, wardrobes, kitchen cabinetry and wall panelling, lending a refined, seamless finish.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "acrosheen|AS-943": {
+  "sig": "{\"Code\":\"AS-943\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Acrosheen 1.5 mm acrylic in AS-943 presents a calm, pale sage-green field lifted by a fine, evenly dispersed metallic shimmer that catches the light softly. This understated, quietly luminous surface suits contemporary furniture fronts, wardrobes, kitchen cabinetry and decorative wall panelling, lending rooms a refined, contemporary calm.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-946": {
+  "sig": "{\"Code\":\"AS-946\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "A soft blush pink in Acrosheen's Acrylic & gloss sheets range, this 1.5 mm acrylic presents a calm, near-monochrome field with a fine, subtly speckled texture. Its understated tone suits contemporary wardrobes, cabinetry, kitchen fronts and wall panelling, lending interiors a quiet, refined finish.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-947": {
+  "sig": "{\"Code\":\"AS-947\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "A soft blush-rose tone laced with a fine, glittering sparkle, Acrosheen acrylic sheet brings a gentle, luminous quality to interiors. Its understated hue and subtle shimmer lend a refined finish to furniture, wardrobes and kitchen fronts, while working equally well as wall panelling for a warm, contemporary feel.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-948": {
+  "sig": "{\"Code\":\"AS-948\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "AS-948 in the Acrosheen range presents a soft, warm beige tone brightened by fine shimmer flecks across a smooth gloss surface. Its understated lustre lends a refined, contemporary character to interior spaces. It suits wardrobe fronts, kitchen cabinetry, furniture and wall panelling where a calm, light-reflecting finish is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrosheen|AS-951": {
+  "sig": "{\"Code\":\"AS-951\",\"Range\":\"Acrosheen 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Acrosheen AS-951 presents a soft, even cream tone with a smooth, patternless surface and a refined gloss finish. Its calm, understated colour lends itself to wardrobe fronts, kitchen cabinetry, furniture and wall panelling where a clean, contemporary look is desired. The neutral warmth pairs easily with both light and dark surrounds.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "acrylic-resin-alabaster|MN-502": {
+  "sig": "{\"Code\":\"MN-502\",\"Range\":\"Acrylic resin alabaster & onyx panels\",\"Category\":\"Alabaster & backlit\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"5mm\"}",
+  "text": "A warm golden-yellow alabaster field with soft, cloud-like mottling and fine, branching veins. The natural onyx pattern lends depth when backlit, making it a striking choice for statement wall panelling, feature partitions, and illuminated headboards. Equally at home in wardrobe fronts, kitchen splashbacks, and bespoke furniture surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-flash-latest"
+  ]
+ },
+ "acrylic-resin-alabaster|MN-501": {
+  "sig": "{\"Code\":\"MN-501\",\"Range\":\"Acrylic resin alabaster & onyx panels\",\"Category\":\"Alabaster & backlit\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"5mm\"}",
+  "text": "MN-501 presents a luminous cream field veined with fine honeycomb textures and soft gold-brown veins, glowing warmly when backlit. The delicate alabaster pattern lends quiet elegance to wardrobes, furniture fronts, kitchen cabinets, and feature wall panelling. Ideal as a backlit accent surface where a gentle, organic radiance is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
  }
 }

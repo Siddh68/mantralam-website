@@ -25,3 +25,6 @@
 - **error** describe acrosheen|AS-943: Error: gateway 429: {"error":{"message":"3 keys are paused by provider free limits, and the first comes back in about 4 minutes. Add keys from more providers in Keys.","type":"rate_limit_error","code"
 - **error** describe acrosheen|AS-944: Error: gateway 429: {"error":{"message":"3 keys are paused by provider free limits, and the first comes back in about 4 minutes. Add keys from more providers in Keys.","type":"rate_limit_error","code"
 - **error** describe acrosheen|AS-945: Error: gateway 429: {"error":{"message":"3 keys are paused by provider free limits, and the first comes back in about 3 minutes. Add keys from more providers in Keys.","type":"rate_limit_error","code"
+
+## 2026-12-11 11:40 UTC
+- **error** describe acrosheen|AS-722: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (timeout ×1). This is a provider-side failure, not a problem with your request. Retry or check pro
