@@ -473,7 +473,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Acrosheen 1.5 mm acrylic",
-  "category": "Acrylic & gloss sheets"
+  "category": "Acrylic & gloss sheets",
+  "description": "Code AS-722 in the Acrosheen 1.5 mm acrylic range presents a soft grey, watercolor-like field streaked with deep charcoal washes and striking gold veining. Its gloss finish lends a refined sheen that flatters furniture fronts, wardrobes, kitchens and wall panelling. A contemporary statement surface for premium interiors."
  },
  {
   "code": "AS-723",
@@ -1618,7 +1619,8 @@
   },
   "size": "5mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "The MN-503 panel features a warm, golden-yellow hue defined by a delicate, web-like pattern of dark veining. This backlit acrylic resin surface offers a luminous aesthetic, making it an ideal choice for sophisticated wall panelling, custom furniture, wardrobes, and kitchen features where a soft, ambient glow is desired."
  },
  {
   "code": "MN-504",
@@ -1650,7 +1652,8 @@
   },
   "size": "5mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-504 presents a luminous, cloud-washed surface in soft whites and pale greys, with delicate veining that evokes natural alabaster and onyx. Its subtle, diffused pattern lends quiet elegance to feature walls, wardrobe fronts, and backlit kitchen panelling. Ideal for furniture and interior panelling where a serene, stone-like aesthetic is sought."
  },
  {
   "code": "MN-505",
@@ -1682,7 +1685,8 @@
   },
   "size": "5mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "Code MN-505 presents a soft white and pale grey alabaster and onyx acrylic resin panel featuring delicate, cloudy veining throughout. This 5mm backlit surface creates a glowing luminous effect suited for feature walls, furniture, wardrobes, and kitchens. The gentle translucent pattern adds subtle elegance to interior spaces."
  },
  {
   "code": "MN-601",
@@ -1719,7 +1723,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-601 presents a luminous ivory ground veined with fine, branching lines of warm gold, echoing the natural movement of cut onyx. Its softly lit alabaster aesthetic lends a quiet luxury to backlit wall panelling, wardrobes, kitchen fronts and furniture surfaces."
  },
  {
   "code": "MN-602",
@@ -1751,7 +1756,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "The MN-602 acrylic resin panel features a vibrant amber-yellow hue with intricate dark veining and a translucent, mottled texture. This 6mm surface is ideal for backlit wall panelling, bespoke furniture, and high-end kitchen or wardrobe features. Its warm, glowing appearance provides a striking focal point for sophisticated interior spaces."
  },
  {
   "code": "MN-603",
@@ -1783,7 +1789,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "Code MN-603 presents a luminous golden yellow hue with a softly mottled alabaster and onyx pattern. This 6mm acrylic resin panel is well-suited for feature wall panelling, bespoke furniture, wardrobes, and backlit applications in refined interior spaces."
  },
  {
   "code": "MN-604",
@@ -1815,7 +1822,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "A rich golden-yellow field with softly mottled, cloud-like veining in shades of ochre and mustard gives this alabaster-inspired panel a warm, organic glow. Its luminous marbled pattern suits backlit feature walls, wardrobe fronts, kitchen cabinets, and bespoke furniture. A striking accent for contemporary interiors seeking depth and character."
  },
  {
   "code": "MN-605",
@@ -1847,7 +1855,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-605 features a translucent, cloud-like alabaster pattern in soft white and grey tones. Part of the acrylic resin alabaster & onyx panels range at 6mm, this surface is suited for backlit installations, wall panelling, and feature furniture. The mottled aesthetic diffuses light evenly for a refined interior atmosphere."
  },
  {
   "code": "MN-701",
@@ -1879,7 +1888,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "Code MN-701 features a warm golden amber palette with intricate, swirling patterns reminiscent of natural stone. This 6mm acrylic resin alabaster & onyx panel is suited for backlit wall panelling, feature partitions, wardrobes, and custom furniture applications."
  },
  {
   "code": "MN-704",
@@ -1901,7 +1911,8 @@
    "crop": "catalogue/acrylic-resin-alabaster/mn-704.webp"
   },
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "A serene alabaster surface in creamy off-white, marked by soft vertical veins of pale yellow and warm ivory that drift like fine stone grain. The gentle, luminous pattern lends a calm, refined character to furniture fronts, wardrobes, kitchen cabinetry and wall panelling, and pairs beautifully with backlit features."
  },
  {
   "code": "MN-705",
@@ -1923,7 +1934,8 @@
    "crop": "catalogue/acrylic-resin-alabaster/mn-705.webp"
   },
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-705 acrylic resin alabaster and onyx panels feature a striking vertical linear pattern in warm golden yellow and soft white tones. This 6mm backlit panel brings luminous depth to interior wall panelling, feature furniture, and architectural partitions."
  },
  {
   "code": "MN-706",
@@ -1961,7 +1973,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-706 presents a softly veined alabaster field in pale ivory, with slender vertical streaks of warm beige and faint grey flowing top to bottom across a matte surface. The understated columnar pattern lends a quiet, luminous quality that reads beautifully when backlit. It suits wardrobe fronts, kitchen cabinetry, wall panelling and furniture, as well as illuminated feature walls and decorative furniture surfaces."
  },
  {
   "code": "MN-707",
@@ -1993,7 +2006,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-707 acrylic resin alabaster & onyx panels feature a striking monochrome pattern of swirling chevron bands in shades of grey, charcoal, and white. These translucent panels are well-suited for illuminated wall panelling, feature furniture, and decorative wardrobe accents within high-end interiors."
  },
  {
   "code": "MN-712",
@@ -2015,7 +2029,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-712 presents a striking monochrome palette of white, grey and black, with layered bands and fine veining that flow across the surface like sedimentary stone. Its alabaster-inspired pattern lends depth to backlit wall panelling, wardrobes, furniture and kitchen fronts. A contemporary accent for premium interiors seeking quiet, organic elegance."
  },
  {
   "code": "MN-713",
@@ -2037,7 +2052,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-713 presents a warm golden-yellow field with fine vertical banding and luminous streaks, evoking the glow of backlit onyx. This soft mineral patterning suits decorative wall panelling, wardrobes, furniture and kitchen fronts where a radiant alabaster effect is desired."
  },
  {
   "code": "MN-800",
@@ -2089,7 +2105,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-800 presents a luminous golden-yellow field streaked with soft cream and white veining that flows in vertical, watercolour-like drifts. The backlit acrylic alabaster and onyx panel lends a glowing, organic movement suited to feature wall panelling, kitchen surrounds, wardrobe fronts and bespoke furniture. Its warm mineral pattern adds depth and a sculptural glow to premium interiors."
  },
  {
   "code": "MN-802",
@@ -2127,7 +2144,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-802 features warm golden and amber tones with fluid, linear patterns reminiscent of natural stone. Finished with a subtle matt texture, these acrylic resin alabaster and onyx panels suit striking feature walls, architectural partitions, and bespoke furniture."
  },
  {
   "code": "MN-810",
@@ -2159,7 +2177,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-810 presents a luminous cream ground threaded with soft golden-amber veining, evoking warm natural alabaster. Its translucent character glows beautifully when backlit, lending depth to feature walls, headboards, and illuminated niches. Equally at home in kitchens, wardrobes, and custom furniture, this acrylic resin alabaster panel brings elegant, organic warmth to contemporary interiors."
  },
  {
   "code": "MN-811",
@@ -2191,7 +2210,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-811 presents a richly marbled field of warm cream and white, interlaced with veins of amber, rust and deep charcoal. Its organic, stone-like movement lends a sense of quiet luxury to interior surfaces. Ideal for backlit feature walls, wardrobes, furniture fronts and kitchen panelling, it brings natural depth to premium spaces."
  },
  {
   "code": "MN-814",
@@ -2224,7 +2244,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "The MN-814 acrylic resin alabaster and onyx panel features a striking pattern of bold black and charcoal waves layered over an off-white, translucent ground. Finished with a glossy surface, this backlit panel is well-suited for feature walls, illuminating columns, and bespoke furniture design. The organic linear flow creates a dramatic visual impact in refined interior spaces."
  },
  {
   "code": "MN-823",
@@ -2256,7 +2277,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-823 presents a rich amber ground, threaded with luminous golden streaks and deeper rust-brown veining that glows beautifully when backlit. The flowing, mineral-like pattern lends warmth to furniture fronts, wardrobes, kitchen cabinetry, and wall panelling, making a striking focal point in premium interiors."
  },
  {
   "code": "MN-824",
@@ -2278,7 +2300,8 @@
    "crop": "catalogue/acrylic-resin-alabaster/mn-824.webp"
   },
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "Code MN-824 features a rich tapestry of deep brown, golden amber, and soft cream tones, creating an intricate natural stone pattern. This 6mm acrylic resin alabaster and onyx panel is suited for wall panelling, feature furniture, and backlit interior applications."
  },
  {
   "code": "MN-827",
@@ -2305,7 +2328,8 @@
    "crop": "catalogue/acrylic-resin-alabaster/mn-827.webp"
   },
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-827 presents a bold banded pattern in warm golden yellow, deep espresso brown, and soft cream, evoking the layered veining of natural onyx. Its strong vertical rhythm adds drama and character to feature walls, kitchen cabinetry, wardrobes, and furniture fronts, lending a sculptural depth to both contemporary and classic interiors."
  },
  {
   "code": "MN-829",
@@ -2337,7 +2361,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-829 pairs a luminous ivory field with bold amber and ochre onyx veining that glows under backlighting, creating a dramatic, warm gradient. Its polished surface and flowing natural pattern suit statement wall panelling, backlit partitions, and high-end kitchen or wardrobe fronts."
  },
  {
   "code": "MN-903",
@@ -2369,7 +2394,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-903 presents a luminous ivory field softened by diagonal ribbons of golden amber and caramel, threaded with delicate grey veining that evokes natural onyx. Backlit, the warm stone-like pattern glows softly, lending depth to wardrobes, kitchens, wall panelling and statement furniture. Its understated elegance suits premium interiors seeking a sophisticated, organic finish."
  },
  {
   "code": "MN-904",
@@ -2401,7 +2427,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-904 presents a soft ivory field streaked with flowing golden veining, giving the panel a luminous, organic character. The backlit surface lends warmth and depth, making it a striking choice for feature walls, wall panelling, and statement cabinetry. It suits kitchens, wardrobes, and furniture fronts where a gentle glow and natural movement are desired."
  },
  {
   "code": "MN-905",
@@ -2433,7 +2460,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-905 presents a serene off-white field softened by delicate, wispy veining and a gentle mottled texture reminiscent of natural alabaster and onyx. Its understated palette and luminous, cloud-like pattern lend quiet elegance to kitchens, wardrobes, furniture and wall panelling, and create a softly diffused glow when used in backlit feature surfaces."
  },
  {
   "code": "MN-906",
@@ -2465,7 +2493,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "The MN-906 panel offers a soft ivory alabaster tone crossed by a fine geometric diamond lattice, glowing evenly when backlit. Its quiet, sculpted light effect lends an architectural feel to wall panelling, illuminated displays, and feature surfaces. It suits premium kitchens, wardrobes, and furniture where a luminous, refined backdrop is desired."
  },
  {
   "code": "MN-907",
@@ -2502,7 +2531,8 @@
   },
   "size": "6mm",
   "collectionName": "Acrylic resin alabaster & onyx panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "MN-907 presents a luminous white alabaster and onyx field, crossed by a delicate diagonal lattice of fine veins and softened by bold, meandering gray veining. The subtle glow lends a refined, stone-like depth that suits backlit wall panelling, wardrobes, and kitchen fronts. Use it to bring quiet elegance to furniture and feature surfaces."
  },
  {
   "code": "MN-908",
