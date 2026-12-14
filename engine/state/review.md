@@ -28,3 +28,7 @@
 
 ## 2026-12-11 11:40 UTC
 - **error** describe acrosheen|AS-722: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (timeout ×1). This is a provider-side failure, not a problem with your request. Retry or check pro
+
+## 2026-12-14 01:04 UTC
+- **description** Artwall RIPL series MN-84052: No description passed the fact checks; the plain catalogue text is shown
+- **description** Artwall RIPL series MN-84051: No description passed the fact checks; the plain catalogue text is shown
