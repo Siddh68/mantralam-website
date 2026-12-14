@@ -2296,5 +2296,141 @@
    "agnes/agnes-2.5-flash",
    "google/gemini-flash-latest"
   ]
+ },
+ "carbon-charcoal|MN-70": {
+  "sig": "{\"Code\":\"MN-70\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-70 carbon charcoal panels feature a sleek grey rectangular block pattern highlighted by striking vertical gold fluting. This sophisticated design brings refined visual depth to contemporary wall panelling, wardrobes, and furniture applications.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "carbon-charcoal|MN-72": {
+  "sig": "{\"Code\":\"MN-72\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-72 from the Carbon charcoal panels collection features a warm, earthy tan shade defined by an architectural geometric design. The surface combines smooth rectangular sections with rhythmic vertical fluting arranged in an offset grid pattern. A refined choice for feature wall panelling, custom cabinetry, wardrobes, and bespoke furniture, it adds understated texture to interior schemes.",
+  "models": [
+   "google/gemini-3.8-flash",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "carbon-charcoal|MN-74": {
+  "sig": "{\"Code\":\"MN-74\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code MN-74 carbon charcoal panels feature a sophisticated muted grey tone accented by alternating smooth rectangular blocks and fine vertical fluted lines. This refined design creates subtle visual depth, making these charcoal panels an ideal choice for elegant wall panelling, feature walls, and contemporary interior styling.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "carbon-charcoal|MN-75": {
+  "sig": "{\"Code\":\"MN-75\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-75 carbon charcoal panels feature a textured golden finish with organic metallic patterns. These carbon charcoal panels add visual depth to wall panelling, furniture, and feature accents in sophisticated interior spaces.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "google/gemma-4-26b-a4b-it"
+  ]
+ },
+ "carbon-charcoal|MN-77": {
+  "sig": "{\"Code\":\"MN-77\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-77 charcoal panel features a striking, organic pattern of deep, dark tones contrasted by metallic gold accents. This sophisticated aesthetic makes it an ideal choice for elevating interior surfaces, including custom furniture, wardrobes, kitchen cabinetry, and feature wall panelling. Its intricate texture adds a refined, modern visual depth to any contemporary living space.",
+  "models": [
+   "google/gemini-3.1-flash-lite-preview",
+   "google/gemma-4-26b-a4b-it"
+  ]
+ },
+ "carbon-charcoal|MN-79": {
+  "sig": "{\"Code\":\"MN-79\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-79 charcoal panel from the Carbon range features a sophisticated geometric pattern of interlocking circles in grey and metallic copper. This 8 × 2 ft surface provides a distinctive visual texture suitable for high-end wall panelling, bespoke furniture, or wardrobe accents. Its refined metallic finish adds depth to modern kitchens and contemporary interior spaces.",
+  "models": [
+   "google/gemini-3-flash-preview",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "carbon-charcoal|MN-80": {
+  "sig": "{\"Code\":\"MN-80\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-80 carbon charcoal panel features a sophisticated geometric pattern of interlocking circles in a rich metallic bronze and cream finish. This decorative surface adds a refined, textured aesthetic to interior spaces, making it an ideal choice for accent wall panelling, bespoke furniture, wardrobes, and kitchen cabinetry.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "carbon-charcoal|MN-78": {
+  "sig": "{\"Code\":\"MN-78\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Mystic Carbon's MN-78 panel pairs a deep amber-gold field with a crisp white geometric lattice of interlocking circles and star accents, lending a refined, decorative statement to any space. Its bold pattern suits wardrobes, furniture fronts, kitchen cabinetry, and accent wall panelling where a touch of contrast and visual interest is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemma-4-26b-a4b-it"
+  ]
+ },
+ "carbon-charcoal|MN-81": {
+  "sig": "{\"Code\":\"MN-81\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-81 charcoal panel features a rich, dark wood-toned finish with a sophisticated geometric pattern of interlocking circles and linear textures. This intricate design adds depth and visual interest to interior spaces, making it an ideal choice for feature wall panelling, custom cabinetry, wardrobes, and modern kitchen accents.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "carbon-charcoal|MN-82": {
+  "sig": "{\"Code\":\"MN-82\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-82 charcoal panel features a sophisticated geometric pattern in contrasting metallic gold and deep charcoal tones. This striking design adds visual depth to interior surfaces, making it an ideal choice for custom furniture, wardrobes, kitchen cabinetry, and feature wall panelling. Its intricate, repeating motif brings a refined, modern aesthetic to any residential or commercial space.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "carbon-charcoal|MN-84": {
+  "sig": "{\"Code\":\"MN-84\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-84 charcoal panel features a sophisticated geometric pattern of alternating diagonal lines, creating a rhythmic, textured aesthetic. This versatile design is well-suited for modern interior applications, including feature wall panelling, custom cabinetry, wardrobes, and kitchen accents. Its deep charcoal tone provides a refined, contemporary visual depth to any surface it covers.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "carbon-charcoal|MN-85": {
+  "sig": "{\"Code\":\"MN-85\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-85 charcoal panel features a sophisticated geometric pattern of gold-toned lines set against a textured grey background. This striking design adds visual depth and a refined aesthetic to interior spaces. These panels are well-suited for enhancing wall panelling, wardrobes, and bespoke furniture pieces, providing a modern decorative element to any room.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "carbon-charcoal|MN-86": {
+  "sig": "{\"Code\":\"MN-86\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-86 presents a soft ivory field crossed by fine gold diagonal lines, arranged into layered chevron and herringbone geometry. The warm metallic accent over the muted cream ground lends a refined, contemporary character. Suited to furniture fronts, wardrobes, kitchen cabinetry and wall panelling, it adds subtle visual interest to premium interior surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.7-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8202": {
+  "sig": "{\"Code\":\"MN-8202\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-8202 charcoal panel features a distinct, uniform honeycomb texture in a clean, light grey tone. This versatile surface adds subtle geometric depth to interior spaces, making it an ideal choice for modern wall panelling, custom cabinetry, wardrobes, and kitchen accents. Its refined aesthetic provides a sophisticated, tactile finish for contemporary design applications.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "carbon-charcoal|MN-8203": {
+  "sig": "{\"Code\":\"MN-8203\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8203 presents a deep blue surface with a fine, repeating honeycomb texture that lends quiet depth and tactile interest to any room. Its understated tone pairs well with both contemporary and classic interiors, suiting wardrobes, kitchen cabinetry, furniture fronts, and wall panelling alike. Part of the carbon charcoal panel range, it offers a refined finish for premium surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.1-flash-lite-preview"
+  ]
+ },
+ "carbon-charcoal|MN-8207": {
+  "sig": "{\"Code\":\"MN-8207\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "A dense interlocking lattice of warm burl-wood oval motifs overlays a deep charcoal ground, punctuated by small diamond accents at each crossing. The rich brown grain contrasts with the cool dark base for a layered, graphic surface. Well suited to wall panelling, wardrobes, kitchen cabinetry, and statement furniture fronts.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8210": {
+  "sig": "{\"Code\":\"MN-8210\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8210 from the Carbon charcoal panel range pairs a warm, medium wood grain with sharply defined dark diagonal lines that meet in a clean chevron rhythm. The composed, geometric surface lends quiet contrast to wardrobes, kitchen fronts, and furniture faces. It works equally well as wall panelling or feature surrounds where a refined, contemporary charcoal accent is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.7-flash"
+  ]
  }
 }
