@@ -55,3 +55,14 @@
 - **error** describe flex|MN-425: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
 - **error** describe flex|MN-426: Error: gateway 429: {"error":{"message":"3 keys are paused by provider free limits, and the first comes back in about 13 minutes. Add keys from more providers in Keys.","type":"rate_limit_error","code
 - **error** describe flex|MN-427: Error: gateway 429: {"error":{"message":"3 keys are paused by provider free limits, and the first comes back in about 11 minutes. Add keys from more providers in Keys.","type":"rate_limit_error","code
+
+## 2026-12-15 15:59 UTC
+- **error** describe carbon-charcoal|MN-71: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe flex|MN-428: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (timeout ×1). This is a provider-side failure, not a problem with your request. Retry or check pro
+- **error** describe flex|MN-425: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe flex|MN-430: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe flex|MN-431: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe flex|MN-432: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe flex|MN-434: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe flex|MN-433: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe flex|MN-435: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch

@@ -2624,5 +2624,45 @@
    "agnes/agnes-2.5-flash",
    "google/gemini-3.6-flash"
   ]
+ },
+ "carbon-charcoal|MN-83": {
+  "sig": "{\"Code\":\"MN-83\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-83 charcoal panel features a sophisticated geometric pattern of interlocking circles in a striking black and beige palette. This intricate design adds visual depth and a modern aesthetic to interior spaces. It is well-suited for applications such as feature wall panelling, custom cabinetry, wardrobes, and bespoke furniture accents, providing a refined focal point for contemporary residential or commercial interiors.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "flex|MN-424": {
+  "sig": "{\"Code\":\"MN-424\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-424 flexible louvers feature a warm wood-grain pattern contrasted by deep black recessed grooves for a sophisticated linear aesthetic. This versatile surface from the Flex range is designed for seamless application across curved wall panelling, kitchen islands, and custom furniture. Its textured appearance adds a refined architectural element to modern wardrobes and high-end interior cabinetry.",
+  "models": [
+   "google/gemini-3-flash-preview",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "flex|MN-426": {
+  "sig": "{\"Code\":\"MN-426\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-426 Flex flexible louver features a rich, dark wood grain pattern set against deep black recessed channels. This linear design offers a sophisticated aesthetic suitable for enhancing wall panelling, custom cabinetry, wardrobes, and furniture surfaces. Its rhythmic, vertical profile adds texture and visual depth to contemporary interior spaces.",
+  "models": [
+   "google/gemini-3.1-flash-lite-preview",
+   "google/gemma-4-26b-a4b-it"
+  ]
+ },
+ "flex|MN-427": {
+  "sig": "{\"Code\":\"MN-427\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-427 Flex flexible louver features a textured, off-white surface with subtle grey veining, offering a sophisticated stone-like aesthetic. This versatile design is well-suited for enhancing interior wall panelling, bespoke furniture, wardrobes, and kitchen cabinetry, adding depth and visual interest to contemporary spaces.",
+  "models": [
+   "google/gemini-3.1-flash-lite-preview",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "flex|MN-429": {
+  "sig": "{\"Code\":\"MN-429\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Flex (MN-429) brings a warm, caramel-toned wood-grain pattern to its flexible louvers, with slender amber slats divided by crisp dark ribs for a layered, architectural rhythm. The organic, mottled surface lends depth to wardrobe fronts, kitchen cabinetry, furniture, and wall panelling where a soft, textured accent is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemma-4-31b-it"
+  ]
  }
 }
