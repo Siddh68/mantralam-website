@@ -47,3 +47,11 @@
 - **error** describe carbon-charcoal|MN-8209: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (empty_completion ×1). This is a provider-side failure, not a problem with your request. Retry or 
 - **error** describe carbon-charcoal|MN-8212: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
 - **error** describe carbon-charcoal|MN-8211: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+
+## 2026-12-15 07:49 UTC
+- **error** describe carbon-charcoal|MN-71: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe carbon-charcoal|MN-83: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe flex|MN-424: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe flex|MN-425: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe flex|MN-426: Error: gateway 429: {"error":{"message":"3 keys are paused by provider free limits, and the first comes back in about 13 minutes. Add keys from more providers in Keys.","type":"rate_limit_error","code
+- **error** describe flex|MN-427: Error: gateway 429: {"error":{"message":"3 keys are paused by provider free limits, and the first comes back in about 11 minutes. Add keys from more providers in Keys.","type":"rate_limit_error","code

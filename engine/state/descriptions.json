@@ -2432,5 +2432,197 @@
    "agnes/agnes-2.5-flash",
    "google/gemini-3.7-flash"
   ]
+ },
+ "carbon-charcoal|MN-73": {
+  "sig": "{\"Code\":\"MN-73\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code MN-73 carbon charcoal panels feature a rich brown wood-grain pattern with alternating flat and reeded vertical fluting. These decorative charcoal panels suit sophisticated wall panelling, feature walls, and bespoke cabinetry surfaces in modern interiors.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "carbon-charcoal|MN-76": {
+  "sig": "{\"Code\":\"MN-76\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-76 features an intricate, mottled pattern in rich bronze, dark brown, and off-white tones, creating a textured visual depth. These carbon charcoal panels suit contemporary wall panelling, feature furniture, wardrobes, and stylish kitchen interiors.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "carbon-charcoal|MN-87": {
+  "sig": "{\"Code\":\"MN-87\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-87 presents a warm copper-brown field crossed by fine, light-catching diagonal lines that resolve into a repeating chevron and diamond motif. The crisp geometry lends a refined, contemporary character to wardrobes, kitchen fronts, wall panelling and cabinetry. As a Carbon charcoal panel, it offers a striking decorative accent for premium interior surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8201": {
+  "sig": "{\"Code\":\"MN-8201\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8201 from the Carbon charcoal panels range presents a light, finely woven surface with a subtle textured pattern that reads softly against darker interiors. Its tactile, near-white finish lends a refined, modern character to furniture fronts, wardrobes, kitchens, and wall panelling. Ideal where a quiet, contemporary backdrop is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8205": {
+  "sig": "{\"Code\":\"MN-8205\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8205 presents a refined charcoal palette with a soft grey-brown tone and a fine vertical linear grain. Its understated texture lends a calm, contemporary character to wardrobes, kitchen fronts, and feature wall panelling. The range suits both flat furniture surfaces and room-defining panel applications.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.1-flash-lite-preview"
+  ]
+ },
+ "carbon-charcoal|MN-8206": {
+  "sig": "{\"Code\":\"MN-8206\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Carbon charcoal panels present a muted brown-grey tone with a fine, linear grain and soft pale specks scattered across the surface. The understated matte character lends a calm, textured depth suited to contemporary interiors. It works well across wardrobes, kitchen fronts, wall panelling, and bespoke furniture.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8208": {
+  "sig": "{\"Code\":\"MN-8208\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8208 from the Carbon charcoal panel range pairs a deep charcoal ground with an interlocking pattern of warm, wood-toned lens shapes and small diamond accents. The graphic geometry lends a contemporary, refined texture to wall panelling, wardrobes, and cabinet fronts. It suits kitchens and furniture surfaces where a bold, contrasting statement is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8204": {
+  "sig": "{\"Code\":\"MN-8204\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8204 from the Carbon charcoal panel range pairs a deep charcoal-teal field with soft diagonal gold veining and a fine linear grain, giving a quiet, mineral look. It suits wardrobes, kitchen cabinetry, furniture and wall panelling where a subdued backdrop with warm metallic accents is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8209": {
+  "sig": "{\"Code\":\"MN-8209\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8209 pairs warm, honey-toned wood circles in an interlaced lattice against a deep charcoal ground, accented by small star-shaped inlays in the open spaces. The high-contrast geometric parquet lends an architectural, contemporary character to wardrobes, kitchen cabinetry, wall panelling and furniture fronts. Its ordered, decorative motif works well as a focal surface in premium interior schemes.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8211": {
+  "sig": "{\"Code\":\"MN-8211\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8211 from the Carbon charcoal panels range presents a warm medium-brown wood tone laid out in a crisp chevron pattern, divided by fine dark lines that add depth. Its understated herringbone rhythm suits wardrobes, kitchen cabinetry, furniture and accent wall panelling, grounding contemporary interiors with a refined, graphic finish.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8212": {
+  "sig": "{\"Code\":\"MN-8212\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-8212 carbon charcoal panel pairs a soft grey surface with a fine woven texture, interrupted by slender vertical oak ribs that introduce warm linear contrast. Its restrained palette and rhythmic detailing suit contemporary wall panelling, wardrobes, kitchen fronts, and statement furniture.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8213": {
+  "sig": "{\"Code\":\"MN-8213\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8213 presents a muted taupe field of soft, veined grain interrupted by slender vertical reeded grooves in a pale honey tone, lending depth and a quiet rhythm to each panel. The restrained palette suits wall panelling, wardrobes, and kitchen fronts where a calm, layered surface is wanted. Ideal for contemporary interiors seeking understated texture.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8214": {
+  "sig": "{\"Code\":\"MN-8214\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Carbon charcoal panels in a fluted vertical profile, their deep grey tone softened by fine, marble-like veining that drifts between the raised ribs. The rhythmic lines lend depth and texture, suiting contemporary wall panelling, wardrobes, kitchen fronts and feature furniture. A grounded, architectural finish for premium interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8215": {
+  "sig": "{\"Code\":\"MN-8215\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "A luminous white marble field streaked with soft grey veining and warm bronze accents, framed by a rhythm of fine vertical flutes that adds depth and movement. The refined channelled pattern lends a sculptural, contemporary edge, making it an elegant backdrop for wall panelling, wardrobes, kitchens, or statement furniture surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8216": {
+  "sig": "{\"Code\":\"MN-8216\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Vertical fluted lines run the full height of each panel in a muted taupe-grey, with gentle tonal variation that reads as a soft, matte charcoal. The rhythmic reeding adds depth and movement to a calm, neutral palette, well suited to wall panelling, wardrobe fronts, kitchen units and feature furniture.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8217": {
+  "sig": "{\"Code\":\"MN-8217\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8217 presents a fine, tightly linear grain that reads vertically across the panel, rendered in a soft muted greige with gentle tonal shifts and a calm matte surface. The understated charcoal-greige palette lends a quiet, contemporary texture to wardrobes, kitchens, built-in furniture and feature wall panelling, grounding modern interiors with a refined, neutral presence.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8218": {
+  "sig": "{\"Code\":\"MN-8218\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Carbon presents a deep charcoal-brown palette with fine vertical grain and soft taupe streaks, lending a calm, linear rhythm to the surface. Its understated matte look pairs well with wardrobes, kitchen fronts, furniture and wall panelling, giving interiors a refined, contemporary warmth.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8219": {
+  "sig": "{\"Code\":\"MN-8219\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8219 presents a warm geometric pattern of interlocking labyrinth lines in deep chocolate over a textured tan field. The earthy charcoal-and-brown palette lends a graphic, contemporary character. It suits wall panelling, wardrobes, furniture fronts, and kitchen surfaces where a bold decorative finish is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8220": {
+  "sig": "{\"Code\":\"MN-8220\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8220 presents a dense interlocking trellis in warm charcoal and cream tones, shifting through a vertical gradient from deep brown-black to soft beige. The crisp geometric motifs lend a sculpted, contemporary texture that suits statement wall panelling, wardrobe doors, kitchen fronts and cabinetry. Within the Carbon charcoal panels range, it adds architectural depth to premium interior surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "carbon-charcoal|MN-8221": {
+  "sig": "{\"Code\":\"MN-8221\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "A crisp tessellated geometry of angular charcoal and black motifs unfolds across a soft ivory ground, with a subtle tonal drift that deepens toward the edges. The graphic rhythm lends a refined, contemporary character to wall panelling, wardrobe fronts, and kitchen cabinetry. Equally suited to furniture surfaces and decorative feature walls.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "flex|MN-420": {
+  "sig": "{\"Code\":\"MN-420\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-420 presents a warm, honey-toned natural wood finish with clearly visible vertical grain and subtle darker streaks across its flexible louver slats. The rhythmic vertical lines lend a clean, contemporary texture that pairs well with marble or stone surfaces. Ideal for wardrobes, kitchen fronts, furniture fronts, and decorative wall panelling seeking a soft organic accent.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "flex|MN-421": {
+  "sig": "{\"Code\":\"MN-421\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Flex louver MN-421 presents a warm, honey-toned wood grain with a fine vertical pattern, lending a natural, contemporary warmth to interiors. Its linear profile suits wardrobe fronts, kitchen cabinetry, furniture panels, and wall panelling where a smooth, organic texture is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "flex|MN-422": {
+  "sig": "{\"Code\":\"MN-422\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-422 presents a deep espresso-brown field with a fine vertical wood-grain line and a sculpted louver slat profile that adds quiet texture to the surface. The understated dark tone and rhythmic slat pattern lend a contemporary, tailored character to furniture fronts, wardrobes, kitchens, and feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "flex|MN-423": {
+  "sig": "{\"Code\":\"MN-423\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-423 Flex flexible louvers present a warm, medium-brown wood grain marked by fine vertical louver lines and subtle grooves. The flexible profile suits both curved and flat surfaces across furniture, wardrobes, kitchens, and wall panelling, adding depth and natural texture to premium interior spaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
  }
 }
