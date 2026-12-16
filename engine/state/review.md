@@ -88,3 +88,10 @@
 - **error** describe glacilume|MN-84055: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
 - **error** describe glacilume|MN-84058: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
 - **error** describe glacilume|MN-84057: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+
+## 2026-12-16 20:20 UTC
+- **error** describe flex|MN-455: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe glazze|MN-853: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe glazze|MN-854: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe glazze|MN-857: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe glazze|MN-874: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th

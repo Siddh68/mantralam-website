@@ -2920,5 +2920,205 @@
    "agnes/agnes-2.5-flash",
    "google/gemini-3.5-flash"
   ]
+ },
+ "flex|MN-453": {
+  "sig": "{\"Code\":\"MN-453\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-453 flexible louvers from the Flex range feature a refined white marble pattern with delicate grey veining across a scalloped profile. This versatile surface is ideal for adding texture to wall panelling, bespoke furniture, and kitchen cabinetry. Its elegant stone-inspired appearance provides a sophisticated finish for modern wardrobes and high-end interior feature walls.",
+  "models": [
+   "google/gemini-3-flash-preview",
+   "google/gemma-4-26b-a4b-it"
+  ]
+ },
+ "flex|MN-461": {
+  "sig": "{\"Code\":\"MN-461\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-461 flexible louvers from the Flex range feature a solid teal finish with vertical fluted channels. This design suits architectural wall panelling, feature walls, and custom furniture accents. The textured profile introduces depth and linear detail to interior spaces.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "flex|MN-460": {
+  "sig": "{\"Code\":\"MN-460\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Featuring a delicate dusty rose hue and sculpted half-round fluting, MN-460 from the Flex flexible louvers collection brings understated architectural rhythm and soft color to modern interiors. Its rounded linear profile and matte surface make it well suited for wall panelling, wardrobe fronts, custom furniture, and bespoke kitchen cabinetry.",
+  "models": [
+   "google/gemini-3.8-flash",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "glacilume|MN-84055": {
+  "sig": "{\"Code\":\"MN-84055\",\"Range\":\"Glacilume 2 mm sheets (8 × 4 ft)\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"Frosty White\",\"Finish\":\"\",\"Size\":\"2MM\"}",
+  "text": "The Glacilume 2 mm sheets (8 × 4 ft) in Frosty White present a luminous, fibrous visual pattern reminiscent of woven delicate threads. This Frosty White acrylic and gloss sheet suits modern interior surfaces such as wall panelling, feature walls, and contemporary furniture designs.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "google/gemma-4-26b-a4b-it"
+  ]
+ },
+ "glacilume|MN-84056": {
+  "sig": "{\"Code\":\"MN-84056\",\"Range\":\"Glacilume 2 mm sheets (8 × 4 ft)\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"Shimmering Gold\",\"Finish\":\"\",\"Size\":\"2MM\"}",
+  "text": "Shimmering Gold (MN-84056) from the Glacilume range presents a soft champagne-gold field with a delicate, lightly veined texture that catches the light for a gentle shimmer on a glossy acrylic sheet. This luminous finish elevates furniture, wardrobes, kitchens and feature wall panelling, adding a refined metallic warmth to modern interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "glacilume|MN-84057": {
+  "sig": "{\"Code\":\"MN-84057\",\"Range\":\"Glacilume 2 mm sheets (8 × 4 ft)\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"Metallic Silver\",\"Finish\":\"Metallic\",\"Size\":\"2MM\"}",
+  "text": "Glacilume in Metallic Silver presents a luminous metallic finish veined with soft, cloud-like tonal variations that read as a contemporary marble. The understated sheen adds depth to wardrobes, kitchen units, furniture and feature wall panelling. It lends a refined, architectural glow to premium interior surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "flex|MN-462": {
+  "sig": "{\"Code\":\"MN-462\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-462 flexible louvers from the Flex range feature a neutral beige tone with a textured finish and vertical fluted profile. These decorative architectural elements are suited for enhancing wall panelling, furniture surfaces, and custom cabinetry in contemporary interiors.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "glacilume|MN-84058": {
+  "sig": "{\"Code\":\"MN-84058\",\"Range\":\"Glacilume 2 mm sheets (8 × 4 ft)\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"Rose Pink\",\"Finish\":\"\",\"Size\":\"2MM\"}",
+  "text": "Glacilume MN-84058 in Rose Pink presents a soft, blush hue veined with fine, delicate linear markings across a 2 mm acrylic gloss sheet. Its gentle tonal depth suits furniture fronts, wardrobes, kitchen cabinetry and feature wall panelling, lending refined interiors a quiet, contemporary warmth.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-flash-latest"
+  ]
+ },
+ "glazze|MN-838": {
+  "sig": "{\"Code\":\"MN-838\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code MN-838 from the Glazze range of 1.5 mm acrylic and gloss sheets presents a warm, solid apricot tone with a smooth, light-reflecting surface. Its clean, seamless appearance suits contemporary furniture fronts, wardrobes, kitchen cabinetry and feature wall panelling, adding a soft modern accent to interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-flash-latest"
+  ]
+ },
+ "glazze|MN-852": {
+  "sig": "{\"Code\":\"MN-852\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-852 in the Glazze 1.5 mm acrylic range presents a clean, solid white surface with a mirror-smooth gloss finish. Its crisp, reflective appearance brings a bright, contemporary feel to interior schemes. A fitting choice for furniture fronts, wardrobes, kitchen cabinets and wall panelling where a seamless, light-reflecting surface is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "glazze|MN-851": {
+  "sig": "{\"Code\":\"MN-851\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-851 presents a clean, pure white finish with a soft gloss that catches and reflects ambient light. Its even, unpatterned surface lends a bright, contemporary calm to interiors. Ideal for wardrobe fronts, kitchen cabinetry, furniture, and wall panelling where a crisp white accent is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "glazze|MN-855": {
+  "sig": "{\"Code\":\"MN-855\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Glazze MN-855 presents a soft, warm ivory tone with a smooth gloss face and a gentle, near-uniform surface that catches light quietly. Its understated cream hue lends a calm, light-filled quality to interiors, suiting furniture fronts, wardrobes, kitchens and wall panelling. The 1.5 mm sheet offers a clean, contemporary accent for residential and commercial spaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.7-flash"
+  ]
+ },
+ "glazze|MN-856": {
+  "sig": "{\"Code\":\"MN-856\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Glazze MN-856 presents a soft, pale mint hue with a clean, uniform surface and a luminous gloss that catches the light. This airy, contemporary tone brings a calm, refined finish to furniture fronts, wardrobes, kitchens and wall panelling. Its smooth, mirror-like sheen lends interiors a light, modern presence.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.7-flash"
+  ]
+ },
+ "glazze|MN-858": {
+  "sig": "{\"Code\":\"MN-858\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-858 Glazze presents a deep, cool grey with a smooth, light-catching gloss surface that reads as calm and contemporary. The uniform tone lends a refined, seamless quality well suited to wardrobes, kitchen fronts, furniture and wall panelling in premium interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "glazze|MN-859": {
+  "sig": "{\"Code\":\"MN-859\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-859 presents a calm, even grey-blue surface with a refined gloss sheen, free of pattern or texture. Its understated tone lends a contemporary, minimalist character to interiors. It suits wardrobe fronts, kitchen cabinetry, furniture, and wall panelling where a soft, cohesive backdrop is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemma-4-26b-a4b-it"
+  ]
+ },
+ "glazze|MN-861": {
+  "sig": "{\"Code\":\"MN-861\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "A deep, uniform charcoal-black field with a smooth gloss sheen that catches light in soft tonal shifts. Its clean, monolithic look suits contemporary furniture fronts, wardrobe panels, kitchen cabinetry, and wall panelling where a refined, depth-filled surface is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "glazze|MN-860": {
+  "sig": "{\"Code\":\"MN-860\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-860 presents a deep, muted teal with a refined gloss sheen and a clean, uniform surface. Within the Glazze 1.5 mm acrylic range, its calm, solid tone lends a contemporary elegance to fitted furniture, wardrobes, and kitchen fronts. It also works beautifully as wall panelling, adding a quiet, polished depth to modern interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemma-4-26b-a4b-it"
+  ]
+ },
+ "glazze|MN-862": {
+  "sig": "{\"Code\":\"MN-862\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Glazze (MN-862) presents as a smooth, solid taupe-grey with a refined gloss sheen and no visible pattern. The understated tone lends itself to wardrobes, kitchen cabinetry, and sleek furniture fronts. It also works well as a contemporary accent for wall panelling and display surfaces in premium interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "glazze|MN-867": {
+  "sig": "{\"Code\":\"MN-867\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code MN-867 from the Glazze range presents a calm, muted mauve tone with an even, unpatterned surface and a soft gloss sheen. Its quiet, refined colourway suits contemporary interiors, working well as furniture fronts, wardrobe panels, kitchen cabinetry, or feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemma-4-26b-a4b-it"
+  ]
+ },
+ "glazze|MN-868": {
+  "sig": "{\"Code\":\"MN-868\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-868 presents a calm, solid dusty-rose tone with a smooth, uniform surface and a refined gloss finish. Its quiet, contemporary hue lends a soft warmth to interiors, pairing well with neutral palettes. Suitable for furniture fronts, wardrobe doors, kitchen cabinetry and wall panelling, it adds a discreet sense of depth to modern spaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "glazze|MN-869": {
+  "sig": "{\"Code\":\"MN-869\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "This Glazze acrylic sheet offers a calm, muted seafoam-teal tone with a smooth, gently reflective surface and no discernible pattern. The understated colour lends a serene, contemporary feel, suiting furniture fronts, wardrobe panels, kitchen cabinetry and feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemma-4-26b-a4b-it"
+  ]
+ },
+ "glazze|MN-875": {
+  "sig": "{\"Code\":\"MN-875\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Glazze in soft mint green presents a clean, light-toned surface with a gentle glossy sheen. Its calm pastel hue lends a fresh, modern note to interiors. It suits furniture fronts, wardrobes, kitchen cabinetry, and wall panelling where a smooth, refined finish is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "glazze|MN-876": {
+  "sig": "{\"Code\":\"MN-876\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Glazze MN-876 presents a warm, neutral beige tone with a smooth, even surface and a soft gloss sheen. Its understated colourway lends a calm, contemporary feel, pairing well with both light and darker materials. Ideal for furniture fronts, wardrobes, kitchen cabinetry and wall panelling in refined interior schemes.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "glazze|MN-880": {
+  "sig": "{\"Code\":\"MN-880\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "A deep slate-grey with a smooth, reflective gloss surface, this acrylic sheet brings a quiet, contemporary edge to modern interiors. Its uniform solid colour pairs well with light wood and metal accents. Ideal for wardrobes, kitchen fronts, furniture casings and feature wall panelling, it lends a refined, minimalist finish.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "glazze|MN-881": {
+  "sig": "{\"Code\":\"MN-881\",\"Range\":\"Glazze 1.5 mm acrylic sheets\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code MN-881 from the Glazze range of 1.5 mm acrylic gloss sheets presents a calm, solid cream tone with a smooth, light-catching surface. Its understated finish brings clean, contemporary warmth to wardrobes, kitchen fronts, furniture and wall panelling. Suited to modern interiors seeking a refined, uniform look.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
  }
 }
