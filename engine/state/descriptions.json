@@ -2832,5 +2832,93 @@
    "google/gemini-3.6-flash",
    "agnes/agnes-2.5-flash"
   ]
+ },
+ "flex|MN-433": {
+  "sig": "{\"Code\":\"MN-433\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-433 flexible louvers from the Flex range feature a rich, deep brown woodgrain with a beautifully textured, fluted vertical pattern. This sophisticated surface brings warmth and tactile interest to premium interior spaces. It is highly suited for application on feature wall panelling, wardrobes, custom furniture, and kitchen cabinetry.",
+  "models": [
+   "google/gemini-robotics-er-2-preview",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "flex|MN-442": {
+  "sig": "{\"Code\":\"MN-442\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-442 in the Flex range brings a warm, medium-brown timber grain to interior surfaces, with slender parallel louvers that curve gently along the profile. The soft brown tones and rhythmic slat lines lend a calm, natural texture suited to wardrobes, kitchen fronts, furniture fronts, and decorative wall panelling. It reads quietly in modern or traditional settings, adding depth without overpowering the room.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "flex|MN-448": {
+  "sig": "{\"Code\":\"MN-448\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-448 louvers from the Flex flexible louvers range feature a warm brown finish with a subtle marble-like pattern. These decorative fluted panels are well-suited for enhancing interior walls, architectural features, and custom furniture surfaces.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "carbon-charcoal|MN-71": {
+  "sig": "{\"Code\":\"MN-71\",\"Range\":\"Carbon charcoal panels (8 × 2 ft)\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Part of the Carbon charcoal panels range, MN-71 features a rich dark charcoal-brown background contrasted by delicate golden-yellow geometric striping. Its linear pattern brings subtle texture and contemporary elegance to interior spaces. Ideally suited for feature wall panelling, kitchen accents, custom wardrobes, and contemporary furniture designs.",
+  "models": [
+   "google/gemini-3.6-flash",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "flex|MN-451": {
+  "sig": "{\"Code\":\"MN-451\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-451 louvers from the Flex flexible louvers range showcase a dark, charcoal-grey surface featuring delicate, organic white marble veining throughout. These versatile linear panels suit refined interior surfaces, adding sophisticated texture to wall panelling, feature walls, and custom furniture.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "flex|MN-454": {
+  "sig": "{\"Code\":\"MN-454\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-454 from the Flex range presents flexible louvers in a soft cream marble pattern, threaded with warm gold veining. The gently ridged profile adds refined texture to wardrobes, kitchen fronts, furniture and feature wall panelling. A versatile interior surface for layered, contemporary interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.7-flash"
+  ]
+ },
+ "flex|MN-456": {
+  "sig": "{\"Code\":\"MN-456\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-456 from the Flex range presents a soft, pale honey-beige wood finish with a fine vertical grain and gently rounded louver edges. The rhythmic slat pattern lends quiet texture to cabinet fronts, wardrobes, kitchens, and wall panelling, suiting calm, contemporary interiors where light timber tones are preferred.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.7-flash"
+  ]
+ },
+ "flex|MN-458": {
+  "sig": "{\"Code\":\"MN-458\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Flex flexible louver range (MN-458) presents clean, linear fluted lines in calm, understated tones such as soft off-white, muted grey, and delicate blush. The rhythm of the louvers adds subtle depth and movement to a surface. It suits contemporary interiors including wardrobes, kitchens, furniture fronts, and feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "flex|MN-457": {
+  "sig": "{\"Code\":\"MN-457\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Featuring a soft, light-beige stone pattern across rounded flutes, MN-457 from the Flex flexible louvers collection adds subtle elegance and textural depth. Its bendable profile is designed for curved or flat installations, making it an ideal choice for decorative wall panelling, kitchen islands, wardrobes, and custom furniture detailing.",
+  "models": [
+   "google/gemini-flash-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "flex|MN-459": {
+  "sig": "{\"Code\":\"MN-459\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Featuring a smooth, fluted profile in a versatile grey tone, the MN-459 design from the Flex flexible louvers range adds soft dimensional texture to contemporary spaces. Perfectly suited for wrapping curved surfaces, it brings understated elegance to accent wall panelling, columns, bespoke cabinetry, and modern furniture.",
+  "models": [
+   "google/gemini-3.7-flash",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "flex|MN-463": {
+  "sig": "{\"Code\":\"MN-463\",\"Range\":\"Flex flexible louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Mystic Flex MN-463 presents a warm sandy-beige tone with a soft, stone-like surface. The gently rounded vertical slats create a calm, rhythmic pattern that adds understated texture to any space. It suits wardrobe fronts, kitchen cabinetry, furniture, and decorative wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
  }
 }
