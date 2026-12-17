@@ -9710,7 +9710,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Glazze 1.5 mm acrylic sheets",
-  "category": "Acrylic & gloss sheets"
+  "category": "Acrylic & gloss sheets",
+  "description": "Glazze MN-854 presents as a calm, uniform warm taupe with a soft rose-beige undertone and a subtle gloss that catches light evenly. The plain, pattern-free surface lends a quiet, contemporary calm to interiors. It pairs well with wardrobes, kitchen fronts, furniture and wall panelling where a seamless neutral accent is desired."
  },
  {
   "code": "MN-855",
@@ -10534,7 +10535,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Glazze 1.5 mm acrylic sheets",
-  "category": "Acrylic & gloss sheets"
+  "category": "Acrylic & gloss sheets",
+  "description": "Code MN-964 presents a deep, near-black charcoal tone with a uniform, subtly luminous gloss surface and no visible grain or pattern. Its quiet, refined dark quality suits contemporary furniture fronts, wardrobes, kitchen cabinetry and feature wall panelling, lending interiors a sleek, monolithic feel."
  },
  {
   "code": "MN-965",
@@ -10878,7 +10880,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Indygo 1.5 mm acrylic",
-  "category": "Acrylic & gloss sheets"
+  "category": "Acrylic & gloss sheets",
+  "description": "The Indygo 1.5 mm acrylic sheet presents a clean, reflective gloss surface in a solid neutral tone. This acrylic & gloss sheet adds a polished appearance to interior furniture, wardrobes, kitchens, and wall panelling. It provides a smooth visual finish for contemporary living spaces."
  },
  {
   "code": "IN-28508",
@@ -10923,7 +10926,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Indygo 1.5 mm acrylic",
-  "category": "Acrylic & gloss sheets"
+  "category": "Acrylic & gloss sheets",
+  "description": "The Indygo 1.5 mm acrylic sheet, code IN-28509, presents a smooth, muted blue-grey tone with a soft, semi-matte appearance. This acrylic & gloss sheet brings a refined, understated aesthetic to modern interiors. It is well-suited for bespoke furniture, custom wardrobes, contemporary kitchens, and architectural wall panelling."
  },
  {
   "code": "IN-28600",
@@ -11100,7 +11104,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Indygo 1.5 mm acrylic",
-  "category": "Acrylic & gloss sheets"
+  "category": "Acrylic & gloss sheets",
+  "description": "The Indygo IN-80303 acrylic sheet features a soft, muted sage green tone with a refined gloss finish. This versatile surface provides a clean, contemporary aesthetic suitable for bespoke cabinetry, kitchen joinery, wardrobes, and feature wall panelling. Its subtle colour palette brings a calm, sophisticated atmosphere to modern interior spaces."
  },
  {
   "code": "IN-80304",
