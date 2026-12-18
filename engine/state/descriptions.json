@@ -3576,5 +3576,37 @@
    "agnes/agnes-2.5-flash",
    "google/gemini-3.8-flash"
   ]
+ },
+ "indygo|IN-80809": {
+  "sig": "{\"Code\":\"IN-80809\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Indygo 1.5 mm acrylic sheet features a soft, muted blue tone with a smooth, high-gloss finish. This versatile surface is well-suited for contemporary interior applications, including custom cabinetry, wardrobes, kitchen joinery, and decorative wall panelling. Its clean, reflective appearance brings a refined and modern aesthetic to any residential or commercial space.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "indygo|IN-90509": {
+  "sig": "{\"Code\":\"IN-90509\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "A composed neutral grey with a soft taupe undertone, this gloss acrylic sheet offers a smooth, lightly reflective surface that catches the light. Its calm, monolithic appearance lends itself to contemporary kitchens, wardrobes, and furniture fronts, where a clean, seamless look is desired. Equally at home as wall panelling or room dividers, it delivers a quiet, premium finish across the interior.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-flash-lite-latest"
+  ]
+ },
+ "indygo|IN-90600": {
+  "sig": "{\"Code\":\"IN-90600\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "A soft, dusty grey with a fine, even surface and a gentle gloss sheen, this sheet lends calm neutrality to a room. It suits furniture fronts, wardrobes, kitchen cabinetry, and wall panelling, offering a refined, understated look for contemporary interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "indygo|IN-90708": {
+  "sig": "{\"Code\":\"IN-90708\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Indygo 1.5 mm acrylic surface showcases a subtle grey tone featuring an intricate, repeating herringbone pattern with a fine wood grain texture. This design brings refined visual depth to contemporary interiors. It is suited for applications such as feature wall panelling, bespoke furniture, wardrobes, and modern kitchens.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
  }
 }
