@@ -3616,5 +3616,149 @@
    "google/gemma-4-31b-it",
    "google/gemini-3.1-flash-lite"
   ]
+ },
+ "indygo|IN-80905": {
+  "sig": "{\"Code\":\"IN-80905\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Indygo 1.5 mm acrylic sheet in code IN-80905 features a rich, warm brown tone with a polished gloss finish. This acrylic & gloss sheet brings a smooth, reflective surface to contemporary interiors. It is suited for applications such as furniture, wardrobes, kitchens, and wall panelling.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "indygo|IN-90805": {
+  "sig": "{\"Code\":\"IN-90805\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Indygo 1.5 mm acrylic sheet IN-90805 presents a muted grey stone field crossed by a single warm ochre vein, lending a calm, naturalistic tone to each panel. Its quiet mineral texture suits wardrobes, kitchen fronts, furniture and wall panelling where understated, contemporary surfaces are wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3-flash-preview"
+  ]
+ },
+ "indygo|IN-90701": {
+  "sig": "{\"Code\":\"IN-90701\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Indygo presents a warm, reddish-brown wood grain running vertically, with fine tonal variation and a soft sheen across the smooth surface. Its refined, glossy finish lends contemporary warmth to wardrobes, furniture fronts, kitchen panels and wall panelling. Ideal for premium interiors seeking a natural timber look in acrylic.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "luvana|MN-91202": {
+  "sig": "{\"Code\":\"MN-91202\",\"Range\":\"Luvana 9.5 × 1 ft louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 300mm x 6mm\"}",
+  "text": "Luvana MN-91202 presents warm honey-oak louvers separated by slim dark reveals, creating a rhythmic vertical grain pattern with natural knots and soft variation. Its open slatted look lends warmth and depth to wardrobes, kitchens, wall panelling, and statement furniture, working well as a refined feature surface in contemporary and natural interior schemes.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "luvana|MN-91205": {
+  "sig": "{\"Code\":\"MN-91205\",\"Range\":\"Luvana 9.5 × 1 ft louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 300mm x 6mm\"}",
+  "text": "Luvana 9.5 presents warm, reddish-brown wood grain running vertically across slender louvers, separated by deep shadow gaps that add rhythm and depth. The understated finish lends a refined, organic warmth to interiors. It pairs well with wardrobes, kitchens, cabinetry and wall panelling where a tactile, textured surface is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.1-flash-lite"
+  ]
+ },
+ "luvana|MN-91204": {
+  "sig": "{\"Code\":\"MN-91204\",\"Range\":\"Luvana 9.5 × 1 ft louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 300mm x 6mm\"}",
+  "text": "Warm honey-toned oak with a gentle vertical grain and natural knots, set in evenly spaced slats that cast a soft rhythm of shadow and light. The matte surface lends a calm, organic texture that suits wardrobe fronts, kitchen cabinetry, furniture, and statement wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.7-flash"
+  ]
+ },
+ "luvana|MN-91208": {
+  "sig": "{\"Code\":\"MN-91208\",\"Range\":\"Luvana 9.5 × 1 ft louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 300mm x 6mm\"}",
+  "text": "Luvana presents a warm, medium-brown wood grain in a louvered arrangement, with vertical slats set against deep recessed gaps that catch the light. The rich, natural patterning lends a layered, textured depth ideal for premium wardrobes, kitchens, and feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "luvana|MN-91211": {
+  "sig": "{\"Code\":\"MN-91211\",\"Range\":\"Luvana 9.5 × 1 ft louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 300mm x 10mm\"}",
+  "text": "Luvana presents a warm, medium-brown wood tone with a clean vertical slat pattern, lending a calm, natural rhythm to any space. Its understated grain suits feature walls, wall panelling, wardrobes, kitchens and custom furniture, grounding modern interiors in a softly organic palette.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "luvana|MN-91212": {
+  "sig": "{\"Code\":\"MN-91212\",\"Range\":\"Luvana 9.5 × 1 ft louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 300mm x 10mm\"}",
+  "text": "Luvana pairs narrow vertical wood-grain louvers in a warm, deep brown for a layered, linear texture that adds depth and rhythm to a room. The slatted pattern suits contemporary interiors as feature wall panelling, wardrobe and kitchen fronts, or statement furniture faces. Its refined tone brings a natural, architectural presence to modern living spaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "luvana|MN-91210": {
+  "sig": "{\"Code\":\"MN-91210\",\"Range\":\"Luvana 9.5 × 1 ft louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 300mm x 6mm\"}",
+  "text": "Luvana 9.5 × 1 ft louvers present a warm, reddish-brown timber tone with vertical grain lines and gentle knot variation, lending a soft, matte texture. The rhythmic slat pattern brings depth to wall panelling, wardrobe fronts, and kitchen cabinetry, grounding contemporary interiors with natural warmth. Ideal as a statement backdrop in living spaces or fitted furniture.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "luvana|MN-91214": {
+  "sig": "{\"Code\":\"MN-91214\",\"Range\":\"Luvana 9.5 × 1 ft louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 300mm x 10mm\"}",
+  "text": "Luvana presents a warm honey-wood finish with a clean vertical ribbed pattern that lends a contemporary, sculptural rhythm to any surface. The louvers work beautifully as feature wall panelling, wardrobe fronts, kitchen cabinetry, or bespoke furniture. Paired with soft neutrals, the tone brings a calm, premium texture to living spaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-flash-latest"
+  ]
+ },
+ "luvana|MN-91215": {
+  "sig": "{\"Code\":\"MN-91215\",\"Range\":\"Luvana 9.5 × 1 ft louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 300mm x 6mm\"}",
+  "text": "Luvana 9.5 × 1 ft louvers in a warm bronze-brown tone bring quiet vertical rhythm to the room. The slender slats catch the light with soft streaks of sheen, adding subtle texture to wall panelling, wardrobes, and kitchen fronts. Reference MN-91215 suits premium living areas and feature walls where layered depth is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "luvana|MN-91216": {
+  "sig": "{\"Code\":\"MN-91216\",\"Range\":\"Luvana 9.5 × 1 ft louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 300mm x 6mm\"}",
+  "text": "Luvana 9.5 × 1 ft louvers (MN-91216) present a soft mauve-pink louvered surface broken by fine vertical gold lines, lending a warm, linear texture. The restrained palette and metallic detailing suit wall panelling, feature walls, wardrobe and cabinet fronts, and contemporary furniture.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "luvitore|MN-9601": {
+  "sig": "{\"Code\":\"MN-9601\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "Luvitore louvers MN-9601 present a moody, mottled grey-brown field punctuated by fine pale flecks, arranged in narrow vertical slats separated by crisp dark gaps. The stone-like texture and restrained palette lend a grounded, contemporary feel. They suit wardrobe doors, kitchen fronts, and wall panelling where quiet depth is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "luvitore|MN-9602": {
+  "sig": "{\"Code\":\"MN-9602\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "Luvitore MN-9602 pairs crisp vertical louver lines with a soft grey, veined stone pattern, giving a calm, sculptural surface. The matte, mineral tone lends understated luxury to wardrobes, kitchens, and wall panelling, where the fluted relief adds depth without overwhelming the room.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "luvitore|MN-9604": {
+  "sig": "{\"Code\":\"MN-9604\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "Luvitore MN-9604 presents a soft, pale silvery-white surface with vertical fluted louvers and a subtle stucco-like texture. Its understated ridged pattern lends a refined, sculptural quality to interiors. Ideal for wardrobes, kitchens, furniture fronts, and wall panelling where a calm, contemporary look is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "luvitore|MN-9606": {
+  "sig": "{\"Code\":\"MN-9606\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "MN-9606 in the Luvitore louvers range presents a pale, soft off-white tone with a fine vertical fluted profile, casting a quiet linear rhythm across the surface. The understated colour and gentle ribbed texture lend a calm, contemporary feel that suits wardrobe doors, kitchen cabinetry, furniture fronts and feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "luvitore|MN-9607": {
+  "sig": "{\"Code\":\"MN-9607\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "MN-9607 from the Luvitore louvers range presents a serene pale blue-white hue with evenly spaced vertical ridges, lending a calm architectural rhythm. Its clean linear profile pairs well with wardrobes, kitchen cabinetry, furniture fronts and wall panelling, introducing a refined contemporary texture to premium interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
  }
 }
