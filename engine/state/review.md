@@ -149,3 +149,13 @@
 - **error** describe luvana|MN-91213: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
 - **error** describe luvitore|MN-9603: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (timeout ×1). This is a provider-side failure, not a problem with your request. Retry or check pro
 - **error** describe luvitore|MN-9605: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+
+## 2026-12-20 00:26 UTC
+- **error** describe indygo|IN-80901: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **error** describe luvana|MN-91203: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **error** describe luvana|MN-91207: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **error** describe luvana|MN-91209: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (timeout ×1). This is a provider-side failure, not a problem with your request. Retry or check pro
+- **error** describe luvana|MN-91213: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe luvitore|MN-9603: Error: gateway 429: {"error":{"message":"2 keys are paused by provider free limits and come back in about 5 minutes. Add keys from more providers in Keys.","type":"rate_limit_error","code":"rate_limit
+- **error** describe luvitore|MN-9605: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **error** describe luvitore|MN-9608: Error: gateway 429: {"error":{"message":"2 keys are paused by provider free limits and come back in about 8 hours. Add keys from more providers in Keys.","type":"rate_limit_error","code":"rate_limit_e

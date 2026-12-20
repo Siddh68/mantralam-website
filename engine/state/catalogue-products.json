@@ -11584,7 +11584,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Indygo 1.5 mm acrylic",
-  "category": "Acrylic & gloss sheets"
+  "category": "Acrylic & gloss sheets",
+  "description": "This Indygo 1.5 mm acrylic sheet in code IN-80700 offers a refined blue-grey hue with a smooth, glossy surface. The understated colour provides a modern finish for high-end kitchen cabinetry, custom wardrobes, and decorative wall panelling. Its consistent tone and reflective depth are well-suited for contemporary furniture and sophisticated interior environments seeking a clean, polished appearance."
  },
  {
   "code": "IN-80705",
@@ -12410,7 +12411,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Indygo 1.5 mm acrylic",
-  "category": "Acrylic & gloss sheets"
+  "category": "Acrylic & gloss sheets",
+  "description": "The Indygo 1.5 mm acrylic sheet (IN-90806) presents a pale grey stone-like pattern with delicate natural veining and a smooth gloss finish. This sophisticated surface brings a refined aesthetic to modern kitchens, custom wardrobes, and feature wall panelling. It integrates seamlessly into contemporary interior design schemes seeking a clean, marble-inspired look."
  },
  {
   "code": "IN-90901",
@@ -12455,7 +12457,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Indygo 1.5 mm acrylic",
-  "category": "Acrylic & gloss sheets"
+  "category": "Acrylic & gloss sheets",
+  "description": "Indygo 1.5 mm acrylic (IN-90902) presents a soft, misty grey field veined with smoky cloud patterns and struck by branching golden-ochre lines, finished in a gentle gloss that lends the surface a quiet, luminous depth. The restrained palette suits contemporary interiors, working well across wardrobes, kitchen fronts, wall panelling and statement furniture where a calm, mineral-like tone is desired."
  },
  {
   "code": "MN-91201",
@@ -12492,7 +12495,8 @@
   },
   "size": "2900mm x 300mm x 6mm",
   "collectionName": "Luvana 9.5 × 1 ft louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "The Luvana MN-91201 louver features a warm, natural oak woodgrain pattern accented by bold, vertical black channels. This sophisticated design adds depth and texture to interior spaces, making it an ideal choice for feature wall panelling, custom cabinetry, wardrobes, and modern kitchen joinery. Its linear aesthetic brings a refined, architectural element to contemporary residential and commercial interiors."
  },
  {
   "code": "MN-91202",
@@ -12680,7 +12684,8 @@
   },
   "size": "2900mm x 300mm x 6mm",
   "collectionName": "Luvana 9.5 × 1 ft louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "Featuring a rich brown wood-grain appearance, these louvers are defined by a clean, vertical slatted pattern. This refined aesthetic suits premium wall panelling, wardrobes, and custom furniture. It adds a structured, architectural element to kitchens and interior living spaces."
  },
  {
   "code": "MN-91207",
