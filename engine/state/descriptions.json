@@ -3800,5 +3800,173 @@
    "google/gemma-4-31b-it",
    "google/gemini-robotics-er-2-preview"
   ]
+ },
+ "luvana|MN-91203": {
+  "sig": "{\"Code\":\"MN-91203\",\"Range\":\"Luvana 9.5 × 1 ft louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 300mm x 6mm\"}",
+  "text": "Luvana pairs warm honey-toned oak grain with slender vertical slats set against deep charcoal recesses, creating a rhythmic, slatted louver pattern with a natural matte finish. The open, textured surface adds quiet depth and linear movement to interiors. It suits wardrobe fronts, kitchen cabinetry, furniture detailing and feature wall panelling where understated warmth and structure are desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "luvana|MN-91209": {
+  "sig": "{\"Code\":\"MN-91209\",\"Range\":\"Luvana 9.5 × 1 ft louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 300mm x 6mm\"}",
+  "text": "Luvana 9.5 × 1 ft louvers (MN-91209) bring a calm, linear rhythm to interiors with slim pale-grey vertical lines and a soft matte tone. The understated louvered pattern adds depth without overpowering a room, making it a refined choice for wall panelling, wardrobes, kitchens and bespoke furniture. Its neutral character pairs naturally with light woods, stone and modern minimal schemes.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "luvitore|MN-9605": {
+  "sig": "{\"Code\":\"MN-9605\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "MN-9605 presents a clean white surface shaped into soft vertical flutes, with gentle shadow lines that lend quiet depth. Its understated profile suits wardrobe fronts, kitchen cabinetry, and accent wall panelling, adding a calm architectural texture to modern interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "luvitore|MN-9608": {
+  "sig": "{\"Code\":\"MN-9608\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "A crisp white marble surface with soft grey veining, shaped into elegant vertical fluted louvers that cast gentle linear shadows. The clean, rhythmic ribbing lends a refined contemporary character to wardrobes, kitchen cabinetry, and feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "luvitore|MN-9609": {
+  "sig": "{\"Code\":\"MN-9609\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "The Luvitore MN-9609 louver presents a cool blue-grey field defined by crisp vertical ribs and traced with soft white marble veining. Its rhythmic fluting lends a sculptural, contemporary depth, while the understated stone pattern keeps the look refined. It suits wardrobes, kitchen fronts, furniture and feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "luvitore|MN-9610": {
+  "sig": "{\"Code\":\"MN-9610\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "Luvitore louvers in a soft mauve-grey tone carry fine vertical fluting and delicate pale veining across the surface. The rhythm of the grooves adds depth and a refined, sculptural quality that suits wardrobe fronts, kitchen cabinetry and statement wall panelling. Ideal for layered, contemporary interiors where texture meets calm, modern elegance.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "luvitore|MN-9614": {
+  "sig": "{\"Code\":\"MN-9614\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "MN-9614 presents fine vertical louver grooves in a deep, muted brown with soft tonal shifts that catch light along each slat. Its understated rhythm suits contemporary interiors, lending quiet texture to wardrobes, kitchen fronts, furniture faces, and wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "luvitore|MN-9616": {
+  "sig": "{\"Code\":\"MN-9616\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "MN-9616 presents a refined vertical louver pattern in a warm, muted wood tone, its narrow slats lending subtle depth and rhythm to the surface. The linear lines suit contemporary wardrobes, kitchen fronts, and feature wall panelling, while the natural grain adds quiet warmth to furniture and interior accents.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "luvitore|MN-9618": {
+  "sig": "{\"Code\":\"MN-9618\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "Luvitore MN-9618 louver presents a dramatic fluted pattern of deep espresso wood slats interrupted by slender copper-toned vertical lines. The interplay of dark grain and warm metallic accents creates a refined, layered surface that suits wardrobes, kitchen cabinetry, wall panelling and statement furniture. Its linear rhythm adds sculptural depth to premium interior schemes.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "luvitore|MN-9617": {
+  "sig": "{\"Code\":\"MN-9617\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "The MN-9617 louver presents a cool grey, stone-veined surface interrupted by slender warm metallic stripes, lending a refined, contemporary rhythm to each panel. Its calm, mineral tone pairs gracefully with natural wood, matte finishes, and sculptural forms. Ideal for wardrobe fronts, kitchen cabinetry, feature wall panelling, and bespoke furniture, it lends a quietly luxurious edge to premium interior spaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "luvitore|MN-9619": {
+  "sig": "{\"Code\":\"MN-9619\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "MN-9619 brings a serene, modern mood with vertical slats finished in a soft blue-grey marble vein, separated by slender bronze lines. The louvered rhythm adds depth and movement, lending a refined, architectural quality to interiors. Ideal for wardrobes, kitchen fronts, feature wall panelling and statement furniture.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "luvitore|MN-9621": {
+  "sig": "{\"Code\":\"MN-9621\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "MN-9621 presents a vertical fluted pattern in a warm metallic taupe, its fine linear ridges casting soft shadow and a gentle sheen across the surface. The understated greige tone and rhythmic grooves lend quiet texture to wardrobes, kitchen fronts, and feature wall panelling, anchoring premium interiors with refined, contemporary lines.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "luvitore|MN-9622": {
+  "sig": "{\"Code\":\"MN-9622\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "MN-9622 from the Luvitore louver range pairs a cool silvery-gray field with delicate stone-like veining, shaped into crisp vertical louver lines for a calm, architectural texture. Its understated metallic-tinged surface lends a contemporary edge, suiting wardrobes, kitchen fronts, furniture and wall panelling in refined interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "luvitore|MN-9623": {
+  "sig": "{\"Code\":\"MN-9623\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "MN-9623 presents a soft, silvery-sage palette with a fine brushed grain, shaped into elegant vertical louvers that catch the light in gentle ridges. Its cool, understated tone and rhythmic fluting lend a refined, modern calm to wardrobes, kitchen fronts, and feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-flash-lite-latest"
+  ]
+ },
+ "luvitore|MN-9625": {
+  "sig": "{\"Code\":\"MN-9625\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-9625 presents a composed field of vertical louver slats in a warm taupe wood tone, each profile separated by a fine dark channel that adds gentle linear rhythm. The understated grain and soft, low-sheen surface lend a calm, tailored character to wardrobes, kitchen fronts, and wall panelling. It suits contemporary interiors where clean lines and quiet texture are prized.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "luvitore|MN-9624": {
+  "sig": "{\"Code\":\"MN-9624\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "The Luvitore louver in MN-9624 presents a crisp white field threaded with soft grey marble veining, set within a rhythmic fluted groove profile. Its clean architectural lines lend a refined, sculptural quality that suits wardrobe doors, kitchen cabinetry, and statement wall panelling. The understated stone-look elevates both contemporary and classic interior schemes.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "luvitore|MN-9627": {
+  "sig": "{\"Code\":\"MN-9627\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "MN-9627 presents a warm caramel-honey wood tone with a fine vertical grain, framed by narrow recessed louver grooves and deep shadow lines that add quiet depth. The matte louvered face lends a refined, tactile texture ideal for wardrobes, kitchen cabinetry, and statement wall panelling. It suits contemporary and natural interiors seeking understated luxury.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "luvitore|MN-9626": {
+  "sig": "{\"Code\":\"MN-9626\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-9626 brings a light, warm oak grain to the Luvitore louvers range, with slender vertical slats separated by fine shadow lines that add quiet depth and rhythm. Its understated tone suits contemporary interiors, lending a linear, airy texture to wardrobes, kitchens, furniture fronts and wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "luvitore|MN-9628": {
+  "sig": "{\"Code\":\"MN-9628\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-9628 from the Luvitore louver range presents a warm brown wood-grain surface with vertical ridged slats framed by deep recessed grooves, finished in a soft matte tone. Its rhythmic texture brings quiet depth to wardrobes, kitchen fronts, wall panelling, and statement furniture pieces, lending refined warmth to premium interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "luvitore|MN-9629": {
+  "sig": "{\"Code\":\"MN-9629\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-9629 presents a soft, muted louver in a warm mauve-brown tone, its vertical flutes interrupted by slender cream inlays that add a refined contrast. The matte surface lends a quiet, tactile depth, ideal for wardrobes, kitchen fronts, and accent wall panelling. A composed choice for furniture and interior surfaces seeking understated luxury.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "luvitore|MN-9630": {
+  "sig": "{\"Code\":\"MN-9630\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 6 inch\"}",
+  "text": "Mystic MN-9630 presents a refined louvered profile in muted earthy tones, where soft taupe and warm grey vertical lines carry a subtle wood-grain texture. Its understated rhythm and neutral palette lend quiet, contemporary depth to wardrobes, kitchen fronts, furniture, and wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
  }
 }
