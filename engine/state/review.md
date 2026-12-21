@@ -170,3 +170,11 @@
 - **error** describe luvitore|MN-9613: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
 - **error** describe luvitore|MN-9615: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
 - **error** describe luvitore|MN-9620: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+
+## 2026-12-21 01:15 UTC
+- **error** describe indygo|IN-80901: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe luvana|MN-91207: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe luvitore|MN-9613: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **error** describe lystra|MN-938: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **description** Mantra Lam laminates 1335: No description passed the fact checks; the plain catalogue text is shown
+- **description** Mantra Lam laminates 1336: No description passed the fact checks; the plain catalogue text is shown
