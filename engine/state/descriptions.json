@@ -4170,5 +4170,61 @@
    "agnes/agnes-2.5-flash",
    "google/gemini-3.5-flash"
   ]
+ },
+ "indygo|IN-80901": {
+  "sig": "{\"Code\":\"IN-80901\",\"Range\":\"Indygo 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Indygo 1.5 mm acrylic sheet features a smooth, solid grey-brown tone with a subtle glossy reflection. This sleek surface offers a refined aesthetic suitable for contemporary interior applications such as kitchens, wardrobes, and furniture doors.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "lystra|MN-938": {
+  "sig": "{\"Code\":\"MN-938\",\"Range\":\"Lystra 8 × 4 ft backlit panels\",\"Category\":\"Alabaster & backlit\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"8ft x 4ft\"}",
+  "text": "The MN-938 panel from the Lystra range features a mesmerizing fluid pattern of swirling blues, vibrant purples, and whites. These 8ft x 4ft backlit panels are ideal for dramatic wall panelling, custom furniture, and kitchen features. When illuminated, they cast a captivating glow that enhances contemporary wardrobes and modern living spaces.",
+  "models": [
+   "google/gemini-robotics-er-2-preview",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "mantralam-laminates|6037": {
+  "sig": "{\"Code\":\"6037\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Hoar I Cypress\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code 6037 from the Mantra Lam laminates range features the warm, wood-grain appearance of Hoar I Cypress. This decorative laminate showcases natural-toned brown hues with flowing grain patterns. It is well-suited for interior surfaces such as bespoke furniture, custom wardrobes, and feature wall panelling.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "mantralam-laminates|6038": {
+  "sig": "{\"Code\":\"6038\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Hoar Cypress\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Hoar Cypress presents a softly muted brown wash with a fine horizontal grain, its tone shifting gently from pale tan to deeper umber across the panel. The understated, matte-looking surface lends a calm, natural feel well suited to wardrobes, kitchens, furniture and wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "mantralam-laminates|6041": {
+  "sig": "{\"Code\":\"6041\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Mts Ogile Chestnut\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code 6041 Mantra Lam laminate in Mts Ogile Chestnut features a rich woodgrain pattern with organic knots and warm brown tones. This surface brings natural warmth to custom furniture, wardrobes, kitchens, and architectural wall panelling.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "mantralam-laminates|6042": {
+  "sig": "{\"Code\":\"6042\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Mts Ogile Chestnut\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code 6042 from the Mantra Lam laminates range features the Mts Ogile Chestnut colour, showcasing a warm golden-brown wood grain with prominent knots and natural organic patterns. This laminate brings a rustic timber aesthetic to interior applications such as furniture, wardrobes, kitchens, and wall panelling. The detailed wood character creates a natural focal point for sophisticated residential and commercial spaces.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "mantralam-laminates|6052": {
+  "sig": "{\"Code\":\"6052\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Mts Downy\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Mts Downy presents a deep, warm brown wood tone with fine vertical grain and soft streaking, lending a calm, organic texture to any interior. The understated pattern suits contemporary wardrobes, kitchen cabinetry, and wall panelling, while also grounding furniture surfaces in quiet, earthy warmth.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
  }
 }

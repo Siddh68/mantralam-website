@@ -11929,7 +11929,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Indygo 1.5 mm acrylic",
-  "category": "Acrylic & gloss sheets"
+  "category": "Acrylic & gloss sheets",
+  "description": "The Indygo 1.5 mm acrylic sheet features a smooth, solid grey-brown tone with a subtle glossy reflection. This sleek surface offers a refined aesthetic suitable for contemporary interior applications such as kitchens, wardrobes, and furniture doors."
  },
  {
   "code": "IN-80902",
@@ -14433,7 +14434,8 @@
    "drive": "1wG7a68jAKTtNJUwZ2UY5UcXMVSvcOP1g"
   },
   "collectionName": "Lystra 8 × 4 ft backlit panels",
-  "category": "Alabaster & backlit"
+  "category": "Alabaster & backlit",
+  "description": "The MN-938 panel from the Lystra range features a mesmerizing fluid pattern of swirling blues, vibrant purples, and whites. These 8ft x 4ft backlit panels are ideal for dramatic wall panelling, custom furniture, and kitchen features. When illuminated, they cast a captivating glow that enhances contemporary wardrobes and modern living spaces."
  },
  {
   "code": "MN-939",
@@ -14966,7 +14968,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Code 6037 from the Mantra Lam laminates range features the warm, wood-grain appearance of Hoar I Cypress. This decorative laminate showcases natural-toned brown hues with flowing grain patterns. It is well-suited for interior surfaces such as bespoke furniture, custom wardrobes, and feature wall panelling."
  },
  {
   "code": "6038",
@@ -14989,7 +14992,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Hoar Cypress presents a softly muted brown wash with a fine horizontal grain, its tone shifting gently from pale tan to deeper umber across the panel. The understated, matte-looking surface lends a calm, natural feel well suited to wardrobes, kitchens, furniture and wall panelling."
  },
  {
   "code": "6039",
@@ -15073,7 +15077,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Code 6041 Mantra Lam laminate in Mts Ogile Chestnut features a rich woodgrain pattern with organic knots and warm brown tones. This surface brings natural warmth to custom furniture, wardrobes, kitchens, and architectural wall panelling."
  },
  {
   "code": "6042",
@@ -15101,7 +15106,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Code 6042 from the Mantra Lam laminates range features the Mts Ogile Chestnut colour, showcasing a warm golden-brown wood grain with prominent knots and natural organic patterns. This laminate brings a rustic timber aesthetic to interior applications such as furniture, wardrobes, kitchens, and wall panelling. The detailed wood character creates a natural focal point for sophisticated residential and commercial spaces."
  },
  {
   "code": "6043",
@@ -15224,7 +15230,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Mts Downy presents a deep, warm brown wood tone with fine vertical grain and soft streaking, lending a calm, organic texture to any interior. The understated pattern suits contemporary wardrobes, kitchen cabinetry, and wall panelling, while also grounding furniture surfaces in quiet, earthy warmth."
  },
  {
   "code": "6059",
