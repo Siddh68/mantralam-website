@@ -193,3 +193,13 @@
 - **error** describe mantralam-laminates|6063: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
 - **error** describe mantralam-laminates|6064: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
 - **error** describe mantralam-laminates|6065: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+
+## 2026-12-22 03:42 UTC
+- **error** describe mantralam-laminates|6039: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **error** describe mantralam-laminates|6069: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (timeout ×1). This is a provider-side failure, not a problem with your request. Retry or check pro
+- **error** describe mantralam-laminates|6081: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **description** Mantra Lam laminates 6083: No description passed the fact checks; the plain catalogue text is shown
+- **error** describe mantralam-laminates|6084: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **error** describe mantralam-laminates|6086: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **error** describe mantralam-laminates|6088: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe mantralam-laminates|6087: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch

@@ -4226,5 +4226,186 @@
    "agnes/agnes-2.5-flash",
    "google/gemini-robotics-er-2-preview"
   ]
+ },
+ "luvana|MN-91207": {
+  "sig": "{\"Code\":\"MN-91207\",\"Range\":\"Luvana 9.5 × 1 ft louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 300mm x 6mm\"}",
+  "text": "The Luvana MN-91207 louvers feature a rich, warm wood grain pattern contrasted by deep, vertical channels. This linear aesthetic provides a sophisticated texture suitable for modern wall panelling, bespoke cabinetry, and wardrobe detailing. These panels offer a refined, architectural element that integrates seamlessly into contemporary kitchen designs and interior feature walls.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "luvitore|MN-9613": {
+  "sig": "{\"Code\":\"MN-9613\",\"Range\":\"Luvitore louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Featuring a light natural wood tone, the MN-9613 Luvitore louvers bring a refined, textured look to modern interiors. This elegant panelling features linear fluted detailing that is perfect for creating striking feature walls, accentuating wardrobes, or upgrading furniture and kitchens. Its organic appearance seamlessly complements a variety of contemporary design styles.",
+  "models": [
+   "google/gemini-robotics-er-2-preview",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "mantralam-laminates|6005": {
+  "sig": "{\"Code\":\"6005\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Asr I Cypress\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Mantra Lam laminate in Asr I Cypress features a rich brown woodgrain pattern with visible knots and linear vertical grains. This surface is well-suited for custom furniture, wardrobes, kitchens, and decorative wall panelling. It brings a natural wooden aesthetic to interior spaces.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "mantralam-laminates|6040": {
+  "sig": "{\"Code\":\"6040\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Hgl Alhamar Wood\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Mantra Lam laminate in Hgl Alhamar Wood features a refined, light-toned timber grain with subtle vertical textures and soft beige hues. This elegant surface is well-suited for contemporary interior applications, including bespoke cabinetry, wardrobes, and kitchen fronts. Its natural wood-inspired pattern provides a sophisticated finish for wall panelling and premium furniture pieces throughout residential or commercial spaces.",
+  "models": [
+   "google/gemini-3-flash-preview",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "mantralam-laminates|6043": {
+  "sig": "{\"Code\":\"6043\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Okz Boston\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Mantra Lam laminate in Okz Boston (6043) showcases a rich, deep brown wood grain pattern with a natural, sophisticated texture. This elegant surface is ideal for adding warmth to modern kitchens, custom wardrobes, and premium furniture. It is also perfect for creating striking feature walls and panelling in upscale residential interiors.",
+  "models": [
+   "google/gemini-robotics-er-2-preview",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "mantralam-laminates|6049": {
+  "sig": "{\"Code\":\"6049\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Hgl Carrara Marble\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Hgl Carrara Marble presents a soft, muted grey field crossed by delicate, cloudy white veining and faint darker mineral streaks. Its understated stone aesthetic lends calm depth to modern interiors, suiting wardrobes, kitchen fronts, wall panelling and custom furniture where a refined, neutral surface is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-flash-latest"
+  ]
+ },
+ "mantralam-laminates|6006": {
+  "sig": "{\"Code\":\"6006\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Sf I Cypress\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code 6006 from the Mantra Lam range presents a warm cypress wood grain in soft, natural browns, with a gentle vertical grain and subtle tonal variation across the surface. Its understated timber character lends a calm, organic feel to interiors. It suits wardrobes, furniture, kitchens, and wall panelling where a refined wood aesthetic is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.7-flash"
+  ]
+ },
+ "mantralam-laminates|6059": {
+  "sig": "{\"Code\":\"6059\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Mantra Lam laminate 6059 presents a warm, medium brown woodgrain with a soft vertical grain and gentle tonal shifts, offering a natural timber appearance. Its understated pattern suits wardrobes, kitchen fronts, and furniture, while its even surface lends itself to wall panelling. The matte finish delivers a calm, contemporary look for residential interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "mantralam-laminates|6061": {
+  "sig": "{\"Code\":\"6061\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Pij Jarrah\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Pij Jarrah brings a warm, reddish-brown timber tone to the Mantra Lam range, with fine vertical grain and a soft knot detail for a natural, organic feel. Its rich woodgrain suits wardrobes, wall panelling, kitchens and furniture where a calm, earthy character is wanted. Code 6061.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "mantralam-laminates|6064": {
+  "sig": "{\"Code\":\"6064\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Sct Spanish Cedar\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Spanish Cedar brings a warm, golden-brown tone to the Mantra Lam laminate range, with a fine vertical grain and subtle natural knots. Its refined cedar character suits wardrobes, kitchen fronts, furniture and wall panelling, lending calm natural depth to both contemporary and traditional interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.1-flash-lite"
+  ]
+ },
+ "mantralam-laminates|6065": {
+  "sig": "{\"Code\":\"6065\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Mts Dried Timber\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Mts Dried Timber presents a warm, medium-brown wood appearance with fine vertical grain and subtle cathedral patterns, delivering a calm, natural texture. Its understated matte finish suits contemporary interiors, working well in kitchens, wardrobes, furniture, and wall panelling where a soft timber tone adds quiet warmth.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.1-flash-lite"
+  ]
+ },
+ "mantralam-laminates|6063": {
+  "sig": "{\"Code\":\"6063\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Okb Satine\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Okb Satine from the Mantra Lam range brings a warm, medium-brown wood grain with fine vertical striations and an occasional soft knot, finished in a gentle satin sheen. Its understated tonal variation suits wardrobe doors, kitchen fronts, and wall panelling, lending quiet depth to furniture and shelving in a premium interior.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "mantralam-laminates|6067": {
+  "sig": "{\"Code\":\"6067\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Mts Canyon Wood\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Mts Canyon Wood presents a warm, medium-brown grain with slender vertical streaks and soft, irregular darker veining that lend the surface a naturally weathered character. Its quiet, even tone makes a refined accent for wardrobes, furniture, kitchen fronts and wall panelling. Within the Mantra Lam collection (code 6067), this laminate brings understated, organic warmth to contemporary interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "mantralam-laminates|6068": {
+  "sig": "{\"Code\":\"6068\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Orb Canyon Wood\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Orb Canyon Wood presents a pale, sun-washed grain with fine vertical streaks and soft tonal shifts across a warm cream base. Its understated, natural texture suits wardrobes, kitchens, furniture and wall panelling where a calm, light wood look is wanted. Code 6068 in the Mantra Lam range.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-flash-latest"
+  ]
+ },
+ "mantralam-laminates|6070": {
+  "sig": "{\"Code\":\"6070\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Pu Banglay\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Pu Banglay presents a warm brown timber grain, streaked with deeper umber lines and a soft golden undertone, evoking a rich natural wood surface. Its understated, organic texture suits wardrobes, cabinets, kitchen fronts and wall panelling, lending calm residential warmth to modern interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "mantralam-laminates|6071": {
+  "sig": "{\"Code\":\"6071\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Rkg I Marbelo\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Rkg I Marbelo presents a warm cream canvas veined with soft honey-gold streaks that drift diagonally across the surface, evoking a gentle natural marble flow. Its understated warmth lends an elegant, organic note to kitchen cabinetry, wardrobes, furniture and wall panelling. The refined marbled look pairs well with light interiors seeking a calm, premium finish.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "mantralam-laminates|6075": {
+  "sig": "{\"Code\":\"6075\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Fbc I Khadim\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Mantra Lam's Fbc I Khadim presents a soft, cool grey surface with a fine woven crosshatch texture, lending a tactile, textile-inspired depth. Its understated tonal variation and matte finish lend calm, contemporary character to wardrobes, kitchens, and wall panelling, as well as cabinet fronts and shelving. The muted palette pairs effortlessly with light woods and neutral tones for refined interior surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "mantralam-laminates|6076": {
+  "sig": "{\"Code\":\"6076\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Fac I Khadim\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Fac I Khadim from the Mantra Lam range presents a warm, understated hue that lends quiet depth to any interior scheme. Its balanced tone pairs naturally with wood accents and neutral palettes, suiting wardrobes, kitchen fronts, wall panelling, and decorative furniture. An ideal laminate for premium residential and commercial spaces where restrained character is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "groq/qwen/qwen3.8-27b"
+  ]
+ },
+ "mantralam-laminates|6083": {
+  "sig": "{\"Code\":\"6083\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Stn I Bianco\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null,
+  "failed": true
+ },
+ "mantralam-laminates|6082": {
+  "sig": "{\"Code\":\"6082\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Stn Oasis\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Stn Oasis presents a soft, muted grey surface with delicate natural veining and a finely textured, stone-like appearance. Its quiet, organic pattern lends a calm, contemporary feel to interiors. Suitable for wardrobes, kitchen units, wall panelling and furniture, it brings an understated mineral depth to living spaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "mantralam-laminates|6085": {
+  "sig": "{\"Code\":\"6085\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Rkg Calacatta\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Rkg Calacatta from the Mantra Lam laminate range brings a refined marble-look to interiors, pairing a warm off-white field with delicate grey veining that drifts across the surface in natural, organic lines. Its understated matte character suits contemporary kitchens, wardrobes, and built-in furniture, while the quiet pattern also lends a clean, architectural finish to wall panelling and feature surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "mantralam-laminates|6089": {
+  "sig": "{\"Code\":\"6089\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Nds Irish Magas\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Nds Irish Magas presents a softly washed grey-brown timber grain, with fine vertical streaks and gentle tonal variation that reads calm and contemporary. Its muted, natural surface suits wardrobes, kitchens, furniture and wall panelling, lending understated warmth to modern interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "mantralam-laminates|6090": {
+  "sig": "{\"Code\":\"6090\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Nds Dark Walnut\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Mantra Lam 6090 dark walnut laminate showcases a deep, rich brown with subtle grain detailing, creating a sophisticated, warm backdrop. Its elegant tone complements contemporary furniture, wardrobes, kitchen cabinetry, and wall paneling, adding depth and refinement to any interior.",
+  "models": [
+   "groq/openai/gpt-oss-20b",
+   "agnes/agnes-3.0-flash"
+  ]
  }
 }
