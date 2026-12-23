@@ -232,3 +232,9 @@
 - **error** describe mantralam-laminates|6157: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
 - **error** describe mantralam-laminates|6159: Error: gateway 429: {"error":{"message":"2 keys are paused by provider free limits, and the first comes back in about 4 minutes. Add keys from more providers in Keys.","type":"rate_limit_error","code"
 - **error** describe mantralam-laminates|6161: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+
+## 2026-12-23 17:25 UTC
+- **error** describe mantralam-laminates|6039: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe mantralam-laminates|6088: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe mantralam-laminates|6150: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (timeout ×1). This is a provider-side failure, not a problem with your request. Retry or check pro
+- **description** Mantra Lam laminates 6214: No description passed the fact checks; the plain catalogue text is shown
