@@ -238,3 +238,7 @@
 - **error** describe mantralam-laminates|6088: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
 - **error** describe mantralam-laminates|6150: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (timeout ×1). This is a provider-side failure, not a problem with your request. Retry or check pro
 - **description** Mantra Lam laminates 6214: No description passed the fact checks; the plain catalogue text is shown
+
+## 2026-12-24 17:11 UTC
+- **error** describe mantralam-laminates|8013: Error: gateway 422: {"error":{"message":"This request needs structured JSON output, but none of your available providers support it. Add keys from more providers in Keys.","type":"invalid_request_erro
+- **error** describe mantralam-laminates|8023: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
