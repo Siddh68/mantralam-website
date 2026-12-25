@@ -18777,7 +18777,8 @@
   "colour": "Dyed Oak",
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Dyed Oak from the Mantra Lam collection presents a deep, charcoal-tinged wood grain with a calm, linear texture that reads as contemporary and restrained. Its subdued tone lends itself to furniture, wardrobes, kitchens and wall panelling where a quiet, modern backdrop is wanted. A versatile laminate for interiors seeking understatement."
  },
  {
   "code": "8080",
@@ -18902,7 +18903,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Code 8086 Moak I Strobus from the Mantra Lam laminates collection features a natural woodgrain pattern with a warm, light brown coloration. This subtle linear design provides an understated aesthetic suitable for interior wall panelling, bespoke furniture, and custom wardrobes."
  },
  {
   "code": "8087",
@@ -19398,7 +19400,8 @@
   "colour": "Hgl Irepose Grey",
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Hgl Irepose Grey from Mantra Lam laminates offers a versatile interior finish. Its neutral tone pairs well with modern or minimalist designs. Ideal for wardrobes, kitchens, and wall panelling."
  },
  {
   "code": "8200",
@@ -19421,7 +19424,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "The Mantra Lam laminate in Wvn Wood (Code: 8200) features a warm, light timber aesthetic defined by gentle vertical grain lines and natural wood tones. Its clean, understated look makes it a refined choice for custom furniture, wardrobes, kitchen cabinetry, and feature wall panelling."
  },
  {
   "code": "8202",
@@ -19445,7 +19449,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Aoak Mantra Lam laminates offer a refined oak-inspired look with subtle, natural grain patterns. Ideal for premium interiors, this finish brings warm, elegant texture to wardrobes, kitchens, and wall panelling. It provides a sophisticated, cohesive aesthetic for high-end furniture and interior surfaces."
  },
  {
   "code": "8203",
@@ -19463,7 +19468,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Featuring rich brown tones and elegant vertical woodgrain detailing, Hgl Cairo Oak from the Mantra Lam laminates collection (Code: 8203) offers a refined timber-look aesthetic. This versatile laminate brings natural warmth to bespoke cabinetry, wardrobes, kitchen fronts, and feature wall panelling in modern residential and commercial interiors."
  },
  {
   "code": "8206",
@@ -19491,7 +19497,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Arctic Blue presents a calm, muted blue-green tone with a smooth, uniform appearance. Its cool, understated hue lends a serene quality to contemporary interiors, suiting wardrobes, kitchen fronts, furniture and wall panelling alike for a refined, cohesive look."
  },
  {
   "code": "8207",
@@ -19534,7 +19541,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Flt Marine presents as a calm, even marine teal with a solid, uniform surface free of grain or pattern. Its understated hue brings a quiet, coastal depth to interiors, suiting furniture fronts, wardrobes, kitchen units, and wall panelling where a seamless, contemporary look is wanted."
  },
  {
   "code": "8208",
@@ -19562,7 +19570,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Cambridge Sqjas presents a warm, earthy clay tone with a uniform, subtly matte surface that lends interiors a grounded, contemporary calm. Its clean, single-colour character works beautifully on wardrobe fronts, kitchen cabinetry, furniture and feature wall panelling. The understated hue pairs well with natural timbers and neutral textiles for a refined, lived-in finish."
  },
  {
   "code": "8209",
@@ -19585,7 +19594,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Smooth Grey (code 8209) from Mantra Lam delivers a clean, even tone that reads as a calm, modern neutral across the surface. Its understated character suits contemporary furniture, wardrobes, kitchens and feature wall panelling alike. A versatile choice for interiors seeking a refined, monolithic look without busy patterning."
  },
  {
   "code": "8210",
@@ -19678,7 +19688,8 @@
    "crop": "catalogue/mantralam-laminates/fb-8392.webp"
   },
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Featuring a neutral beige tone, FB-8392 from the Mantra Lam laminates collection showcases a subtle fabric-inspired pattern with delicate, wavy cross-hatching. Its refined textile look brings soft visual texture to interior surfaces. Ideal for bespoke furniture, wardrobe doors, kitchen cabinetry, and feature wall panelling, this laminate elevates contemporary spaces."
  },
  {
   "code": "MB-8393",
@@ -19710,7 +19721,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "MB-8393 from the Mantra Lam range presents a soft ivory-white marble surface veined with gentle grey streaks, lending a refined stone character. Its understated pattern suits contemporary kitchens, wardrobes, and wall panelling, as well as fine furniture where a calm, light-filled finish is desired."
  },
  {
   "code": "MB-8394",
@@ -19774,7 +19786,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "From the Mantra Lam laminates collection, MB-8395 showcases a delicate, pale grey stone-inspired look with gentle tonal variations and subtle organic veining. This refined, neutral surface brings a clean and calming aesthetic to modern interiors. It is well suited for bespoke cabinetry, wardrobes, kitchen accents, and decorative wall panelling."
  },
  {
   "code": "MB-8396",
@@ -19928,7 +19941,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Mantra Lam ML-8319 presents a pale, off-white surface with a fine, evenly woven texture that reads as a quiet, tactile grid. Its soft neutral tone lends itself to kitchens, wardrobes, furniture, and wall panelling, where a calm, minimal backdrop is desired. The understated pattern adds gentle depth without competing with the surrounding scheme."
  },
  {
   "code": "ML-8320",
@@ -19965,7 +19979,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "A soft, sandy-beige weave with fine crosshatched threads lends a quiet, textile-like texture to this laminate. The calm, neutral tone suits understated interiors, working well on wardrobes, wall panelling, or cabinetry where a natural, unfussy surface is wanted. It pairs easily with light woods and minimalist furnishings."
  },
  {
   "code": "ML-8321",
@@ -19997,7 +20012,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "ML-8321 from the Mantra Lam range presents a soft, light neutral surface with a subtle woven texture, evoking fine natural linen or basketweave. Its understated cream tones and gentle pattern lend a calm, organic character, suiting furniture, wardrobes, kitchens, and wall panelling in contemporary interiors."
  },
  {
   "code": "ML-8356",
@@ -20039,7 +20055,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Code ML-8356 from the Mantra Lam range presents a soft off-white surface detailed with a fine, woven-like grid pattern that lends a quietly tactile, textile-inspired look. This understated neutral tone pairs well with both warm and cool palettes, suiting kitchen fronts, wardrobes, furniture, and wall panelling in contemporary or transitional interiors."
  },
  {
   "code": "ML-8357",
@@ -20076,7 +20093,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "ML-8357 from the Mantra Lam range presents a soft, light-grey surface with a fine flax-inspired weave and gentle vertical striations. Its quiet, matte character lends a calm, textile-like depth to wardrobes, wall panelling, and kitchen cabinetry. A restrained accent that pairs well with contemporary and minimalist interiors."
  },
  {
   "code": "ML-8378",
@@ -20118,7 +20136,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "A pale, neutral tone with a soft off-white ground, overlaid by a fine, evenly spaced open-mesh pattern that lends quiet texture to the surface. Its understated, woven-like grid brings a calm, contemporary rhythm to interiors. Suited to wall panelling, wardrobes, cabinet fronts and furniture, where a light, tactile backdrop is desired."
  },
  {
   "code": "ML-8381",
@@ -20203,7 +20222,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "ML-8383 from the Mantra Lam range offers a calm, light neutral tone with a fine woven texture that reads softly across the surface. Its understated, tactile pattern lends a warm, natural character to wardrobes, built-in furniture, and wall panelling. Equally at home in kitchens and bedrooms, this laminate brings quiet, refined depth to contemporary interiors."
  },
  {
   "code": "ML-8384",
@@ -20245,7 +20265,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "ML-8384 from the Mantra Lam laminate range presents a softly textured, woven appearance in a muted palette of soft grey and warm taupe tones. Its understated, tactile surface adds quiet depth without overwhelming a space. It suits wardrobes, built-in furniture, wall panelling and kitchen cabinetry seeking a refined, contemporary finish."
  },
  {
   "code": "MN-104061",
