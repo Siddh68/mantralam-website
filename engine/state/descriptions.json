@@ -5510,5 +5510,45 @@
    "agnes/agnes-2.5-flash",
    "google/gemini-3.6-flash"
   ]
+ },
+ "mantralam-laminates|8085": {
+  "sig": "{\"Code\":\"8085\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Moak Strobus\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Moak Strobus presents a warm honey-toned wood grain with fine vertical striations and soft, understated knotting, giving the surface a calm, natural rhythm. Its gentle warmth suits both contemporary and classic interiors alike, lending depth to wardrobes, kitchens, furniture fronts and feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "mantralam-laminates|8193": {
+  "sig": "{\"Code\":\"8193\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Hgl\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Featuring a smooth, solid beige tone, this laminate from the Mantra Lam laminates range (Code 8193) provides a refined, minimalist aesthetic. Its warm neutral palette makes it a versatile choice for kitchen cabinetry, wardrobes, bespoke furniture, and decorative wall panelling. It brings a clean, understated look to contemporary interior spaces.",
+  "models": [
+   "google/gemini-3.6-flash",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "mantralam-laminates|8210": {
+  "sig": "{\"Code\":\"8210\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Flt Scotch Mist\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Mantra Lam laminate in Flt Scotch Mist (Code 8210) features a soft, muted grey tone with a smooth, solid appearance. This versatile neutral surface is ideal for modern kitchen cabinetry, wardrobes, bespoke furniture, and full-height wall panelling. Its understated shade pairs effortlessly with a wide variety of contemporary interior aesthetics.",
+  "models": [
+   "google/gemini-3.5-flash",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "mantralam-laminates|MB-8394": {
+  "sig": "{\"Code\":\"MB-8394\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Part of the Mantra Lam laminates collection, MB-8394 features a soft grey stone pattern accented by delicate light veining. Its understated marble-inspired look adds quiet sophistication to contemporary interior spaces. This laminate is suitable for custom furniture, wardrobe fronts, kitchen cabinetry, and decorative wall panelling.",
+  "models": [
+   "google/gemini-3.5-flash",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "mantralam-laminates|ML-8150": {
+  "sig": "{\"Code\":\"ML-8150\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Part of the Mantra Lam laminates collection, code ML-8150 presents a subtle off-white woven pattern with a fine cross-hatch texture. Its neutral palette and soft fabric-inspired look bring delicate visual interest to interior surfaces. Ideal for application on custom cabinetry, wardrobe shutters, kitchen accents, and decorative wall panelling.",
+  "models": [
+   "google/gemini-3.5-flash",
+   "agnes/agnes-2.5-flash"
+  ]
  }
 }
