@@ -19363,7 +19363,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "Featuring a clean, solid grey tone, this laminate from the Mantra Lam laminates range (Code: 8147) brings a balanced, understated aesthetic to interior spaces. Its smooth, neutral surface makes it an ideal choice for custom furniture, kitchen cabinetry, wardrobes, and architectural wall panelling."
  },
  {
   "code": "8193",
@@ -19670,7 +19671,8 @@
    "crop": "catalogue/mantralam-laminates/fb-8391.webp"
   },
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "The FB-8391 laminate from the Mantra Lam range features a soft off-white hue with a subtle woven textile pattern. This surface adds a calm, tactile aesthetic to contemporary interior spaces. It suits furniture, wardrobes, kitchens, and wall panelling."
  },
  {
   "code": "FB-8392",
@@ -19866,7 +19868,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Mantra Lam laminates",
-  "category": "Laminates"
+  "category": "Laminates",
+  "description": "A soft, off-white surface with a fine woven-grid pattern that reads like quiet linen, lending interiors a calm, textile-like depth. Its understated light palette suits wardrobe fronts, kitchen cabinetry, and wall panelling where a refined, neutral backdrop is wanted. Equally at home on furniture, it brings a gentle, structured texture to contemporary and minimalist schemes."
  },
  {
   "code": "ML-8150",
@@ -20322,7 +20325,8 @@
    "drive": "1CKml8sg9oBBXbUeRDOVqEJcGiArcDHAf"
   },
   "collectionName": "Met-Tex metallic textures",
-  "category": "Decorative panels"
+  "category": "Decorative panels",
+  "description": "MN-104063 presents a soft silvery-grey surface with a fine, irregular woven texture that shifts subtly with the light. Its quiet metallic tone and tactile pattern lend a refined, contemporary character to furniture fronts, wardrobes, kitchens, and feature wall panelling."
  },
  {
   "code": "MN-104064",
@@ -20373,7 +20377,8 @@
    "drive": "1PRjnAK622hdlNvWoYZHCRnqI4iYaMce_"
   },
   "collectionName": "Met-Tex metallic textures",
-  "category": "Decorative panels"
+  "category": "Decorative panels",
+  "description": "MN-104066 presents a calm, cool grey-blue field with a fine vertical flute that catches the light softly across its surface. The understated metallic texture lends a refined, contemporary depth ideal for wardrobes, kitchen fronts, furniture, and feature wall panelling. It suits minimal interiors seeking a quiet, tactile accent."
  },
  {
   "code": "MN-104067",
@@ -20390,7 +20395,8 @@
    "drive": "1cyZrOjY7clmELy5Phwi_MDtkdRBXtlvE"
   },
   "collectionName": "Met-Tex metallic textures",
-  "category": "Decorative panels"
+  "category": "Decorative panels",
+  "description": "MN-104067 presents a refined taupe field with a fine, vertically grained metallic texture that catches the light with a subtle sheen. Its quiet, contemporary tone suits wardrobes, kitchen fronts, furniture and feature wall panelling where a refined metallic finish is wanted."
  },
  {
   "code": "MN-104068",
@@ -20407,7 +20413,8 @@
    "drive": "1qC-zLcEi__Trh6i9xNv5-kZ4HXLZXuqy"
   },
   "collectionName": "Met-Tex metallic textures",
-  "category": "Decorative panels"
+  "category": "Decorative panels",
+  "description": "MN-104068 presents a fine, pebbled metallic surface in a muted pewter-champagne tone, the granular texture catching light with a soft shimmer. The understated sheen lends a contemporary, refined feel to interiors. It suits wall panelling, wardrobe and kitchen fronts, and bespoke furniture where a tactile metallic accent is desired."
  },
  {
   "code": "MN-104069",
@@ -20441,7 +20448,8 @@
    "drive": "1ESlQZK_w_9BY3cEZ7p3M4WIXeJKGZk6c"
   },
   "collectionName": "Met-Tex metallic textures",
-  "category": "Decorative panels"
+  "category": "Decorative panels",
+  "description": "A soft silvery-white surface carried by a fine herringbone emboss that reads as a quiet, tactile pattern in raking light. The understated tone and structured weave suit contemporary wardrobes, furniture fronts, kitchen cabinetry and statement wall panelling, lending a refined metallic character to calm or layered interiors."
  },
  {
   "code": "MN-104071",
@@ -20458,7 +20466,8 @@
    "drive": "1t6IOUR5wBYtt2IcwWVOhh7Al7PapDCPA"
   },
   "collectionName": "Met-Tex metallic textures",
-  "category": "Decorative panels"
+  "category": "Decorative panels",
+  "description": "MN-104071 presents a warm taupe tone with a fine vertical flute texture and a soft metallic sheen. Its understated ribbed surface lends quiet depth to interiors. Suited to wall panelling, wardrobes, kitchen cabinetry, and furniture fronts, it brings a refined, tactile quality to contemporary spaces."
  },
  {
   "code": "MN-104072",
@@ -20492,7 +20501,8 @@
    "drive": "13TTqiQ-7qyQIPo41s_oEWgZh-3UrELoV"
   },
   "collectionName": "Met-Tex metallic textures",
-  "category": "Decorative panels"
+  "category": "Decorative panels",
+  "description": "A soft, warm sand-toned panel finished with a fine pebbled metallic texture that lends quiet, tactile depth to any space. Its understated neutral palette suits both contemporary and classic interiors, working well for wardrobes, furniture, kitchen cabinetry and wall panelling. The delicate grain-like surface adds refined character without overt sparkle."
  },
  {
   "code": "MN-104074",
@@ -20509,7 +20519,8 @@
    "drive": "1422ySF0WcjgMNCwZ4WF147yI4g2FLZAr"
   },
   "collectionName": "Met-Tex metallic textures",
-  "category": "Decorative panels"
+  "category": "Decorative panels",
+  "description": "MN-104074 presents a cool silvery-grey surface with a fine, pebbled metallic texture that catches light softly across its matte face. The understated granular pattern lends a contemporary, tactile depth to interiors. It pairs well with modern wardrobes, kitchen fronts, wall panelling and furniture where a restrained metallic accent is desired."
  },
  {
   "code": "MN-104075",
@@ -20526,7 +20537,8 @@
    "drive": "1SwbsoouCMhulYdCijla862cfS4PbhX_L"
   },
   "collectionName": "Met-Tex metallic textures",
-  "category": "Decorative panels"
+  "category": "Decorative panels",
+  "description": "MN-104075 carries a deep charcoal field flecked with fine silver metallic, traced by organic, vein-like linear ridges that shift across the surface. The low-sheen, subtly textured finish lends a quiet, contemporary depth. Suited to wardrobes, kitchen cabinetry, furniture fronts, and feature wall panelling, it anchors modern interiors with a refined, mineral-inspired presence."
  },
  {
   "code": "MN-104076",
@@ -20543,7 +20555,8 @@
    "drive": "1-AucKvM3mIHolq6aIkXmT0f7ulKwZEwX"
   },
   "collectionName": "Met-Tex metallic textures",
-  "category": "Decorative panels"
+  "category": "Decorative panels",
+  "description": "A warm taupe base carries a fine network of bronze veins that shift subtly with the light, giving the surface a soft metallic depth. The understated pattern pairs well with neutral palettes and suits furniture fronts, wardrobes, kitchens, and feature wall panelling. It brings a quiet, tactile warmth to modern interiors."
  },
  {
   "code": "MN-139",
@@ -20865,7 +20878,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "A muted sage green louver with a soft matte finish, its vertical fluted ribs casting gentle linear shadows that add quiet texture to any surface. The calm tonal palette and rhythmic profile lend a refined, contemporary feel, suiting wardrobe doors, kitchen fronts, wall panelling and statement furniture."
  },
  {
   "code": "MN-95002",
@@ -20888,7 +20902,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "MN-95002 presents a deep charcoal tone with fine vertical fluted ribs that lend a refined, sculptural texture to any interior. The understated matte character pairs well with contemporary furniture, wardrobes, kitchen cabinetry and statement wall panelling. This Nox FCPC louver brings quiet elegance to premium interior surfaces."
  },
  {
   "code": "MN-95003",
@@ -20911,7 +20926,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "MN-95003 presents a deep charcoal-grey surface with a fine vertical fluted pattern, its matte, subtly tonal texture catching the light along each rib. The understated linear profile lends a contemporary depth to wall panelling, wardrobes, and kitchen fronts, making it an elegant accent for premium interior surfaces."
  },
  {
   "code": "MN-95004",
@@ -20934,7 +20950,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "Nox FCPC louvers in MN-95004 present a clean off-white tone with a regular vertical fluted rib pattern, lending a quiet, modern rhythm to the surface. Its understated colour and linear texture suit wardrobe fronts, kitchen cabinetry, furniture and wall panelling, adding calm depth to contemporary interiors."
  },
  {
   "code": "MN-95005",
@@ -20957,7 +20974,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "Nox FCPC louvers in MN-95005 present a calm sage-grey-green field of fine vertical reeds, each fluted line catching light with a soft, understated sheen. The serene tonal palette and rhythmic grooves lend a refined, tactile depth ideal for wardrobe fronts, kitchen cabinetry, furniture, and wall panelling."
  },
  {
   "code": "MN-95006",
@@ -20975,7 +20993,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "Mystic MN-95006 presents a refined medium-gray louver finish defined by a rhythmic vertical ribbed pattern. The linear fluting adds quiet texture and depth, making it a compelling choice for furniture fronts, wardrobe panels, kitchen cabinetry, and decorative wall panelling. Its understated tone suits contemporary and minimalist interiors alike."
  },
  {
   "code": "MN-95007",
@@ -20993,7 +21012,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "MN-95007 presents a warm, pale oak grain softened by evenly spaced vertical louvered grooves, creating a quiet, textured rhythm across the surface. Its calm honey-beige tone suits wardrobes, kitchen cabinetry, and statement wall panelling, lending contemporary interiors a natural, refined depth."
  },
  {
   "code": "MN-95008",
@@ -21011,7 +21031,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "MN-95008 pairs vertical, linear wood-grain stripes in muted greys, taupes, and soft charcoal against a lighter ground, with a fine fluted texture that runs the length of the panel. The calm, contemporary palette lends itself to wardrobe fronts, kitchen cabinetry, wall panelling, and statement furniture. It adds a refined, architectural rhythm to modern and transitional interiors."
  },
  {
   "code": "MN-95009",
@@ -21029,7 +21050,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "MN-95009 presents a calm, medium-grey louvered surface with a fine, fabric-like grain running through each vertical slat. The rhythmic ridged profile lends depth and quiet texture, making it a refined choice for wardrobes, kitchen fronts, and feature wall panelling. Its understated tone pairs well with light furnishings and natural wood accents."
  },
  {
   "code": "MN-95010",
@@ -21047,7 +21069,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "A warm sandy-beige louver with evenly spaced vertical ridges that add quiet, tactile texture to a room. The matte surface pairs naturally with wardrobes, kitchen fronts, furniture, and wall panelling, lending a refined, layered look to premium interiors."
  },
  {
   "code": "MN-95011",
