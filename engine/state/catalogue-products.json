@@ -20308,7 +20308,8 @@
    "drive": "1aTvttiV-iNrw04e0s7IcLyLrNs0Ggbfz"
   },
   "collectionName": "Met-Tex metallic textures",
-  "category": "Decorative panels"
+  "category": "Decorative panels",
+  "description": "A pale silver panel carrying a fine, embossed diamond-quilt texture that catches the light with a quiet metallic sheen. Its restrained pattern lends a contemporary, tactile quality to wardrobes, kitchen fronts, and statement wall panelling."
  },
  {
   "code": "MN-104063",
@@ -20343,7 +20344,8 @@
    "drive": "1nrgD0RSCGqLd1or3ujD7XWnQaW_S8zCn"
   },
   "collectionName": "Met-Tex metallic textures",
-  "category": "Decorative panels"
+  "category": "Decorative panels",
+  "description": "The MN-104064 decorative panel from the Met-Tex metallic textures range features a light, textured surface with a subtle woven pattern. This refined finish is suited for enhancing interior surfaces such as wall panelling, furniture, wardrobes, and kitchens. It adds a sophisticated tactile element to contemporary living spaces."
  },
  {
   "code": "MN-104065",
@@ -20484,7 +20486,8 @@
    "drive": "1cRKbBd0u7RhsOokzCXfa_Swu0GAgJr6s"
   },
   "collectionName": "Met-Tex metallic textures",
-  "category": "Decorative panels"
+  "category": "Decorative panels",
+  "description": "MN-104072 presents a soft grey tone with a fine vertical flute that catches light along its length, lending a quiet metallic depth to the surface. Its understated ribbed texture reads well as decorative wall panelling and works equally at home on wardrobe fronts, kitchen cabinets, and refined furniture pieces."
  },
  {
   "code": "MN-104073",
@@ -21106,7 +21109,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "The MN-95012 Nox FCPC louver features a textured, neutral fabric-inspired pattern accented by deep, vertical channels. This sophisticated design adds subtle depth and linear interest to interior spaces, making it an ideal choice for feature wall panelling, custom cabinetry, wardrobes, and modern kitchen accents."
  },
  {
   "code": "MN-95013",
@@ -21142,7 +21146,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "The Nox FCPC louvers in MN-95014 feature a deep charcoal-black color with a subtle, textured matte finish and clean vertical ridges. Measuring 9.5 ft x 5 inch, these refined louvers add linear depth to interior spaces. They are perfectly suited for stunning wall panelling, modern wardrobes, kitchen islands, and bespoke furniture."
  },
  {
   "code": "MN-95015",
@@ -21160,7 +21165,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "The MN-95015 louver from the Nox FCPC range features a soft, neutral wood-grain pattern with a linear, fluted profile. This versatile design adds subtle texture and depth to interior spaces, making it an ideal choice for enhancing wall panelling, custom cabinetry, wardrobes, and kitchen joinery with a refined, contemporary aesthetic."
  },
  {
   "code": "MN-95016",
@@ -21206,7 +21212,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "The MN-95017 louver from the Nox FCPC range features a clean, off-white tone with a subtle, repeating hexagonal texture. This refined linear profile adds depth and visual interest to interior spaces, making it an ideal choice for modern wall panelling, bespoke cabinetry, wardrobes, and kitchen accents where a sophisticated, textured finish is desired."
  },
  {
   "code": "MN-95018",
@@ -21229,7 +21236,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "The MN-95018 louver from the Nox FCPC range features a sophisticated grey tone with a subtle, repeating hexagonal texture. This linear design provides a refined aesthetic suitable for modern wall panelling, bespoke cabinetry, and feature accents in kitchens or wardrobes, adding depth and visual interest to contemporary interior spaces."
  },
  {
   "code": "MN-95019",
@@ -21252,7 +21260,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "The MN-95019 Nox FCPC louver features a cool-toned grey finish with a distinct linear wood grain pattern. This versatile profile adds subtle texture and depth to interior spaces, making it an ideal choice for enhancing wall panelling, custom cabinetry, wardrobes, and modern kitchen accents. Its refined aesthetic brings a sophisticated, contemporary look to any architectural application."
  },
  {
   "code": "MN-95020",
@@ -21275,7 +21284,8 @@
   },
   "verify": "Code read by OCR from an image-only catalogue page",
   "collectionName": "Nox FCPC louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "The MN-95020 louver from the Nox FCPC range features a rich, warm wood grain pattern with deep vertical channels that create a sophisticated linear texture. This versatile profile is well-suited for enhancing interior wall panelling, custom cabinetry, wardrobes, and bespoke furniture pieces, adding a refined architectural element to any contemporary space."
  },
  {
   "code": "MN-9509",
@@ -21302,7 +21312,8 @@
    "crop": "catalogue/oxido/mn-9509.webp"
   },
   "collectionName": "Oxido louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "The Oxido louvers (MN-9509) feature a deep, dark brown tone accented by subtle, light-coloured linear flecks and warm metallic-toned ridges. This sophisticated profile adds refined texture and visual depth to interior spaces, making it an ideal choice for feature wall panelling, bespoke cabinetry, wardrobes, and modern furniture design."
  },
  {
   "code": "MN-9510",
@@ -21329,7 +21340,8 @@
    "drive": "1RN_V5M_96UOBMNvj-CWADXnlgxDRrtEx"
   },
   "collectionName": "Oxido louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "The MN-9510 louver from the Oxido range features a sophisticated dark marble aesthetic accented by striking copper-toned veining. This linear design adds depth and visual interest to interior spaces, making it an ideal choice for feature wall panelling, bespoke cabinetry, or modern wardrobe detailing. Its refined appearance brings a contemporary touch to any residential or commercial surface application."
  },
  {
   "code": "MN-9511",
@@ -21361,7 +21373,8 @@
    "drive": "1KGs6-df-S9GDcilFox0vLs2RRm49bkYr"
   },
   "collectionName": "Oxido louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "The MN-9511 louver from the Oxido range features a sophisticated charcoal grey finish with a subtle, mottled stone-like texture. These linear panels provide a refined aesthetic suitable for modern wall panelling, bespoke furniture, and wardrobe detailing, adding depth and a contemporary architectural element to any interior space."
  },
  {
   "code": "MN-9512",
@@ -21388,7 +21401,8 @@
    "drive": "1QA5PkGxVMdUmZznijvoqpnwtKSksFFry"
   },
   "collectionName": "Oxido louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "The MN-9512 louver from the Oxido range features a sophisticated white marble pattern accented by vertical metallic gold channels. This elegant design provides a refined aesthetic suitable for modern wall panelling, bespoke cabinetry, and wardrobe detailing. Its clean lines and contrasting textures offer a versatile solution for elevating the visual depth of contemporary interior spaces."
  },
  {
   "code": "MN-9526",
@@ -21415,7 +21429,8 @@
    "drive": "1EJl1ehAfgFGol_uwCtg9_RHGJCquZZ1b"
   },
   "collectionName": "Oxido louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "The MN-9526 louver from the Oxido range features a deep charcoal base accented by subtle, golden veining that mimics the appearance of natural stone. This sophisticated profile adds linear texture and visual depth to interior spaces, making it an ideal choice for refined wall panelling, bespoke cabinetry, or as a decorative accent on furniture and wardrobes."
  },
  {
   "code": "MN-9527",
@@ -21442,7 +21457,8 @@
    "drive": "1uzSMwYR1jzPjrK1NHDjNF5OspNqkQkit"
   },
   "collectionName": "Oxido louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "Oxido louvers present a deep charcoal stone face broken by warm umber and pale grey veining, set within a rhythmic fluted profile that adds quiet depth. The restrained marbled tone lends a contemporary, tactile quality to wardrobes, kitchen cabinetry, and statement wall panelling. Each slatted panel brings sculptural texture to premium interior surfaces."
  },
  {
   "code": "MN-9528",
@@ -21469,7 +21485,8 @@
    "drive": "1ujtZGIYU8aJI05I2fLHM3vNTew29qu9G"
   },
   "collectionName": "Oxido louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "Oxido louvers code MN-9528 feature a white background with dark brown and grey veining. These fluted panels are suited for interior wall panelling, feature walls, and accent surfaces in residential or commercial spaces."
  },
  {
   "code": "MN-9529",
@@ -21523,7 +21540,8 @@
    "drive": "1MRbS_jSbvSDDeLUqvloY8nKud9IQGO_m"
   },
   "collectionName": "Oxido louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "Oxido Louvers presents a warm sandy beige tone with a finely textured grain and gentle horizontal ridges that catch the light softly. Its understated matte appearance lends a natural, organic feel to interior spaces. Ideal for wardrobe doors, kitchen cabinetry, wall panelling, and other furniture applications where a refined earthy palette is desired."
  },
  {
   "code": "MN-9535",
@@ -21550,7 +21568,8 @@
    "drive": "1iZwEC_T89t2eChD7nTwOzmvpwqNSFfKS"
   },
   "collectionName": "Oxido louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "Muted sage-olive louvers with a soft horizontal rib pattern bring a quiet, earthy texture to the space. The understated matte tonality pairs naturally with light cabinetry and warm woods. Ideal as feature wall panelling in living rooms, or as louvered accents in wardrobes and kitchens."
  },
  {
   "code": "MN-9536",
@@ -21577,7 +21596,8 @@
    "drive": "1IXv4pL7CjsbDpdEZdR3DEYoyG81R1hTN"
   },
   "collectionName": "Oxido louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "MN-9536 Oxido presents a warm brown louvered surface with fine horizontal slats and a softly textured finish. Its earthy tone suits wall panelling, feature walls, and built-in wardrobes, adding depth to living spaces and kitchens. Equally at home on furniture fronts, it grounds modern interiors with quiet character."
  },
  {
   "code": "MN-9537",
@@ -21604,7 +21624,8 @@
    "drive": "1GDxMG5x4nDUFhUZlz9lhZwVs3PlqLFi4"
   },
   "collectionName": "Oxido louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "The Oxido louver design brings a soft, off-white honeycomb relief to narrow vertical slats, lending a quiet textural rhythm to any surface. Its understated matte finish suits contemporary wall panelling, wardrobe fronts, and cabinetry in kitchens or living spaces. A refined choice for layered, modern interiors."
  },
  {
   "code": "MN-9538",
@@ -21631,7 +21652,8 @@
    "drive": "1S_SbxijAZmfSxOOHywvqgPOlZRM-_VWl"
   },
   "collectionName": "Oxido louvers",
-  "category": "Louvers"
+  "category": "Louvers",
+  "description": "Oxido louvers bring a quiet, architectural warmth to a space, their horizontal slats finished in a muted taupe-grey with a fine woven texture that catches soft light. The understated pattern works beautifully as living-room wall panelling, a feature wall, or in wardrobes and kitchen fronts, adding depth without overwhelming. A refined choice for interiors that favour calm, layered surfaces."
  },
  {
   "code": "MN-9539",
