@@ -289,3 +289,12 @@
 - **error** describe nox|MN-95013: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
 - **error** describe nox|MN-95016: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
 - **error** describe oxido|MN-9529: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+
+## 2026-12-27 17:12 UTC
+- **error** describe nox|MN-95013: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **description** Nox FCPC louvers MN-95011: No description passed the fact checks; the plain catalogue text is shown
+- **error** describe oxido|MN-9545: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (timeout ×1). This is a provider-side failure, not a problem with your request. Retry or check pro
+- **error** describe oxido|MN-9549: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe oxido|MN-9564: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **error** describe oxido|MN-9569: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **error** describe oxido|MN-9585: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t

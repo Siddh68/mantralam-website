@@ -5910,5 +5910,194 @@
    "agnes/agnes-2.5-flash",
    "google/gemini-robotics-er-2-preview"
   ]
+ },
+ "mantralam-laminates|8146": {
+  "sig": "{\"Code\":\"8146\",\"Range\":\"Mantra Lam laminates\",\"Category\":\"Laminates\",\"Colour\":\"Mts Cobble Grey\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Mantra Lam laminate in Mts Cobble Grey (Code 8146) offers a sleek, solid grey appearance with a smooth, sophisticated finish. This versatile shade is perfect for modern kitchens, custom wardrobes, and elegant wall panelling. It provides an understated yet premium look that beautifully complements contemporary interior furniture and cabinetry designs.",
+  "models": [
+   "google/gemini-robotics-er-2-preview",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "met-tex|MN-104065": {
+  "sig": "{\"Code\":\"MN-104065\",\"Range\":\"Met-Tex metallic textures\",\"Category\":\"Decorative panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"3050x1220mm\"}",
+  "text": "The MN-104065 decorative panel from the Met-Tex range features a deep, muted brown tone with a fine, vertical linear texture. This sophisticated finish adds subtle depth and visual interest to interior spaces, making it an ideal choice for bespoke furniture, modern wardrobes, kitchen cabinetry, and feature wall panelling.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "met-tex|MN-104061": {
+  "sig": "{\"Code\":\"MN-104061\",\"Range\":\"Met-Tex metallic textures\",\"Category\":\"Decorative panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"3050x1220mm\"}",
+  "text": "A refined silvery-white surface carries a fine diamond-plate texture that catches the light with a soft metallic sheen. The understated pattern lends a contemporary, tactile dimension to interior joinery. It suits furniture fronts, wardrobes, kitchen cabinetry, and feature wall panelling where a quiet metallic accent is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "met-tex|MN-104069": {
+  "sig": "{\"Code\":\"MN-104069\",\"Range\":\"Met-Tex metallic textures\",\"Category\":\"Decorative panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"3050x1220mm\"}",
+  "text": "The MN-104069 decorative panel from the Met-Tex range features a sophisticated silver metallic finish with a precise, repeating chevron texture. This refined pattern adds depth and visual interest to interior spaces, making it an ideal choice for bespoke furniture, modern wardrobes, kitchen cabinetry, and feature wall panelling.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "nox|MN-95016": {
+  "sig": "{\"Code\":\"MN-95016\",\"Range\":\"Nox FCPC louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 5 inch\"}",
+  "text": "The MN-95016 Nox FCPC louvers feature a clean white linear fluted pattern with a subtle textured finish. These decorative panels bring refined vertical detail to interior surfaces such as wall panelling, feature walls, and custom furniture. They offer a sophisticated aesthetic suited for contemporary residential and commercial spaces.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "nox|MN-95011": {
+  "sig": "{\"Code\":\"MN-95011\",\"Range\":\"Nox FCPC louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 5 inch\"}",
+  "text": null,
+  "failed": true
+ },
+ "oxido|MN-9539": {
+  "sig": "{\"Code\":\"MN-9539\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 120mm x 7mm\"}",
+  "text": "MN-9539 from the Oxido louvers range features a textured, warm golden-brown pattern with a distinctive geometric surface design. These louvers suit wall panelling, feature walls, and interior architectural accents. They bring subtle depth and refined visual interest to contemporary living spaces.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "oxido|MN-9540": {
+  "sig": "{\"Code\":\"MN-9540\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 117mm x 8mm\"}",
+  "text": "MN-9540 presents an oxidized louver design in muted sage, its irregular, pitted surface reading as weathered metal and framed by slender bronze-toned dividers. The tactile patina lends a sculptural, contemporary character to furniture fronts, wardrobes, and kitchen cabinetry. Equally compelling as wall panelling, the OXIDO range brings an architectural, artisanal depth to premium interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash-lite"
+  ]
+ },
+ "oxido|MN-9541": {
+  "sig": "{\"Code\":\"MN-9541\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 117mm x 8mm\"}",
+  "text": "Oxido louvered slats present in a muted blush-terracotta tone, each vertical blade carrying an irregular, scattered perforation that reads like a hand-cut mineral texture. The rhythmic shadow lines between the louvres lend depth and quiet warmth. A refined accent for wardrobes, kitchen fronts, wall panelling, or bespoke furniture, where architectural texture meets a soft, contemporary palette.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash-lite"
+  ]
+ },
+ "oxido|MN-9542": {
+  "sig": "{\"Code\":\"MN-9542\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 117mm x 8mm\"}",
+  "text": "Oxido louvers bring an organic, mineral character to interiors, pairing a warm cream face marked with irregular terracotta-oxide fissures and speckles with softly contoured wood-tone ribs. The rhythmic louver profile lends depth and texture to wardrobe doors, kitchen fronts, furniture and wall panelling. A premium statement for contemporary spaces seeking an earthy, sculptural surface.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash-lite"
+  ]
+ },
+ "oxido|MN-9529": {
+  "sig": "{\"Code\":\"MN-9529\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 117mm x 8mm\"}",
+  "text": "Oxido louvers present a deep olive-grey field streaked with delicate golden veining, lending a refined stone-like depth to each vertical slat. The muted mineral palette pairs well with contemporary wardrobes, kitchen fronts and wall panelling, where the rhythmic lines add texture without competing with the room. A quiet, architectural presence suited to premium interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "oxido|MN-9543": {
+  "sig": "{\"Code\":\"MN-9543\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 117mm x 8mm\"}",
+  "text": "MN-9543 Oxido louvers feature a distinctive white surface speckled with dark, organic patterns, interspersed with vertical grey channels. These linear panels suit contemporary interior wall panelling, accent features, and fitted furniture applications.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "oxido|MN-9544": {
+  "sig": "{\"Code\":\"MN-9544\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 117mm x 8mm\"}",
+  "text": "Pale blue-grey louvers threaded with irregular, eroded mottling, framed by rich dark-brown ribs. The matte, weathered-look surface lends a contemporary, organic edge to wardrobes, kitchens, furniture fronts and feature wall panelling, adding depth and quiet character to premium interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "oxido|MN-9546": {
+  "sig": "{\"Code\":\"MN-9546\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 117mm x 8mm\"}",
+  "text": "Oxido louvers bring a sculptural, abstract quality to interior surfaces, with a muted silvery ground marked by an irregular pitted texture that reads like weathered stone. The narrow slats and shadowed grooves lend a quiet, architectural rhythm. Ideal as a statement finish for furniture fronts, wardrobes, kitchens, or feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "oxido|MN-9547": {
+  "sig": "{\"Code\":\"MN-9547\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 117mm x 8mm\"}",
+  "text": "Oxido louvers present a raw, mineral-flecked surface in soft cream, its irregular pitting and vein-like inclusions lending an artisanal, earthy character. Narrow olive-green bands frame the textured fields, adding a grounded, oxidised accent. Ideal for statement wardrobes, kitchen fronts, furniture fronts and wall panelling where a tactile, organic finish is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "oxido|MN-9548": {
+  "sig": "{\"Code\":\"MN-9548\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 117mm x 8mm\"}",
+  "text": "The MN-9548 Oxido louver pairs a softly ribbed vertical profile with a pale, speckled stone surface, blending warm taupe and grey flecks into a calm, mineral texture. Its understated pattern lends depth without strong patterning, suiting wall panelling, wardrobe fronts, kitchens and built-in furniture where a quiet, natural-look accent is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.7-flash"
+  ]
+ },
+ "oxido|MN-9567": {
+  "sig": "{\"Code\":\"MN-9567\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 127mm\"}",
+  "text": "Oxido louvers in MN-9567 present a rhythmic field of fine vertical ridges in a warm golden-bronze hue, with subtle tonal shifts that catch the light along each fluted line. The refined linear pattern lends depth and a quietly sculptural quality, making it a striking choice for feature wall panelling, wardrobe fronts, kitchen cabinetry and statement furniture.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "oxido|MN-9568": {
+  "sig": "{\"Code\":\"MN-9568\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 127mm\"}",
+  "text": "Oxido louvers present a warm, muted bronze-hued surface with fine vertical ridges that catch soft light and shadow, lending a quietly sculpted texture. Its understated matte tone brings calm depth to contemporary interiors, suiting wardrobe fronts, kitchen cabinetry, furniture and feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "oxido|MN-9573": {
+  "sig": "{\"Code\":\"MN-9573\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 127mm\"}",
+  "text": "Oxido louvers in code MN-9573 present a soft pale grey finish with a fine woven texture running across each horizontal slat. The understated tonal depth lends a calm, organic character to contemporary spaces. It suits wall panelling, wardrobes, kitchen fronts and built-in furniture, adding quiet structure to minimalist interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "oxido|MN-9574": {
+  "sig": "{\"Code\":\"MN-9574\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 127mm\"}",
+  "text": "Oxido louvers present a deeply ribbed vertical profile washed in a smoky grey-brown, with subtle rust-toned mottling and pale streaks that lend a quietly weathered character. The matte, oxide-inspired surface brings textural depth to wardrobe fronts, kitchen doors, and feature wall panelling, grounding a room in understated industrial warmth.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "oxido|MN-9586": {
+  "sig": "{\"Code\":\"MN-9586\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 117mm x 8mm\"}",
+  "text": "A muted grey ground flecked with irregular cream mineral patches gives this louvered surface a quietly weathered, oxidized character. The linear grooves add subtle depth, making it well suited to wall panelling, wardrobes, and kitchen cabinetry seeking a calm, textural statement.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "oxido|MN-9587": {
+  "sig": "{\"Code\":\"MN-9587\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 117mm x 8mm\"}",
+  "text": "MN-9587 Oxido louver presents a warm honey-oak field framed by deep charcoal gaps between vertical slats, punctuated by irregular natural knots that lend a rustic, characterful grain. Its bold vertical rhythm and rich amber tone suit statement wardrobes, kitchen cabinetry, and feature wall panelling, grounding a space with tactile warmth and contemporary edge.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "oxido|MN-9588": {
+  "sig": "{\"Code\":\"MN-9588\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 120mm x 7mm\"}",
+  "text": "A slow, weathered wood grain in deep charcoal-brown is broken by irregular warm-tan and gold flecks, giving the louver slats a quietly distressed character. The matte surface and earthy palette lend a tactile, organic edge to wardrobes, kitchen fronts and wall panelling. Paired with the clean tan infill strips, it grounds modern interiors in natural, understated warmth.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-5914": {
+  "sig": "{\"Code\":\"MN-5914\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 125mm x 10mm\"}",
+  "text": "MN-5914 from Pallete & Pasteluxe presents a calm, dusty-pink matte finish shaped into slender vertical louver lines. The soft pastel hue and rhythmic ribbed texture add warmth and quiet depth to wardrobes, kitchen fronts, custom furniture, and feature wall panelling. Pared with pale oak and neutral tones, it lends a refined, contemporary feel to interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
  }
 }
