@@ -6323,5 +6323,221 @@
    "agnes/agnes-2.5-flash",
    "google/gemini-3.6-flash"
   ]
+ },
+ "oxido|MN-9545": {
+  "sig": "{\"Code\":\"MN-9545\",\"Range\":\"Oxido louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 117mm x 8mm\"}",
+  "text": "Oxido louvers combine openwork perforated slats in a pale silver-grey tone with a warm bronze-gold underlayer, alternating with solid matte dark-bronze bars. The irregular cut-out pattern catches light to add texture and depth. A refined accent for wardrobe fronts, kitchen cabinetry, partition screens and wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-8466": {
+  "sig": "{\"Code\":\"MN-8466\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code MN-8466 louvers from the Pallete & Pasteluxe range feature a slender vertical linear pattern in dark and copper tones. This design is suitable for wall panelling, feature walls, and furniture surfaces to add subtle texture and warm metallic accents to interior spaces.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "nox|MN-95013": {
+  "sig": "{\"Code\":\"MN-95013\",\"Range\":\"Nox FCPC louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5 ft x 5 inch\"}",
+  "text": "The MN-95013 louver from the Nox FCPC range features a light cream, textured linear pattern with vertical fluting. This elegant surface is well-suited for contemporary wall panelling and accent features in refined residential and commercial interiors.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-8468": {
+  "sig": "{\"Code\":\"MN-8468\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"Mys T Iiic\",\"Finish\":\"\",\"Size\":\"8 feet x 4 inch\"}",
+  "text": "The MN-8468 louvers from the Pallete & Pasteluxe pastel louvers range feature a pale, neutral color with a vertical linear pattern. These louvers suit wall panelling, accent walls, and interior architectural surfaces. Each piece measures 8 feet x 4 inch.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-8467": {
+  "sig": "{\"Code\":\"MN-8467\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"Mys T Iiic\",\"Finish\":\"\",\"Size\":\"8 feet x 4 inch\"}",
+  "text": "Code MN-8467 features a muted green shade with a fine linear fluted pattern. Part of the Pallete & Pasteluxe pastel louvers range, these vertical louvers suit interior wall panelling and accent backdrops. The design creates a subtle textured look for contemporary living spaces.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-8471": {
+  "sig": "{\"Code\":\"MN-8471\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"Mys T Iiic\",\"Finish\":\"\",\"Size\":\"8 feet x 4 inch\"}",
+  "text": "The MN-8471 louver from the Pallete & Pasteluxe collection features a soft Mys T Iiic hue with a refined, linear ribbed pattern. This elegant design adds subtle texture and visual depth to interior spaces, making it an ideal choice for sophisticated wall panelling, custom wardrobes, and modern furniture accents.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-8572": {
+  "sig": "{\"Code\":\"MN-8572\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"Mys T Iiic\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-8572 louver from the Pallete & Pasteluxe range features a refined, vertical ribbed pattern in the sophisticated Mys T Iiic colourway. This linear design offers a subtle, textured aesthetic suitable for enhancing wall panelling, bespoke furniture, wardrobes, and kitchen cabinetry, providing a clean and modern visual depth to any interior space.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-8470": {
+  "sig": "{\"Code\":\"MN-8470\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"Mystiiic\",\"Finish\":\"\",\"Size\":\"8 feet x 4 inch\"}",
+  "text": "The MN-8470 louver from the Pallete & Pasteluxe collection features a soft, muted Mystiiic tone with a clean, linear fluted profile. This versatile design adds subtle texture and depth to interior spaces, making it an ideal choice for enhancing wall panelling, custom cabinetry, wardrobes, and modern kitchen accents.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-8574": {
+  "sig": "{\"Code\":\"MN-8574\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"Mys T Iiic\",\"Finish\":\"\",\"Size\":\"8 feet x 5 inch\"}",
+  "text": "The MN-8574 louver from the Pallete & Pasteluxe collection features a soft Mys T Iiic hue with a refined, linear ribbed texture. This elegant profile adds subtle depth and visual interest to interior surfaces, making it a sophisticated choice for wall panelling, bespoke furniture, wardrobes, and kitchen cabinetry.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-8575": {
+  "sig": "{\"Code\":\"MN-8575\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"Mys T Iiic\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code MN-8575 from the Pallete & Pasteluxe pastel louvers range features the Mys T Iiic colour with a distinct vertical fluted pattern. These louvers create a subtle linear texture suitable for feature walls and wall panelling. The soft pastel appearance brings a refined vertical detail to modern interior spaces.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-8573": {
+  "sig": "{\"Code\":\"MN-8573\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"Mys T Iiic\",\"Finish\":\"\",\"Size\":\"8 feet x 5 inch\"}",
+  "text": "The MN-8573 louver from the Pallete & Pasteluxe collection features a soft Mys T Iiic hue with a clean, vertical linear pattern. This refined design adds subtle texture and depth to interior spaces, making it an ideal choice for elegant wall panelling, custom wardrobes, kitchen cabinetry, and bespoke furniture accents.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-8579": {
+  "sig": "{\"Code\":\"MN-8579\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"Myst Illtw\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-8579 louvers from the Pallete & Pasteluxe range feature a refined vertical slatted pattern in the distinctive Myst Illtw teal hue. This elegant surface is ideal for creating sophisticated wall panelling, bespoke furniture accents, or modern wardrobe fronts. Its soft pastel finish provides a contemporary texture that enhances kitchens and living spaces with a calm, architectural aesthetic.",
+  "models": [
+   "google/gemini-3-flash-preview",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-8580": {
+  "sig": "{\"Code\":\"MN-8580\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"Mys T Iiic\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Featuring the refined Mys T Iiic shade, MN-8580 from the Pallete & Pasteluxe pastel louvers collection presents a clean, vertically grooved profile in a muted grey tone. This louver design brings subtle linear texture and understated depth to feature wall panelling, bespoke cabinetry, wardrobes, and furniture surfaces.",
+  "models": [
+   "google/gemini-flash-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-8581": {
+  "sig": "{\"Code\":\"MN-8581\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"Mys T Iiic\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-8581 louvers from the Pallete & Pasteluxe range feature a soft grey colour with a clean, vertical fluted pattern. This delicate design is well-suited for interior wall panelling and feature accents in modern living spaces, bedrooms, or studies.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-8583": {
+  "sig": "{\"Code\":\"MN-8583\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"Mys T Iiic\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8583 brings a serene, sun-washed cream tone to the Pasteluxe pastel louver range, with fine vertical fluting that casts soft, rhythmic shadows across the surface. The calm, light palette suits contemporary interiors, lending quiet texture to wall panelling, wardrobes, kitchen fronts and bespoke furniture. Its understated fluted profile adds depth without visual noise, pairing naturally with natural light and minimal décor.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-9551": {
+  "sig": "{\"Code\":\"MN-9551\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 122mm x 12mm\"}",
+  "text": "From the Pallete & Pasteluxe pastel louvers collection, MN-9551 features a soft pastel sage-green tone with a refined, linear fluted profile. Its slender vertical grooved pattern brings understated texture and rhythm to interior spaces. This elegant surface is ideally suited for feature wall panelling, bespoke furniture, wardrobes, and living areas.",
+  "models": [
+   "google/gemini-flash-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-8586": {
+  "sig": "{\"Code\":\"MN-8586\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "From the Pallete & Pasteluxe range, the MN-8586 louvers feature a warm, muted tan tone paired with continuous vertical fluting that brings linear elegance to interior spaces. Their refined pastel profile makes them ideally suited for full-height wall panelling, feature backdrops, wardrobes, and custom furniture elements throughout contemporary residential and commercial settings.",
+  "models": [
+   "google/gemini-flash-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-9553": {
+  "sig": "{\"Code\":\"MN-9553\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 122mm x 12mm\"}",
+  "text": "A soft blush-pink louver in the Pallete & Pasteluxe pastel range, with fine vertical slats that lend a calm, textured depth to a wall. The gentle tone suits warm contemporary interiors, working beautifully as feature wall panelling or in wardrobes, kitchens and furniture fronts where a refined, understated finish is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-9552": {
+  "sig": "{\"Code\":\"MN-9552\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 122mm x 12mm\"}",
+  "text": "MN-9552 from the Pallete & Pasteluxe range brings a serene, sage-green louvered texture to interior surfaces. Its soft vertical fluting and pastel hue lend a calm, tactile quality that suits feature walls, wardrobes, kitchen fronts, and furniture. Ideal for layered, light-filled rooms where understated colour meets rhythmic detail.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-9555": {
+  "sig": "{\"Code\":\"MN-9555\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 122mm x 12mm\"}",
+  "text": "Mystic MN-9555 presents a muted sage green tone with a fine vertical louver rib that lends a soft, natural rhythm to the surface. Its calm pastel finish suits contemporary interiors seeking quiet depth. Well suited to feature wall panelling, wardrobes, kitchen fronts, and bespoke furniture, it adds understated texture to modern living spaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-9556": {
+  "sig": "{\"Code\":\"MN-9556\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 122mm x 12mm\"}",
+  "text": "Mystic MN-9556 presents a serene pastel palette of soft ivory and pale cream, arranged in fine vertical louver lines that lend quiet rhythm to any surface. Its understated tonal shifts suit contemporary and classic interiors alike, providing a calm, textured backdrop for wall panelling, wardrobes, kitchen fronts and furniture. The matte vertical ribbing pairs naturally with light woods and neutral accents for a refined, light-filled room.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-9554": {
+  "sig": "{\"Code\":\"MN-9554\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 122mm x 12mm\"}",
+  "text": "MN-9554 presents a deep, saturated blue with a fine vertical fluted louver pattern, lending a rhythmic, contemporary texture to any surface. Within the Pallete & Pasteluxe range, it suits feature wall panelling, wardrobes, kitchen fronts and furniture facades, grounding a scheme with calm depth.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.8-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-9559": {
+  "sig": "{\"Code\":\"MN-9559\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 122mm x 12mm\"}",
+  "text": "MN-9559 from the Pallete & Pasteluxe louver range presents a refined matte grey surface with a fine vertical ribbed profile and subtle light veining. Its understated linear texture lends a calm, architectural character to feature walls, panelling, and modern interiors. Ideal for wardrobes, kitchen cabinetry, furniture, and office environments.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-flash-latest"
+  ]
+ },
+ "pallete-pasteluxe|MN-9558": {
+  "sig": "{\"Code\":\"MN-9558\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 122mm x 12mm\"}",
+  "text": "MN-9558 brings a serene pastel sage to the Pallete & Pasteluxe louver range, its fine vertical fluting catching light softly across the surface. A calm, refined accent for wall panelling, wardrobes, kitchens and furniture, it lends a gentle architectural texture to contemporary interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-flash-latest"
+  ]
+ },
+ "pallete-pasteluxe|MN-9560": {
+  "sig": "{\"Code\":\"MN-9560\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 122mm x 12mm\"}",
+  "text": "A soft sage-green louver in a calm, pastel tone, MN-9560 brings quiet depth to interiors with its even vertical slat profile. The understated hue and rhythmic texture suit contemporary wall panelling, wardrobe doors, kitchens, and furniture pieces where a serene, modern backdrop is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-9561": {
+  "sig": "{\"Code\":\"MN-9561\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 122mm x 12mm\"}",
+  "text": "MN-9561 pairs a soft, marble-veined white surface with delicate vertical louvered ribs, lending a quiet, pastel elegance to any room. The understated veining plays across the fluted texture for a refined, layered look. Ideal for feature wall panelling, wardrobes, kitchen fronts and furniture fronts, where a calm, sculptural aesthetic is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-9562": {
+  "sig": "{\"Code\":\"MN-9562\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 122mm x 12mm\"}",
+  "text": "MN-9562 presents a deep charcoal louver field softened by fine silvery veining and occasional cool blue streaks, evoking the quiet depth of honed stone. The vertical fluting lends rhythm and shadow to each surface, making it well suited to wardrobe doors, kitchen cabinetry, and statement wall panelling. Its restrained palette anchors modern interiors with calm, layered character.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
  }
 }
