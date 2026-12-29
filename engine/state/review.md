@@ -311,3 +311,12 @@
 ## 2026-12-29 04:40 UTC
 - **error** describe pallete-pasteluxe|MN-91002: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
 - **error** describe prive-xl|MN-9107: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+
+## 2026-12-29 18:24 UTC
+- **error** describe prive-xl|MN-9107: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe pallete-pasteluxe|MN-91002: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (timeout ×1). This is a provider-side failure, not a problem with your request. Retry or check pro
+- **error** describe prive-xl|MN-9181: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe prive-xl|MN-9188: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **error** describe rattanex|6100: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **error** describe retee|MN-95026: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **error** describe retee|MN-95030: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (timeout ×1). This is a provider-side failure, not a problem with your request. Retry or check pro

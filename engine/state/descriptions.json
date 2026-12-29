@@ -6763,5 +6763,189 @@
    "agnes/agnes-2.5-flash",
    "google/gemini-3.6-flash"
   ]
+ },
+ "prive-xl|MN-9180": {
+  "sig": "{\"Code\":\"MN-9180\",\"Range\":\"Privé XL premium louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Privé XL premium louvers, code MN-9180, feature a clean vertical linear pattern in a pale grey tone with slender accent inlays. This design suits sophisticated wall panelling, feature furniture, and refined wardrobe facades. The surface offers a subtle matte finish that adds understated elegance to high-end interior spaces.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "prive-xl|MN-9182": {
+  "sig": "{\"Code\":\"MN-9182\",\"Range\":\"Privé XL premium louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code MN-9182 from the Privé XL premium louvers range features a rich brown woodgrain pattern accented by slender metallic gold vertical inlays. These decorative louvers lend warmth and refined visual depth to interior spaces. They suit applications such as feature walls, wall panelling, wardrobes, and furniture.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "prive-xl|MN-9183": {
+  "sig": "{\"Code\":\"MN-9183\",\"Range\":\"Privé XL premium louvers\",\"Category\":\"Louvers\",\"Colour\":\"Myst Lilt\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Myst Lilt (MN-9183) from the Privé XL premium louver range presents a warm golden-brown tone with soft vertical grain and a gently matted surface. The rhythmic slats lend depth and texture to wardrobes, kitchen fronts, wall panelling, and statement furniture pieces. A calm, earthy hue that pairs well with natural rattan, stone, and timber.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash-lite"
+  ]
+ },
+ "prive-xl|MN-9184": {
+  "sig": "{\"Code\":\"MN-9184\",\"Range\":\"Privé XL premium louvers\",\"Category\":\"Louvers\",\"Colour\":\"Myst Lilt\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Privé XL premium louvers in colour Myst Lilt feature a rich dark brown hue with a fine linear woodgrain pattern and deep vertical fluting. This design creates distinct shadow lines, making it well-suited for feature wall panelling, wardrobes, and custom furniture. The sophisticated ridged profile adds visual depth and texture to interior surfaces.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "prive-xl|MN-9186": {
+  "sig": "{\"Code\":\"MN-9186\",\"Range\":\"Privé XL premium louvers\",\"Category\":\"Louvers\",\"Colour\":\"Myst Lilt\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Myst Lilt from the Privé XL premium louver collection (code MN-9186) presents a deep, warm bronze-brown tone in a tight vertical slat pattern with a soft matte surface. The linear rhythm lends a refined, contemporary backdrop to wall panelling, feature walls, and built-in joinery. It pairs naturally with solid wood furniture, wardrobes, and kitchen cabinetry, adding depth without overwhelming a space.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "prive-xl|MN-9185": {
+  "sig": "{\"Code\":\"MN-9185\",\"Range\":\"Privé XL premium louvers\",\"Category\":\"Louvers\",\"Colour\":\"Myst Lilt\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Myst Lilt (MN-9185) from the Privé XL premium louvers range presents deep, vertical slats in a warm reddish-brown wood tone with a fine linear grain. The composed louvered profile lends rhythm and warmth to interiors, suiting wardrobe fronts, kitchen cabinetry, furniture and wall panelling where a refined, layered surface is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "prive-xl|MN-9187": {
+  "sig": "{\"Code\":\"MN-9187\",\"Range\":\"Privé XL premium louvers\",\"Category\":\"Louvers\",\"Colour\":\"Myst Lilt\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Myst Lilt in the Privé XL premium louvers presents a deep espresso-brown wood grain with subtle vertical slats and scattered amber-gold flecks across the matte surface. The richly toned louver pattern lends warmth and depth, suiting wardrobes, kitchen fronts, furniture fronts and decorative wall panelling. Code MN-9187.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "prive-xl|MN-9189": {
+  "sig": "{\"Code\":\"MN-9189\",\"Range\":\"Privé XL premium louvers\",\"Category\":\"Louvers\",\"Colour\":\"Myst Lilt\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Myst Lilt brings a warm, honeyed wood tone to the Privé XL premium louver range, its vertical slats marked with a fine natural grain and subtle knot detailing. The understated surface lends a calm, organic feel to wardrobes, kitchen fronts, and feature wall panelling. Paired with light joinery or woven textures, it grounds contemporary interiors in quiet, tactile warmth.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "prive-xl|MN-9520": {
+  "sig": "{\"Code\":\"MN-9520\",\"Range\":\"Privé XL premium louvers\",\"Category\":\"Louvers\",\"Colour\":\"Myst Lilt\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Myst Lilt presents a deep, warm wine-brown field broken by fine vertical louvers and slender metallic-gold accents, lending a layered, linear rhythm to the surface. The understated contrast between the rich tone and the bright lines makes it a striking feature for wall panelling, wardrobes, kitchens and bespoke furniture where a refined, contemporary accent is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "prive-xl|MN-9524": {
+  "sig": "{\"Code\":\"MN-9524\",\"Range\":\"Privé XL premium louvers\",\"Category\":\"Louvers\",\"Colour\":\"Myst Lilt\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Myst Lilt presents deep, muted tones rhythmically broken by slender vertical louver lines edged in a warm metallic accent. The Privé XL premium louver panel lends quiet structure and depth, making it a refined choice for wall panelling, wardrobes, kitchen fronts, or statement furniture.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "prive-xl|MN-9521": {
+  "sig": "{\"Code\":\"MN-9521\",\"Range\":\"Privé XL premium louvers\",\"Category\":\"Louvers\",\"Colour\":\"Myst Lilt\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Myst Lilt presents a rich, medium-brown wood tone with a calm vertical grain, expressed through the slim, evenly spaced slats of the Privé XL louver range. The understated rhythm of the louvres suits wardrobe fronts, kitchen cabinetry and wall panelling, lending warm, tailored depth to furniture and architectural surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "rattanex|0101": {
+  "sig": "{\"Code\":\"0101\",\"Range\":\"Rattanex cane webbing\",\"Category\":\"Cane & rattan\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Rattanex cane webbing presents an open, rhythmic lattice in warm honey, tan, and pale beige over a deep shadowed backing. Its criss-cross weave lends an airy, handcrafted texture, suited to furniture fronts, wardrobe doors, kitchen panelling, and feature walls for a relaxed, natural interior.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "retee|MN-95022": {
+  "sig": "{\"Code\":\"MN-95022\",\"Range\":\"Retee louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5Ft x 51\"}",
+  "text": "Retee louvers present a composed vertical fluted profile in a soft neutral greige, with a gently mottled matte surface that adds quiet depth. The slender ridges cast fine linear shadows, lending a tactile rhythm to large surfaces. Ideal for wardrobe fronts, kitchen cabinetry, furniture, and decorative wall panelling, it brings understated texture to contemporary interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-flash-latest"
+  ]
+ },
+ "retee|MN-95023": {
+  "sig": "{\"Code\":\"MN-95023\",\"Range\":\"Retee louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5Ft x 51\"}",
+  "text": "The Retee louver in MN-95023 presents a warm taupe-brown finish with a fine vertical fluted texture that lends a quiet, modern rhythm to any space. Its understated linear grooves and soft wood-like tone suit wall panelling, wardrobe fronts, kitchen cabinetry, and feature furniture. Paired with neutral textiles and natural light, it grounds contemporary interiors in calm, tactile depth.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "rattanex|0109": {
+  "sig": "{\"Code\":\"0109\",\"Range\":\"Rattanex cane webbing\",\"Category\":\"Cane & rattan\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Rattanex cane webbing 0109 presents a loose open weave of split rattan in warm honey, tan, and pale natural tones, set against a dark background. Its diagonal lattice pattern brings an organic, handcrafted texture to interiors. It suits furniture fronts, wardrobes, kitchen cabinets, and wall panelling where a natural rattan look is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "retee|MN-95024": {
+  "sig": "{\"Code\":\"MN-95024\",\"Range\":\"Retee louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5Ft x 51\"}",
+  "text": "MN-95024 presents a soft off-white reeded surface with fine vertical ribs and a gently textured, matte-looking finish. The linear fluting lends a calm, architectural rhythm that suits wardrobe fronts, kitchen cabinetry, and accent wall panelling. It pairs well with neutral palettes in premium interior-surface applications.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "retee|MN-95028": {
+  "sig": "{\"Code\":\"MN-95028\",\"Range\":\"Retee louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5Ft x 51\"}",
+  "text": "Retee louvers in a soft, pale neutral tone present a clean vertical slat profile that adds gentle rhythm and depth to a space. The understated colour pairs well with warm wood accents, making it a refined choice for feature wall panelling, wardrobe fronts, or kitchen fronts. Its linear texture lends a modern, calm quality to living rooms, bedrooms, and open-plan interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.7-flash"
+  ]
+ },
+ "retee|MN-95032": {
+  "sig": "{\"Code\":\"MN-95032\",\"Range\":\"Retee louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5Ft x 51\"}",
+  "text": "Soft light grey reeded grooves run vertically, giving the Retee louver a quiet, rhythmic texture that reads as a gentle matte finish. Its understated tone suits contemporary interiors, lending warmth to wardrobes, kitchens, furniture fronts, or feature wall panelling where layered depth is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "retee|MN-95034": {
+  "sig": "{\"Code\":\"MN-95034\",\"Range\":\"Retee louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5Ft x 51\"}",
+  "text": "Retee louvers in a warm off-white hue feature evenly spaced vertical reeding with a softly textured surface. The linear ridge pattern lends a quiet, tactile depth that suits wardrobe fronts, kitchen cabinetry, and contemporary wall panelling. A refined choice for minimalist furniture and feature surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "retee|MN-95035": {
+  "sig": "{\"Code\":\"MN-95035\",\"Range\":\"Retee louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5Ft x 51\"}",
+  "text": "Retee louvers MN-95035 bring a calm, reeded vertical rhythm to interiors, with a soft pale-grey tone threaded by fine wood-grain streaks. The understated relief adds depth without clutter, making it an elegant choice for wall panelling, wardrobes, kitchen fronts and furniture faces. Paired with warm lighting, it lends a refined, contemporary texture to living spaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "retee|MN-95036": {
+  "sig": "{\"Code\":\"MN-95036\",\"Range\":\"Retee louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5Ft x 51\"}",
+  "text": "Retee louvers present a linear ribbed profile in a soft, mottled grey with a finely granulated, stone-like texture running through each raised band. The recessed grooves cast subtle shadows, lending depth to an otherwise neutral palette. It suits contemporary wardrobes, kitchen fronts, furniture and feature wall panelling where a tactile, architectural surface is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "senza|MN-8222": {
+  "sig": "{\"Code\":\"MN-8222\",\"Range\":\"Senza charcoal panels\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The panel presents a pale ivory ground carrying a fine, grooved herringbone chevron, softened by faint mottled veining and a calm matte surface. Its quiet, textured geometry lends a refined, architectural feel to wardrobes, kitchen fronts, and wall panelling, while its understated palette pairs well with natural wood, brass, and stone accents in premium interior schemes.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "senza|MN-8223": {
+  "sig": "{\"Code\":\"MN-8223\",\"Range\":\"Senza charcoal panels\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Senza charcoal panels present a soft, pale surface with a refined herringbone pattern and gentle grey veining, framed by a deep charcoal edge. The understated geometry lends a quiet, contemporary texture to wardrobes, kitchens, furniture and wall panelling. A versatile interior finish that balances clean lines with a softly patterned visual depth.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
  }
 }
