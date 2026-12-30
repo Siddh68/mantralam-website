@@ -7176,5 +7176,205 @@
    "agnes/agnes-2.5-flash",
    "google/gemini-robotics-er-2-preview"
   ]
+ },
+ "prive-xl|MN-9188": {
+  "sig": "{\"Code\":\"MN-9188\",\"Range\":\"Privé XL premium louvers\",\"Category\":\"Louvers\",\"Colour\":\"Myst Lilt\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-9188 louvers from the Privé XL premium louvers range feature a warm, rich wood-grain appearance in Myst Lilt. With its textured, fluted design, this elegant louver is perfect for adding depth to modern wall panelling, bespoke furniture, and upscale wardrobes. It brings a refined, natural aesthetic to kitchens and living space partitions.",
+  "models": [
+   "google/gemini-robotics-er-2-preview",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "shyne|MN-315": {
+  "sig": "{\"Code\":\"MN-315\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code MN-315 from the Shyne 1.5 mm acrylic range features a solid, neutral grey-brown tone with a smooth, glossy surface. This acrylic and gloss sheet provides a sleek, reflective finish well suited for modern kitchens, wardrobes, and customized furniture. It brings a refined aesthetic to contemporary interior surfaces.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "shyne|MN-316": {
+  "sig": "{\"Code\":\"MN-316\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code MN-316 features a smooth, muted grey tone with a polished gloss finish from the Shyne 1.5 mm acrylic range. This acrylic and gloss sheet provides a sleek, modern appearance suited for contemporary kitchens, wardrobes, furniture, and wall panelling.",
+  "models": [
+   "google/gemini-flash-lite-latest",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "shyne|MN-323": {
+  "sig": "{\"Code\":\"MN-323\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "A calm, pale sage-green finish with a soft gloss sheen, MN-323 in the Shyne 1.5 mm acrylic range brings a quiet, contemporary tone to premium interiors. Its smooth, even colour suits wardrobes, kitchens and wall panelling, as well as furniture surfaces that call for a clean, minimalist look.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash-lite"
+  ]
+ },
+ "shyne|MN-325": {
+  "sig": "{\"Code\":\"MN-325\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-325 from the Shyne 1.5 mm acrylic range features a soft, muted beige tone with a refined gloss finish. This versatile surface provides a clean, contemporary aesthetic suitable for modern kitchen cabinetry, bespoke wardrobes, and elegant wall panelling. Its smooth, reflective quality enhances interior spaces, offering a sophisticated look for high-end furniture and architectural applications.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "shyne|MN-327": {
+  "sig": "{\"Code\":\"MN-327\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-327 from the Shyne range presents a deep, warm brown with a smooth, quietly reflective gloss surface. The even, solid tone brings a grounded, contemporary warmth to interiors, making it a fitting choice for furniture fronts, wardrobes, kitchen cabinetry and wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "stone-crest|1200": {
+  "sig": "{\"Code\":\"1200\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Code 1200 presents a pale grey-white fluted surface, its fine parallel ridges arranged in a striking geometric chevron layout across the panel. The soft, understated tonal shifts give the design a quietly sculptural quality. Ideal for contemporary wardrobes, kitchen fronts, feature wall panelling, and bespoke furniture, it brings a calm, architectural rhythm to premium interior spaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "stone-crest|MN-202": {
+  "sig": "{\"Code\":\"MN-202\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"Myst C\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-202 in Myst C features Stone Crest PU panels that blend the organic texture of stone with contemporary design. Its refined aesthetic suits premium interior surfaces, making it an ideal choice for elegant wardrobes, sleek kitchens, furniture, and feature wall panelling.",
+  "models": [
+   "agnes/agnes-3.0-flash",
+   "nvidia/z-ai/glm-5.3-flash"
+  ]
+ },
+ "stone-crest|MN-201": {
+  "sig": "{\"Code\":\"MN-201\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"Myst Iiic\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-201 in the Stone Crest PU range presents Myst Iiic, a soft off-white stone effect with a chiselled, three-dimensional surface and subtle natural crack lines. The matte relief lends an organic, architectural quality suited to wall panelling, wardrobes, and feature cabinetry. It adds understated texture to kitchens, furniture, and statement interior surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "stone-crest|MN-205": {
+  "sig": "{\"Code\":\"MN-205\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"Myst Iiic\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Stone Crest MN-205 in Myst Iiic presents a warm sandy-beige surface with a deeply textured, rough-hewn stone appearance, marked by natural ridges and soft grooves. The matte, organic finish lends a tactile, grounded presence to interiors. It suits statement wall panelling, feature wardrobes, and cabinetry where a natural, sculptural look is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.7-flash"
+  ]
+ },
+ "stone-crest|MN-206": {
+  "sig": "{\"Code\":\"MN-206\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"Myst C\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Myst C offers a soft, smoky stone-veined pattern with gentle tonal depth, lending a quiet mineral character to any surface. The Stone Crest PU panel suits wardrobes, kitchen fronts, furniture and wall panelling where a refined, natural-looking finish is wanted. Its understated palette pairs well with both contemporary and warm interior schemes.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "groq/qwen/qwen3.8-27b"
+  ]
+ },
+ "stone-crest|MN-4202": {
+  "sig": "{\"Code\":\"MN-4202\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-4202 from the Stone Crest PU panel range pairs soft taupe and warm ivory in fine, rhythmic stripes arranged across angled geometric fields. The composed, neutral palette lends a quietly contemporary texture to wardrobes, kitchens, furniture fronts and feature wall panelling. It suits calm, modern interiors seeking understated visual interest.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "stone-crest|MN-4201": {
+  "sig": "{\"Code\":\"MN-4201\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Stone Crest PU panels (MN-4201) carry a fine, linear grain in alternating washes of pale grey and soft white, with a subtle fluted texture that reads quietly at a distance. The cool, neutral palette suits contemporary interiors and works well across wardrobe fronts, kitchen cabinetry, furniture and wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "stone-crest|MN-4204": {
+  "sig": "{\"Code\":\"MN-4204\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Stone Crest PU panels in warm beige present fine parallel stripes arranged in diagonal and horizontal blocks, forming a calm geometric rhythm across the surface. The soft sandy tones suit contemporary interiors, lending texture to wall panelling, wardrobes, kitchens, and fitted furniture.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "stone-crest|MN-4203": {
+  "sig": "{\"Code\":\"MN-4203\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Stone Crest PU panels (MN-4203) present a composed stripe pattern in muted greys and warm taupe, with faceted panels arranging the lines in diagonal, horizontal and vertical directions for a layered geometric effect. The calm, understated palette suits contemporary interiors, lending quiet depth to wardrobes, kitchens, wall panelling and furniture fronts.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "stone-crest|MN-4222": {
+  "sig": "{\"Code\":\"MN-4222\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-4222 presents a vertical, finely textured stone pattern in a muted grey-brown tone, with subtle grain running top to bottom for a quietly tactile surface. Its matte finish and neutral palette make it a versatile backdrop for wall panelling, wardrobes, kitchen fronts, and cabinetry. A grounding choice for contemporary or natural-interior schemes.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "stone-crest|MN-4224": {
+  "sig": "{\"Code\":\"MN-4224\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Stone Crest's MN-4224 presents a warm, sandy-beige stone surface with a gently rippled, vertically flowing texture that evokes softly weathered limestone. Subtle tonal shifts and fine natural grain give the panel a quietly organic character. It suits wardrobe fronts, kitchen carcasses, furniture, and feature wall panelling where a calm, earthy stone aesthetic is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "stone-crest|MN-4223": {
+  "sig": "{\"Code\":\"MN-4223\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Stone Crest (MN-4223) presents a fluted stone texture in muted greys, with vertical undulating ridges that read as columned rock. The charcoal-to-silver gradation gives quiet depth without strong patterning. It suits feature wall panelling, wardrobes, kitchen fronts and furniture where a sculptural, natural-stone look is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "stone-crest|MN-4231": {
+  "sig": "{\"Code\":\"MN-4231\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-4231 from the Stone Crest range presents a calm, uniform beige-cream tone with a smooth, understated surface. Its neutral palette lends itself to refined interior applications, making it a versatile choice for furniture fronts, wardrobes, kitchen cabinets, and wall panelling. The clean look complements both contemporary and minimal schemes.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "strix|MN-8521": {
+  "sig": "{\"Code\":\"MN-8521\",\"Range\":\"Strix (Louvart) louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Strix MN-8521 pairs warm taupe vertical louvers with a pale, faintly veined stone-like ground. The rhythmic linear ridges lend depth and texture to otherwise flat surfaces. A refined choice for wardrobe doors, kitchen cabinetry, furniture fronts and feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "strix|MN-8523": {
+  "sig": "{\"Code\":\"MN-8523\",\"Range\":\"Strix (Louvart) louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Strix MN-8523 pairs a soft grey stone-look field with fine vertical louver ribs in a warm bronze tone, giving the panel a quietly architectural, tactile rhythm. Its understated depth and metallic accent suit contemporary interiors, working well in wardrobes, kitchen cabinetry, wall panelling and statement furniture fronts.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "strix|MN-8522": {
+  "sig": "{\"Code\":\"MN-8522\",\"Range\":\"Strix (Louvart) louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Strix MN-8522 pairs deep charcoal-grey louvres with a soft vertical grain, punctuated by slim warm-cream inlays that add a quiet line of contrast. The composed, contemporary rhythm makes it a fitting presence in wardrobe fronts, kitchen cabinetry and feature wall panelling, or as a refined accent across furniture and interior surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "strix|MN-8525": {
+  "sig": "{\"Code\":\"MN-8525\",\"Range\":\"Strix (Louvart) louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Strix louvered design presents a rhythmic pattern of vertical slats in a warm, honey-toned wood grain, separated by slender black grooves that add graphic contrast. Its clean, linear appeal suits contemporary wardrobes, kitchen fronts, and furniture, while the textured rhythm makes a striking choice for feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "strix|MN-8526": {
+  "sig": "{\"Code\":\"MN-8526\",\"Range\":\"Strix (Louvart) louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8526 presents a warm honey-oak tone scored with deep, near-black vertical grooves, producing a striking Strix louver rhythm. The visible grain on each raised slat adds depth to the matte surface. It lends a warm, architectural presence to wall panelling, wardrobes, kitchen fronts and bespoke furniture.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.5-flash"
+  ]
+ },
+ "strix|MN-8527": {
+  "sig": "{\"Code\":\"MN-8527\",\"Range\":\"Strix (Louvart) louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Strix (Louvart) louvers in a warm light oak tone, patterned with fine vertical grain and pale cream accent lines. The gently ridged louver profile adds soft depth and rhythm to the surface. A versatile choice for wardrobes, kitchens, furniture and wall panelling where a calm, natural look is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
  }
 }
