@@ -6947,5 +6947,234 @@
    "agnes/agnes-2.5-flash",
    "google/gemini-3.6-flash"
   ]
+ },
+ "prive-xl|MN-9107": {
+  "sig": "{\"Code\":\"MN-9107\",\"Range\":\"Privé XL premium louvers\",\"Category\":\"Louvers\",\"Colour\":\"Myst Lilt\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Privé XL premium louvers in Myst Lilt (MN-9107) showcase a refined vertical slatted profile rendered in an understated, warm muted tone. The linear fluting adds balanced texture and visual depth to interior surfaces. It is well suited for accent wall panelling, feature backdrops, wardrobes, and custom furniture across modern living spaces.",
+  "models": [
+   "google/gemini-3.8-flash",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "pallete-pasteluxe|MN-91002": {
+  "sig": "{\"Code\":\"MN-91002\",\"Range\":\"Pallete & Pasteluxe pastel louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2900mm x 250mm x 10mm\"}",
+  "text": "From the Pallete & Pasteluxe pastel louvers range, MN-91002 showcases a gentle beige tone enriched with delicate, stone-like veining across rhythmic vertical slats. The understated linear design adds warmth, depth, and texture to interior spaces. It suits applications across feature wall panelling, bespoke cabinetry, wardrobes, and distinctive furniture surfaces.",
+  "models": [
+   "google/gemini-3.8-flash",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "prive-xl|MN-9181": {
+  "sig": "{\"Code\":\"MN-9181\",\"Range\":\"Privé XL premium louvers\",\"Category\":\"Louvers\",\"Colour\":\"Myst Lilt\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Myst Lilt brings a deep espresso-brown tone to the Privé XL louver range, its vertical slats carrying a fine, natural wood-grain texture and a softly matte surface. The rhythmic profile adds warmth and depth to a space. It suits wardrobe fronts, kitchen cabinetry, wall panelling and accent furniture where a refined, lined finish is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.7-flash"
+  ]
+ },
+ "rattanex|6100": {
+  "sig": "{\"Code\":\"6100\",\"Range\":\"Rattanex cane webbing\",\"Category\":\"Cane & rattan\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Featuring a classic open-weave octagonal pattern, Rattanex cane webbing (Code 6100) brings warm, natural beige and tan tones to interior spaces. Its airy woven structure creates an inviting visual texture suited for wardrobe inserts, cabinet doors, bespoke furniture, and decorative wall panelling.",
+  "models": [
+   "google/gemini-3.5-flash",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "retee|MN-95026": {
+  "sig": "{\"Code\":\"MN-95026\",\"Range\":\"Retee louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5Ft x 51\"}",
+  "text": "Retee presents a softly lit, pale neutral tone with a fine vertical louver profile that draws the eye upward. The gentle ribbed texture and low-contrast ridges lend a calm, architectural rhythm to any surface. A versatile look for wardrobes, kitchen fronts, built-in furniture and feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "retee|MN-95030": {
+  "sig": "{\"Code\":\"MN-95030\",\"Range\":\"Retee louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"9.5Ft x 51\"}",
+  "text": "Retee's fluted louvers present a soft, off-white tone with gentle rounded ridges that catch the light for a calm, sculptural texture. The matte, plaster-like surface lends a quiet classicism that pairs well with wardrobes, kitchens, and feature wall panelling. Equally suited to furniture fronts and room dividers seeking understated depth.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "senza|MN-8224": {
+  "sig": "{\"Code\":\"MN-8224\",\"Range\":\"Senza charcoal panels\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8224 in the Senza charcoal range presents a soft greige tone with a refined herringbone chevron and fine linear texture. Its quiet matte surface lends a layered, understated depth to interiors. It suits wardrobes, kitchens, furniture and wall panelling where a structured, contemporary texture is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "senza|MN-8225": {
+  "sig": "{\"Code\":\"MN-8225\",\"Range\":\"Senza charcoal panels\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Senza MN-8225 presents a soft, light-grey chevron pattern with a fine linear grain, offering a quietly contemporary surface. Its understated herringbone motif suits wall panelling, wardrobes, kitchen fronts and furniture, lending a refined texture to modern interiors. The matte-toned finish keeps the look calm and elegant across large panelled areas.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "senza|MN-8227": {
+  "sig": "{\"Code\":\"MN-8227\",\"Range\":\"Senza charcoal panels\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Senza charcoal panels (MN-8227) present a warm, deep brown field crossed by a vertical rhythm of light cream diamond and bar motifs, lending a quiet textural depth. The understated relief and tonal contrast suit wardrobes, cabinetry, kitchens, and decorative wall panelling, where the geometric lattice adds composed detail to furniture and interior surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "senza|MN-8226": {
+  "sig": "{\"Code\":\"MN-8226\",\"Range\":\"Senza charcoal panels\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8226 from the Senza charcoal panels range presents a warm brown field overlaid with a faceted geometric pattern of light champagne diamond and rectangular forms. The dimensional texture lends a contemporary, architectural character suited to wardrobes, kitchens, furniture and wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "senza|MN-8228": {
+  "sig": "{\"Code\":\"MN-8228\",\"Range\":\"Senza charcoal panels\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Senza charcoal panels MN-8228 present a soft, light-neutral surface textured with a repeating geometric motif of slender, faceted diamond forms. The subtle relief adds quiet depth and tactile interest, complementing contemporary or classic interiors. Suitable for furniture fronts, wardrobes, kitchen cabinetry, and decorative wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "senza|MN-8229": {
+  "sig": "{\"Code\":\"MN-8229\",\"Range\":\"Senza charcoal panels\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-8229 from the Senza charcoal range presents a deep charcoal field with a soft, matte texture, accented by a dimensional lattice of pale, elongated rhombus motifs that catch the light. The geometric relief lends quiet depth to any interior. It suits wall panelling, wardrobes, kitchen units, and statement furniture surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "senza|MN-8230": {
+  "sig": "{\"Code\":\"MN-8230\",\"Range\":\"Senza charcoal panels\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Senza charcoal panel presents a soft grey surface with a delicately embossed geometric pattern of interlocking facets. Its understated texture and muted tone suit wardrobes, kitchen fronts, and wall panelling where a quiet, architectural detail is desired. Also at home in furniture and room dividers, the panel lends a refined, contemporary edge to interior surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "senza|MN-8231": {
+  "sig": "{\"Code\":\"MN-8231\",\"Range\":\"Senza charcoal panels\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Senza charcoal panels in the MN-8231 range present a soft, matte surface in pale grey tones, broken by a refined geometric pattern of overlapping diamond facets. Their understated texture and quiet geometry lend a contemporary edge to wall panelling, wardrobes and kitchen fronts, while remaining versatile enough for bespoke furniture and statement interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "senza|MN-8233": {
+  "sig": "{\"Code\":\"MN-8233\",\"Range\":\"Senza charcoal panels\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Senza charcoal panels present a refined, light-grey surface embossed with a subtle running-bond brick pattern, delivering quiet texture and a matte, architectural finish. The understated relief lends depth to large wall panelling, kitchen fronts, wardrobes, and furniture fronts. Its cool neutral tone pairs cleanly with modern or industrial interiors where crisp lines and tactile surfaces are desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "senza|MN-8232": {
+  "sig": "{\"Code\":\"MN-8232\",\"Range\":\"Senza charcoal panels\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Senza charcoal panels (MN-8232) present a soft, pale grey surface with a finely embossed running-bond brick pattern that reads as a quiet, contemporary texture. The understated relief suits wall panelling, wardrobes, kitchen fronts and built-in furniture where a clean, architectural finish is desired. A low-sheen, matte appearance keeps the look calm and modern across large interior surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "senza|MN-8235": {
+  "sig": "{\"Code\":\"MN-8235\",\"Range\":\"Senza charcoal panels\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Senza MN-8235 pairs a deep charcoal, finely textured ground with a rhythmic chevron motif formed by warm brass-toned bevels, creating a layered, tactile surface. Its directional zig-zag pattern adds quiet movement to large planes, suiting wardrobes, kitchen fronts, furniture and feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "senza|MN-8234": {
+  "sig": "{\"Code\":\"MN-8234\",\"Range\":\"Senza charcoal panels\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Senza charcoal panels (MN-8234) pair a deep, mottled charcoal base with a raised lattice of fine gold chevron lines, creating a subtle woven texture. The understated contrast suits contemporary interiors as furniture fronts, wardrobes, kitchen cabinetry, or statement wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "senza|MN-8236": {
+  "sig": "{\"Code\":\"MN-8236\",\"Range\":\"Senza charcoal panels\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Senza charcoal panels pair a smoky, marbled charcoal ground with a crisp herringbone chevron in warm metallic gold. The interplay of muted grey and luminous brass lines lends visual depth and a contemporary edge, suiting wardrobes, kitchen fronts, wall panelling and statement furniture where a refined, pattern-rich surface is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "shyne|MN-303": {
+  "sig": "{\"Code\":\"MN-303\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-303 from the Shyne range presents a calm, near-pale-grey acrylic surface with a quiet, even tone and a subtle gloss sheen. Its understated colourway suits contemporary wardrobes, kitchen fronts, furniture and wall panelling, where a clean, monolithic look is desired. The 1.5 mm acrylic sheet lends itself to sleek, minimalist interior surfaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "shyne|MN-304": {
+  "sig": "{\"Code\":\"MN-304\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Shyne white (MN-304) presents as a clean, uniform off-white with a soft sheen across the surface. The smooth, unpatterned look lends a calm, contemporary feel to interiors. It suits wardrobes, kitchen cabinetry, furniture fronts, and wall panelling where a quiet, refined finish is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "senza|MN-8237": {
+  "sig": "{\"Code\":\"MN-8237\",\"Range\":\"Senza charcoal panels\",\"Category\":\"Charcoal panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": null,
+  "failed": true
+ },
+ "shyne|MN-305": {
+  "sig": "{\"Code\":\"MN-305\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Shyne 1.5 mm acrylic, code MN-305, presents a warm ivory-cream surface with a soft gloss finish that lends a calm, refined depth to any scheme. Its understated tone suits both contemporary and classic interiors alike, working well on wardrobes, kitchen cabinetry, furniture and wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "shyne|MN-306": {
+  "sig": "{\"Code\":\"MN-306\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-306 from the Shyne range presents a soft, warm cream tone with a refined gloss surface that catches the light for a quiet, contemporary sheen. This acrylic sheet suits premium interiors such as wardrobes, kitchen cabinetry, wall panelling, and feature furniture, where a seamless, luminous finish elevates the space.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "shyne|MN-307": {
+  "sig": "{\"Code\":\"MN-307\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Shyne MN-307 presents a soft, warm cream tone with a smooth, unadorned surface and gently rounded edges. Its quiet, uniform finish lends a calm, contemporary backdrop without pattern or distraction. It suits clean-lined furniture, wardrobes, kitchen fronts, and wall panelling where a discreet, neutral surface is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "shyne|MN-308": {
+  "sig": "{\"Code\":\"MN-308\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-308 Shyne presents a calm, warm ivory cream with a smooth gloss surface and a clean, seamless solid look. Its understated tone brings softness to modern interiors while keeping a refined, contemporary edge. Ideal for wardrobe doors, kitchen fronts, wall panelling and statement furniture pieces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "shyne|MN-309": {
+  "sig": "{\"Code\":\"MN-309\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Shyne MN-309 presents a soft, muted sage tone with a smooth, even surface and a subtle gloss. This calm, neutral green-beige lends quiet warmth to wardrobes, kitchens, furniture fronts, and wall panelling. Its flat, unpatterned appearance suits understated and contemporary interior schemes.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "shyne|MN-312": {
+  "sig": "{\"Code\":\"MN-312\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-312 from the Shyne range presents a warm, sandy beige with a clean, uniform tone and a soft gloss sheen that catches the light along the panel edges. Its calm, neutral appearance lends itself to contemporary furniture, wardrobes, kitchen cabinetry, and feature wall panelling. The 1.5 mm acrylic sheet offers a seamless, refined surface for premium interior projects.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "shyne|MN-313": {
+  "sig": "{\"Code\":\"MN-313\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Shyne MN-313 presents a calm, warm greige tone with a soft, even surface that reads as understated and refined. Its solid, tone-on-tone character brings quiet sophistication to wardrobes, kitchen cabinetry, furniture fronts and wall panelling. A versatile neutral that lends contemporary interiors a composed, cohesive finish.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
  }
 }
