@@ -7376,5 +7376,221 @@
    "agnes/agnes-2.5-flash",
    "google/gemini-3.6-flash"
   ]
+ },
+ "stone-crest|MN-203": {
+  "sig": "{\"Code\":\"MN-203\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"Myst Iiic\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Myst Iiic from the Stone Crest range brings a weathered, sculptural stone relief to interior surfaces, its muted taupe-grey tone marked by rough horizontal strata and raised ridges. The matte, tactile finish reads as natural rock and lends character to wall panelling, feature walls, wardrobe fronts, kitchen cabinetry and furniture pieces. It suits contemporary and earth-toned schemes where a textured focal point is wanted.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-flash-lite-latest"
+  ]
+ },
+ "shyne|MN-314": {
+  "sig": "{\"Code\":\"MN-314\",\"Range\":\"Shyne 1.5 mm acrylic\",\"Category\":\"Acrylic & gloss sheets\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-314 sheet from the Shyne 1.5 mm acrylic collection presents a refined, solid warm-grey tone with a sleek gloss surface. This understated neutral brings a smooth, polished look to bespoke furniture, modern wardrobes, and kitchen cabinetry. It also serves as an elegant choice for feature wall panelling across upscale residential and commercial interiors.",
+  "models": [
+   "google/gemini-3.7-flash",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "stone-crest|MN-4221": {
+  "sig": "{\"Code\":\"MN-4221\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Stone Crest PU panels, code MN-4221, feature a textured grey surface with a fine vertical ribbed pattern. These panels provide a natural stone appearance suitable for feature walls and interior wall panelling. They offer a refined aesthetic for contemporary interior spaces.",
+  "models": [
+   "google/gemini-3.5-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "stone-crest|MN-4232": {
+  "sig": "{\"Code\":\"MN-4232\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-4232 from the Stone Crest PU panels range offers a sophisticated matte grey finish with a smooth, stone-inspired texture. This versatile surface is well-suited for architectural wall panelling, bespoke furniture, and modern kitchen cabinetry. Its neutral tone and clean aesthetic provide a refined touch for premium interior applications, including wardrobes and feature walls.",
+  "models": [
+   "google/gemini-3-flash-preview",
+   "google/gemma-4-26b-a4b-it"
+  ]
+ },
+ "strix|MN-8528": {
+  "sig": "{\"Code\":\"MN-8528\",\"Range\":\"Strix (Louvart) louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Part of the Strix Louvart range, the MN-8528 louver panel showcases a rhythmic composition of dark wood grain slats in alternating widths, separated by matte black recesses. This linear design adds depth and architectural interest to interior surfaces. It is well-suited for application on feature wall panelling, custom wardrobes, kitchen islands, and high-end furniture pieces.",
+  "models": [
+   "google/gemini-3-flash-preview",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "stone-crest|MN-204": {
+  "sig": "{\"Code\":\"MN-204\",\"Range\":\"Stone Crest PU panels\",\"Category\":\"Stone & PU panels\",\"Colour\":\"Myst C\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Part of the Stone Crest PU panels range, MN-204 in Myst C offers a refined, natural stone appearance with subtle tonal variations. Its muted, versatile aesthetic makes it an ideal choice for feature wall panelling, kitchen island surrounds, and custom cabinetry. This panel adds sophisticated depth to modern interior spaces, wardrobes, and bespoke furniture accents.",
+  "models": [
+   "google/gemini-3.6-flash",
+   "agnes/agnes-3.0-flash"
+  ]
+ },
+ "tessera|MN-82010": {
+  "sig": "{\"Code\":\"MN-82010\",\"Range\":\"Tessera panels (2400 × 600 mm)\",\"Category\":\"Stone & PU panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2400x600MM\"}",
+  "text": "The Tessera MN-82010 panel features a warm, organic cork-inspired texture with subtle golden highlights. This distinctive aesthetic brings a refined, natural character to interior spaces, making it an ideal choice for feature wall panelling, bespoke cabinetry, or custom furniture design. Its intricate, multi-tonal surface adds depth and visual interest to modern residential and commercial environments.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "tessera|MN-82011": {
+  "sig": "{\"Code\":\"MN-82011\",\"Range\":\"Tessera panels (2400 × 600 mm)\",\"Category\":\"Stone & PU panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2400x600MM\"}",
+  "text": "The MN-82011 Tessera panel features a striking, organic pattern of dark, mottled accents set against a warm, earthy base. This distinctive aesthetic brings depth and character to interior spaces, making it an ideal choice for feature wall panelling, bespoke furniture, wardrobes, and kitchen cabinetry where a sophisticated, textured look is desired.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "tessera|MN-82012": {
+  "sig": "{\"Code\":\"MN-82012\",\"Range\":\"Tessera panels (2400 × 600 mm)\",\"Category\":\"Stone & PU panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2400x600MM\"}",
+  "text": "The MN-82012 Tessera panel features a rich, organic texture with a warm, mottled brown aesthetic reminiscent of natural cork. This distinctive surface adds depth and character to interior spaces, making it an ideal choice for feature wall panelling, bespoke cabinetry, or integrated wardrobe doors. Its earthy tones provide a sophisticated, tactile element to modern residential and commercial design schemes.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "agnes/agnes-2.5-flash"
+  ]
+ },
+ "tessera|MN-82013": {
+  "sig": "{\"Code\":\"MN-82013\",\"Range\":\"Tessera panels (2400 × 600 mm)\",\"Category\":\"Stone & PU panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2400x600MM\"}",
+  "text": "Tessera presents a warm honey-tan tone with a fine granular speckle that reads like natural cork across the panel face. Its mottled grain adds quiet texture to wall panelling, wardrobes, furniture fronts and kitchen cabinets. Cut from 2400 × 600 mm formats, it suits calm, organic interiors where a soft stone-look surface meets everyday life.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "tessera|MN-82015": {
+  "sig": "{\"Code\":\"MN-82015\",\"Range\":\"Tessera panels (2400 × 600 mm)\",\"Category\":\"Stone & PU panels\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"2400x600MM\"}",
+  "text": "MN-82015 presents a warm beige palette mottled with pale straw wood-chip flecks, giving a natural, organic stone-look surface. The irregular flake pattern lends tactile depth without heavy contrast, suiting understated modern interiors. It is well suited to furniture fronts, wardrobes, kitchen cabinetry, and wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "tuscany-5|MN-153": {
+  "sig": "{\"Code\":\"MN-153\",\"Range\":\"Tuscany 5 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-153 presents a deep espresso-brown tone with a tight, vertical louvered texture that adds quiet depth to any surface. Its matte finish and slim slats lend a refined, contemporary edge to wall panelling, wardrobes, and cabinetry. The Tuscany 5 exotic louver line suits modern kitchens, furniture fronts, and feature walls where subtle linear rhythm is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-3.6-flash"
+  ]
+ },
+ "tuscany-5|MN-156": {
+  "sig": "{\"Code\":\"MN-156\",\"Range\":\"Tuscany 5 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Tuscany 5 exotic louvers (MN-156) presents a refined vertical slat pattern in warm, tonal brown shades with a matte exotic-wood appearance. Its rhythm of narrow louvers adds texture and depth to interior surfaces. It suits wall panelling, wardrobe fronts, kitchen cabinetry, and furniture, lending a calm, contemporary character.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "tuscany-5|MN-158": {
+  "sig": "{\"Code\":\"MN-158\",\"Range\":\"Tuscany 5 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Tuscany 5 presents a warm, medium-brown exotic louver with a fine linear groove pattern that adds subtle depth to any surface. The rich wood tone pairs well with contemporary and classic interiors, lending a refined texture to wall panelling, wardrobes, kitchens, and custom furniture. Its clean vertical rhythm creates a calm, layered backdrop for living and working spaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "tuscany-5|MN-159": {
+  "sig": "{\"Code\":\"MN-159\",\"Range\":\"Tuscany 5 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN 159 presents warm brown vertical louvers with a subtle linear grain, lending a tactile, architectural texture to any space. The rhythmic slats create depth and movement, making it well suited to feature walls, wall panelling, wardrobes and kitchen fronts. Its refined, understated aesthetic anchors modern interiors with quiet, natural character.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "tuscany-5|MN-160": {
+  "sig": "{\"Code\":\"MN-160\",\"Range\":\"Tuscany 5 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-160 from the Tuscany 5 exotic louvers range presents a warm honey-brown surface with fine, evenly spaced vertical slats that bring soft rhythmic texture to a room. Its understated tone pairs naturally with light palettes, and the louvered format suits feature walls, wardrobes, kitchen fronts and cabinetry. It lends a calm, contemporary warmth to living spaces and built-in furniture.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "tuscany-5|MN-165": {
+  "sig": "{\"Code\":\"MN-165\",\"Range\":\"Tuscany 5 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-165 presents a warm medium-brown wood tone scored with a fine vertical louver line, lending depth and subtle texture to a surface. The refined ribbed appearance suits contemporary wall panelling, wardrobes, kitchens and freestanding furniture, adding quiet rhythm and an artisanal, hand-crafted feel to interior spaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "tuscany-5|MN-167": {
+  "sig": "{\"Code\":\"MN-167\",\"Range\":\"Tuscany 5 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Tuscany 5 exotic louvers in MN-167 present a warm honey-brown tone with fine, evenly spaced vertical ribs that create a softly textured, linear surface. This understated wood appearance works well as feature wall panelling, wardrobe fronts, kitchen units, or accent furniture. The clean vertical rhythm adds depth and a contemporary, natural feel to open-plan living spaces.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "tuscany-5|MN-171": {
+  "sig": "{\"Code\":\"MN-171\",\"Range\":\"Tuscany 5 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-171 presents a warm honey-toned louvered pattern with a refined matte finish, its vertical flutes lending gentle movement and depth. The Tuscany 5 exotic range lends a grounded, natural warmth that pairs well with light fabrics and neutral palettes. It suits feature wall panelling, wardrobes, furniture fronts and kitchen cabinetry, where a softly textured, sun-tinged tone anchors a calm, contemporary interior.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "tuscany-5|MN-168": {
+  "sig": "{\"Code\":\"MN-168\",\"Range\":\"Tuscany 5 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-168 presents a vertical louver pattern in warm brown tones, streaked with deeper reddish wood grain across a muted surface. The rhythmic slats add depth and texture to interiors, suiting wardrobes, kitchens, furniture fronts and feature wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "tuscany-5|MN-172": {
+  "sig": "{\"Code\":\"MN-172\",\"Range\":\"Tuscany 5 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Myst C (MN-172) from the Tuscany exotic louvers range presents a warm terracotta louver field rhythmically broken by slender charcoal slats, finished in a soft matte tone. The vertical striped pattern adds depth and movement to wall panelling, feature walls, and kitchen or wardrobe fronts. It suits contemporary interiors where a sculpted, tonal louver texture is desired.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "tuscany-5|MN-173": {
+  "sig": "{\"Code\":\"MN-173\",\"Range\":\"Tuscany 5 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-173 presents a warm, medium-brown wood tone with fine vertical striping that creates a soft fluted louver effect across the surface. The low-sheen matte finish lends a calm, tactile depth, suiting it well for statement walls, wardrobes, kitchen cabinetry, and furniture fronts. The vertical rhythm adds quiet movement to living rooms, bedrooms, and contemporary panelling schemes.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "tuscany-5|MN-174": {
+  "sig": "{\"Code\":\"MN-174\",\"Range\":\"Tuscany 5 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-174 presents a rhythmic field of vertical louvers in warm brown wood tones, with subtly darker ribbed stripes that add depth and texture to the surface. Its earthy, natural palette suits contemporary interiors, lending warmth to wall panelling, wardrobes, kitchens, and feature furniture.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "tuscany-5|MN-175": {
+  "sig": "{\"Code\":\"MN-175\",\"Range\":\"Tuscany 5 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "MN-175 from the Tuscany 5 exotic louvers range presents a warm, muted mocha tone in fine vertical lines, giving a softly textured matte surface. The restrained louver pattern lends quiet rhythm to panelled walls, wardrobes, and kitchen fronts. It suits contemporary interiors seeking understated depth without bold contrast.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "tuscany-5|MN-8590": {
+  "sig": "{\"Code\":\"MN-8590\",\"Range\":\"Tuscany 5 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Tuscany 5 exotic louvers (MN-8590) present a warm honey-blonde wood tone with fine, evenly spaced vertical ribs that catch the light in soft shadow. The understated fluted texture adds depth and a quiet rhythm to a room. It suits wall panelling, wardrobes, kitchen fronts and furniture, lending a refined, contemporary warmth to premium interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "tuscany-5|MN-8510": {
+  "sig": "{\"Code\":\"MN-8510\",\"Range\":\"Tuscany 5 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Tuscany 5 (MN-8510) presents a fine vertical louver pattern in a soft sage-green hue with subtle warm striations, lending a calm, textured depth to the surface. The gently matte finish complements natural woods and warm metal accents. It suits wall panelling, wardrobe fronts, kitchen cabinetry and furniture, adding a quiet, organic rhythm to premium interiors.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
+ },
+ "tuscany-5|MN-8592": {
+  "sig": "{\"Code\":\"MN-8592\",\"Range\":\"Tuscany 5 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Tuscany 5's louvered stripes layer muted sage-grey and dusty-rose tones, divided by thin dark gaps that lend a soft, textured rhythm. These exotic louvers suit wardrobe doors, kitchen fronts and furniture, adding quiet depth to surfaces. The calm linear pattern also works well for wall panelling.",
+  "models": [
+   "agnes/agnes-2.5-flash",
+   "google/gemini-robotics-er-2-preview"
+  ]
  }
 }
