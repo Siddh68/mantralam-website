@@ -7944,5 +7944,45 @@
    "google/gemini-robotics-er-2-preview",
    "google/gemma-4-31b-it"
   ]
+ },
+ "tuscany-6|MN-8625": {
+  "sig": "{\"Code\":\"MN-8625\",\"Range\":\"Tuscany 6 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-8625 from the Tuscany 6 exotic louvers range features a light, natural wood-grain pattern with a soft matte finish and distinct vertical fluting. Its neutral beige tones and textured surface provide a sophisticated architectural element to any interior space. This versatile louver is ideal for enhancing wall panelling, bespoke furniture, kitchen cabinetry, and wardrobe doors.",
+  "models": [
+   "google/gemini-3-flash-preview",
+   "google/gemma-4-26b-a4b-it"
+  ]
+ },
+ "tuscany-6|MN-8631": {
+  "sig": "{\"Code\":\"MN-8631\",\"Range\":\"Tuscany 6 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "Part of the Tuscany 6 exotic louvers collection, code MN-8631 features a muted grey-brown wood-grain texture accented by rich, dark copper-toned vertical grooves. Its fluted profile creates an elegant linear pattern that adds subtle visual depth. This design brings a refined look to feature wall panelling, custom wardrobes, media units, and kitchen cabinetry accents.",
+  "models": [
+   "google/gemini-3.6-flash",
+   "google/gemma-4-26b-a4b-it"
+  ]
+ },
+ "tuscany-8|MN-9803": {
+  "sig": "{\"Code\":\"MN-9803\",\"Range\":\"Tuscany 8 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-9803 from the Tuscany 8 exotic louvers range features a rich, dark wood-grain pattern with a unique diagonal ribbed texture. These louvers are accented by elegant vertical gold-toned strips, creating a sophisticated and rhythmic visual effect. This premium surface is perfectly suited for luxury wall panelling, bespoke furniture, or as a refined finish for wardrobes and kitchen cabinetry.",
+  "models": [
+   "google/gemini-3-flash-preview",
+   "google/gemma-4-26b-a4b-it"
+  ]
+ },
+ "tuscany-6|MN-8639": {
+  "sig": "{\"Code\":\"MN-8639\",\"Range\":\"Tuscany 6 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The MN-8639 louver from the Tuscany 6 exotic collection features a soft, muted mauve tone with a subtle, linear wood-grain texture. These vertical slats provide a refined, rhythmic aesthetic suitable for enhancing wall panelling, bespoke cabinetry, wardrobes, and modern kitchen accents.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "google/gemma-4-26b-a4b-it"
+  ]
+ },
+ "tuscany-8|MN-9806": {
+  "sig": "{\"Code\":\"MN-9806\",\"Range\":\"Tuscany 8 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Tuscany 8 exotic louvers, code MN-9806, feature a sophisticated pattern of slate-grey diagonal ridges separated by clean, vertical gold-toned channels. This refined aesthetic is well-suited for elevating interior surfaces, including custom wall panelling, bespoke furniture, wardrobes, and kitchen cabinetry, adding a distinct sense of texture and linear elegance to modern residential or commercial spaces.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "google/gemma-4-26b-a4b-it"
+  ]
  }
 }
