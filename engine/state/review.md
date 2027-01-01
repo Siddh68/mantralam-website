@@ -340,3 +340,19 @@
 ## 2026-12-31 18:06 UTC
 - **error** describe tuscany-5|MN-9508: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
 - **error** describe tuscany-6|MN-8604: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+
+## 2027-01-01 03:39 UTC
+- **error** describe tuscany-6|MN-8604: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe tuscany-6|MN-8625: Error: gateway 429: {"error":{"message":"2 keys are paused by provider free limits, and the first comes back in about 10 minutes. Add keys from more providers in Keys. This request pinned model 'gemin
+- **error** describe tuscany-6|MN-8627: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **error** describe tuscany-6|MN-8628: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (timeout ×1). This is a provider-side failure, not a problem with your request. Retry or check pro
+- **error** describe tuscany-6|MN-8631: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **error** describe tuscany-6|MN-8633: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (2 text-only models skipped). Add keys from more providers in Keys or remove t
+- **error** describe tuscany-6|MN-8635: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe tuscany-6|MN-8639: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe tuscany-8|MN-9803: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe tuscany-8|MN-9805: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe tuscany-8|MN-9806: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe tuscany-8|MN-9807: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe tuscany-8|MN-9809: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe tuscany-8|MN-9811: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
