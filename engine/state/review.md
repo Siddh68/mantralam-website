@@ -370,3 +370,11 @@
 - **error** describe tuscany-8|MN-9811: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
 - **error** describe tuscany-8|MN-9814: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
 - **error** describe tuscany-8|MN-9813: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+
+## 2027-01-02 02:24 UTC
+- **error** describe tuscany-6|MN-8604: Error: gateway 422: {"error":{"message":"This request includes an image, but none of your available models support vision (1 text-only model skipped). Add keys from more providers in Keys or remove th
+- **error** describe tuscany-8|MN-9805: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe tuscany-6|MN-8628: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe tuscany-8|MN-9807: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (timeout ×1). This is a provider-side failure, not a problem with your request. Retry or check pro
+- **error** describe tuscany-8|MN-9809: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (format_ignored ×1). This is a provider-side failure, not a problem with your request. Retry or ch
+- **error** describe tuscany-8|MN-9811: Error: gateway 502: {"error":{"message":"All 1 routed attempt(s) failed with upstream provider errors (upstream_error ×1). This is a provider-side failure, not a problem with your request. Retry or ch
