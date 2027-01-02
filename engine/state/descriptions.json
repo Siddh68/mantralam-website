@@ -8008,5 +8008,21 @@
    "google/gemini-flash-lite-latest",
    "google/gemma-4-31b-it"
   ]
+ },
+ "tuscany-8|MN-9809": {
+  "sig": "{\"Code\":\"MN-9809\",\"Range\":\"Tuscany 8 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Tuscany 8 exotic louvers, code MN-9809, feature a striking contrast of black marble-patterned surfaces accented by vertical gold-toned channels. This sophisticated design adds depth and texture to interior spaces, making it an ideal choice for feature wall panelling, custom cabinetry, wardrobes, and modern kitchen accents.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "google/gemma-4-31b-it"
+  ]
+ },
+ "tuscany-8|MN-9814": {
+  "sig": "{\"Code\":\"MN-9814\",\"Range\":\"Tuscany 8 exotic louvers\",\"Category\":\"Louvers\",\"Colour\":\"\",\"Finish\":\"\",\"Size\":\"\"}",
+  "text": "The Tuscany 8 exotic louvers, code MN-9814, feature a rich, textured brown surface accented by delicate, light-toned linear patterns. This sophisticated design adds depth and visual interest to interior spaces, making it an ideal choice for elegant wall panelling, custom cabinetry, or feature accents on wardrobes and furniture pieces.",
+  "models": [
+   "google/gemini-3.1-flash-lite",
+   "google/gemma-4-26b-a4b-it"
+  ]
  }
 }
